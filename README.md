@@ -1,4 +1,4 @@
-# Job Sniper Agent (100% Cloud-Hosted on GitHub Actions + Telegram)
+# Job Sniper Agent
 
 A lightweight, serverless job-hunting bot for **Nishant Raj** that runs automatically on **GitHub Actions** every 20 minutes—even when your laptop is turned off—and sends instant Telegram alerts for matching fresher/entry-level roles (`0-1 years`) across 49+ product companies (Greenhouse, Lever, Ashby) plus Remotive & Arbeitnow.
 
