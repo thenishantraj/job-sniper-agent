@@ -1,58 +1,88 @@
-# Job Sniper Agent
+<div align="center">
 
-A lightweight, serverless job-hunting bot for **Nishant Raj** that runs automatically on **GitHub Actions** every 20 minutes—even when your laptop is turned off—and sends instant Telegram alerts for matching fresher/entry-level roles (`0-1 years`) across 49+ product companies (Greenhouse, Lever, Ashby) plus Remotive & Arbeitnow.
+# 🎯 Job Sniper Agent
 
----
+**Serverless, Cloud-Hosted Automated Job Discovery & Alert Engine**
 
-## Step 1: Create Your Telegram Bot & Get Your Chat ID
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Serverless%20Cron-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/features/actions)
+[![Telegram Bot API](https://img.shields.io/badge/Telegram-Instant%20Alerts-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://core.telegram.org/bots/api)
+[![Zero Cost](https://img.shields.io/badge/Hosting-100%25%20Cloud%20Free%20Tier-10B981?style=for-the-badge)](#)
 
-1. **Get `TELEGRAM_BOT_TOKEN`:**
-   - Open Telegram and search for **`@BotFather`**.
-   - Send `/newbot`, choose a name (e.g., `Nishant Job Sniper`) and a username ending in `bot` (e.g., `nishant_sniper_bot`).
-   - Copy the **HTTP API Token** `@BotFather` gives you.
-   - **Important:** Open your new bot's chat and click **Start** (or send `/start`) so it is allowed to message you!
+*Automated, zero-infrastructure job intelligence that monitors 49+ tech companies and public job boards on a scheduled cloud cron, scores roles against a structured candidate profile, and delivers instant Telegram notifications.*
 
-2. **Get `TELEGRAM_CHAT_ID`:**
-   - Search for **`@userinfobot`** in Telegram and send `/start`.
-   - Copy the numeric **`Id`** (e.g., `123456789`).
+</div>
 
 ---
 
-## Step 2: Important GitHub Free Tier Tip (Public vs. Private Repo)
+## 💡 Project Idea & Problem Statement
 
-- Running every **20 minutes** (`*/20 * * * *`) executes ~2,160 runs/month (~2,160+ billed minutes).
-- **Private Repo:** GitHub Free includes **2,000 free Actions minutes/month**, so 20-minute polling on a private repo will slightly exceed the free quota.
-  - If you want a **Private** repo, edit `.github/workflows/job_sniper.yml` and change the cron to `'*/30 * * * *'` (~1,440 runs/month, safely under 2,000 mins).
-- **Public Repo (Recommended for 20-min Free Tier):** Standard GitHub Actions minutes on **Public** repositories are **unlimited and free**.
-  - **Are my Telegram keys safe in a public repo?** **Yes!** Never put your token in code. Store `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` inside **GitHub Encrypted Secrets** (`Settings → Secrets and variables → Actions`). GitHub encrypts them and masks them in all logs.
+Job boards are noisy, slow to update, and flooded with senior roles. **Job Sniper Agent** solves this by querying **official, unauthenticated ATS endpoints** (Greenhouse, Lever, Ashby) alongside public remote feeds (Remotive, Arbeitnow) directly from **GitHub Actions**—eliminating the need for a local server, paid cloud VM, or risky browser automation.
 
----
-
-## Step 3: Push `Job_Sniper_Agent/` to GitHub & Activate
-
-1. Create a new GitHub repository (e.g., `job-sniper-agent`, **Public** recommended).
-2. Inside `Job_Sniper_Agent/`, push the files to GitHub:
-   ```bash
-   cd Job_Sniper_Agent
-   git init
-   git add .
-   git commit -m "Initial commit: Cloud Job Sniper Agent"
-   git branch -M main
-   git remote add origin https://github.com/thenishantraj/job-sniper-agent.git
-   git push -u origin main
-   ```
-3. On GitHub, go to your repository's **Settings → Secrets and variables → Actions → New repository secret**:
-   - Add `TELEGRAM_BOT_TOKEN` = *(your BotFather token)*
-   - Add `TELEGRAM_CHAT_ID` = *(your userinfobot numeric ID)*
-4. Go to the **Actions** tab → click **Cloud Job Sniper Agent** → click **Run workflow** to test it immediately!
-5. Once it's running in the cloud on GitHub, you can safely delete your local `Job_Sniper_Agent/` folder if you want zero local disk usage.
+### Key Highlights
+- **100% Serverless & Always-On:** Runs autonomously on GitHub Actions (`cron`) with zero local compute or database hosting required.
+- **Multi-ATS Ingestion:** Fetches live openings from **49+ product companies & startups** across Greenhouse, Lever, and Ashby APIs, plus Remotive and Arbeitnow.
+- **Smart Relevance & Seniority Filtering:**
+  - Automatically filters out senior/management roles (`Senior`, `Staff`, `Principal`, `Lead`, `3+ years`, etc.).
+  - Targets **India (Office / Hybrid / WFH)** and **Global/APAC Remote** opportunities while blocking country-restricted remote listings.
+  - Computes a **0–100% Match Score** using role title alignment, technical skill overlap, and entry-level signals.
+- **Stateful Deduplication without a Database:** Tracks seen job IDs in `seen_jobs.json` (capped at the latest 1,500 entries) and commits updates back to the repository via GitHub Actions.
+- **Actionable Telegram Alerts:** Sends clean HTML-formatted notifications with match score, matched skills, direct apply link, and a concise 4-line JD requirement summary.
 
 ---
 
-## Files Included
-- `profile_config.json` — Your target roles, preferred locations, fresher experience level, and verified skills (excluding C++).
-- `companies.json` — 49 product companies & startups using public Greenhouse, Lever, and Ashby ATS APIs.
-- `sniper.py` — Polite, lightweight fetcher (`1.5s` delay), seniority filter, `0–100%` match scorer, `seen_jobs.json` deduplicator (capped at 1,500 IDs), and Telegram HTML alert sender.
-- `seen_jobs.json` — Deduplication state automatically committed back by GitHub Actions.
-- `requirements.txt` — Only `requests` and `beautifulsoup4`.
-- `.github/workflows/job_sniper.yml` — Scheduled 20-minute runner + manual trigger.
+## 🏗️ System Architecture
+
+```mermaid
+flowchart LR
+    A[GitHub Actions Cron] --> B[sniper.py Engine]
+    B --> C[Greenhouse / Lever / Ashby APIs]
+    B --> D[Remotive & Arbeitnow Feeds]
+    C & D --> E[Seniority & Location Filter]
+    E --> F[0-100% Profile Match Scorer]
+    F --> G{Score >= 60% & New?}
+    G -- Yes --> H[Telegram Bot Alert]
+    G -- Update --> I[seen_jobs.json Auto-Commit]
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| **Core Language** | Python 3.11 |
+| **HTTP & Parsing** | `requests`, `beautifulsoup4` |
+| **Orchestration** | GitHub Actions (`schedule` + `workflow_dispatch`) |
+| **Notifications** | Telegram Bot API (HTML formatting) |
+| **State & Config** | JSON (`profile_config.json`, `companies.json`, `seen_jobs.json`) |
+
+---
+
+## 📁 Repository Structure
+
+```text
+job-sniper-agent/
+├── .github/workflows/
+│   └── job_sniper.yml      # Scheduled GitHub Actions workflow & auto-commit
+├── sniper.py               # ATS fetcher, filter, scorer, and Telegram notifier
+├── companies.json          # 49+ configured Greenhouse, Lever & Ashby slugs
+├── profile_config.json     # Target roles, locations & verified technical skills
+├── seen_jobs.json          # Deduplication state (auto-updated by CI)
+└── requirements.txt        # Minimal Python dependencies
+```
+
+---
+
+## 🚀 Quick Configuration
+
+1. Fork or clone this repository.
+2. Customize `profile_config.json` (target roles, locations, and skills) and `companies.json`.
+3. Add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` under **Settings → Secrets and variables → Actions**.
+4. Trigger **Run workflow** in the **Actions** tab or let the scheduled cron run automatically.
+
+---
+
+<div align="center">
+Built by <a href="https://github.com/thenishantraj">Nishant Raj</a>
+</div>
