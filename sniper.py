@@ -96,16 +96,13 @@ def extract_jd_summary(jd_text: str, max_lines: int = 4) -> str:
 
 INDIA_LOCATION_PATTERNS = re.compile(
     r"\b(india|bengaluru|bangalore|pune|noida|gurugram|gurgaon|hyderabad|"
-    r"mumbai|navi mumbai|thane|chennai|kolkata|delhi|new delhi|ncr|"
-    r"ahmedabad|jaipur|kochi|indore|chandigarh|trivandrum|thiruvananthapuram|"
-    r"coimbatore|nagpur|bhubaneswar|lucknow|patna|surat|vadodara|mysore|"
-    r"karnataka|maharashtra|telangana|tamil nadu|west bengal|uttar pradesh|"
-    r"haryana|kerala|gujarat|rajasthan|odisha|madhya pradesh|bihar|in-remote)\b",
+    r"mumbai|chennai|kolkata|delhi|ncr|ahmedabad|jaipur|kochi|indore|chandigarh|"
+    r"karnataka|maharashtra|telangana|tamil nadu|west bengal|uttar pradesh|haryana)\b",
     re.IGNORECASE,
 )
 
 GLOBAL_REMOTE_PATTERNS = re.compile(
-    r"\b(global|worldwide|anywhere|apac|work from anywhere)\b|^remote$|^remote\s*[-–/,]\s*remote$",
+    r"\b(global|worldwide|anywhere|apac)\b|^remote$|^remote\s*[-–/,]\s*remote$",
     re.IGNORECASE,
 )
 
@@ -123,10 +120,10 @@ def is_location_match(location_str: str, preferred_locations: List[str]) -> bool
     if not location_str:
         return False
     loc_clean = location_str.strip()
-    # 1. Always allow any job inside India (Office, Hybrid, or WFH/Remote)
+    # 1. Always allow any job in India (onsite, hybrid, or remote)
     if INDIA_LOCATION_PATTERNS.search(loc_clean):
         return True
-    # 2. Allow international remote ONLY if genuinely Global/APAC/Worldwide/Anywhere
+    # 2. Allow international remote ONLY if it's genuinely Global/APAC/Anywhere/plain Remote
     #    and NOT restricted to US/UK/Canada/Europe/etc.
     if "remote" in loc_clean.lower() or GLOBAL_REMOTE_PATTERNS.search(loc_clean):
         if FOREIGN_RESTRICTION_PATTERNS.search(loc_clean):
@@ -134,6 +131,7 @@ def is_location_match(location_str: str, preferred_locations: List[str]) -> bool
         if GLOBAL_REMOTE_PATTERNS.search(loc_clean) or loc_clean.lower() in {"remote", "work from home", "wfh", "anywhere"}:
             return True
     return False
+
 
 def score_job(title: str, jd_text: str, profile: Dict[str, Any]) -> Tuple[int, List[str]]:
     title_l = title.lower()
