@@ -104,12 +104,36 @@ INDIA_LOCATION_PATTERNS = re.compile(
     re.IGNORECASE,
 )
 
+GLOBAL_REMOTE_PATTERNS = re.compile(
+    r"\b(global|worldwide|anywhere|apac|work from anywhere)\b|^remote$|^remote\s*[-–/,]\s*remote$",
+    re.IGNORECASE,
+)
+
+FOREIGN_RESTRICTION_PATTERNS = re.compile(
+    r"\b(u\.?s\.?a?\.?|united states|us-remote|remote in us|canada|toronto|vancouver|"
+    r"united kingdom|u\.?k\.?|london|europe|emea|latam|brazil|mexico|germany|berlin|"
+    r"france|paris|poland|israel|tel aviv|korea|seoul|japan|tokyo|singapore|"
+    r"australia|sydney|san francisco|new york|seattle|chicago|austin|boston|"
+    r"foster city|california|texas|nyc|bay area|washington)\b",
+    re.IGNORECASE,
+)
+
 
 def is_location_match(location_str: str, preferred_locations: List[str]) -> bool:
     if not location_str:
         return False
-    return bool(INDIA_LOCATION_PATTERNS.search(location_str.strip()))
-
+    loc_clean = location_str.strip()
+    # 1. Always allow any job inside India (Office, Hybrid, or WFH/Remote)
+    if INDIA_LOCATION_PATTERNS.search(loc_clean):
+        return True
+    # 2. Allow international remote ONLY if genuinely Global/APAC/Worldwide/Anywhere
+    #    and NOT restricted to US/UK/Canada/Europe/etc.
+    if "remote" in loc_clean.lower() or GLOBAL_REMOTE_PATTERNS.search(loc_clean):
+        if FOREIGN_RESTRICTION_PATTERNS.search(loc_clean):
+            return False
+        if GLOBAL_REMOTE_PATTERNS.search(loc_clean) or loc_clean.lower() in {"remote", "work from home", "wfh", "anywhere"}:
+            return True
+    return False
 
 def score_job(title: str, jd_text: str, profile: Dict[str, Any]) -> Tuple[int, List[str]]:
     title_l = title.lower()
