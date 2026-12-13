@@ -94,11 +94,21 @@ def extract_jd_summary(jd_text: str, max_lines: int = 4) -> str:
     return "\n".join(selected) if selected else jd_text[:450]
 
 
+INDIA_LOCATION_PATTERNS = re.compile(
+    r"\b(india|bengaluru|bangalore|pune|noida|gurugram|gurgaon|hyderabad|"
+    r"mumbai|navi mumbai|thane|chennai|kolkata|delhi|new delhi|ncr|"
+    r"ahmedabad|jaipur|kochi|indore|chandigarh|trivandrum|thiruvananthapuram|"
+    r"coimbatore|nagpur|bhubaneswar|lucknow|patna|surat|vadodara|mysore|"
+    r"karnataka|maharashtra|telangana|tamil nadu|west bengal|uttar pradesh|"
+    r"haryana|kerala|gujarat|rajasthan|odisha|madhya pradesh|bihar|in-remote)\b",
+    re.IGNORECASE,
+)
+
+
 def is_location_match(location_str: str, preferred_locations: List[str]) -> bool:
     if not location_str:
         return False
-    loc_lower = location_str.lower()
-    return any(pref.lower() in loc_lower for pref in preferred_locations)
+    return bool(INDIA_LOCATION_PATTERNS.search(location_str.strip()))
 
 
 def score_job(title: str, jd_text: str, profile: Dict[str, Any]) -> Tuple[int, List[str]]:
