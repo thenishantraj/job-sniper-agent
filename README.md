@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎯 Job Sniper Agent
+#  Job Sniper Agent
 
 **Serverless, Cloud-Hosted Automated Job Discovery & Alert Engine**
 
