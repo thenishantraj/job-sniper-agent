@@ -208,60 +208,7 @@ def fetch_workday(boards: List[Dict[str, str]], max_hours_old: int = 6) -> List[
     return []
 
 
-<<<<<<< Updated upstream
-def fetch_workday(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
-    """Fetch Workday postings sequentially with 1 query per company and a polite 1.8s delay."""
-    jobs: List[Dict[str, str]] = []
-    seen_paths = set()
-    for comp in boards:
-        tenant = comp.get("tenant", "")
-        wd = comp.get("wd", "wd5")
-        board = comp.get("board", "")
-        if not tenant or not board:
-            continue
-        base_host = f"https://{tenant}.{wd}.myworkdayjobs.com"
-        api_url = f"{base_host}/wday/cxs/{tenant}/{board}/jobs"
-        wd_headers = {
-            **HEADERS,
-            "Content-Type": "application/json",
-            "Accept": "application/json",
-            "Origin": base_host,
-            "Referer": f"{base_host}/{board}",
-        }
-        payload = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "India"}
-        try:
-            resp = requests.post(api_url, headers=wd_headers, json=payload, timeout=12)
-            if resp.status_code in (400, 404, 429):
-                print(f"[Workday WARNING] {comp['name']} ({tenant}.{wd}/{board}) -> HTTP {resp.status_code}")
-            elif resp.status_code == 200:
-                data = resp.json()
-                for j in data.get("jobPostings", []):
-                    ext_path = j.get("externalPath", "")
-                    unique_key = f"{tenant}_{ext_path}"
-                    if not ext_path or unique_key in seen_paths:
-                        continue
-                    loc = j.get("locationsText", "") or "India"
-                    seen_paths.add(unique_key)
-                    title = j.get("title", "")
-                    apply_url = f"{base_host}/en-US/{board}{ext_path}"
-                    jobs.append({
-                        "id": f"wd_{tenant}_{ext_path}",
-                        "company": comp["name"],
-                        "title": title,
-                        "location": loc,
-                        "url": apply_url,
-                        "jd": f"{title} {loc} {j.get('postedOn', '')}",
-                        "source": "Workday",
-                    })
-        except Exception as exc:
-            print(f"[Workday WARNING] {comp['name']} ({tenant}.{wd}/{board}) error: {exc}")
-        time.sleep(1.8)
-    return jobs
-
-def fetch_public_feeds() -> List[Dict[str, str]]:
-=======
 def fetch_public_feeds(max_hours_old: int = 6) -> List[Dict[str, str]]:
->>>>>>> Stashed changes
     jobs: List[Dict[str, str]] = []
     for cat in ("software-dev", "data"):
         data = polite_get(f"https://remotive.com/api/remote-jobs?category={cat}&limit=40")
