@@ -218,6 +218,8 @@ def main() -> None:
         ("RSSDorks", fetch_rss_dorks, None),
     ]
 
+    raw_counts: Dict[str, int] = {}
+    matched_counts: Dict[str, int] = {}
     all_jobs: List[Dict[str, str]] = []
     with ThreadPoolExecutor(max_workers=6) as executor:
         future_map = {}
@@ -230,6 +232,9 @@ def main() -> None:
             try:
                 res = fut.result()
                 print(f"[{name}] fetched {len(res)} listings.")
+                for j in res:
+                    src = j.get("source", name)
+                    raw_counts[src] = raw_counts.get(src, 0) + 1
                 all_jobs.extend(res)
             except Exception as exc:
                 print(f"[{name}] error: {exc}")
@@ -259,6 +264,8 @@ def main() -> None:
             continue
 
         new_matches += 1
+        src = job.get("source", "Other")
+        matched_counts[src] = matched_counts.get(src, 0) + 1
         seen_ids.append(jid)
         seen_set.add(jid)
 
@@ -274,6 +281,22 @@ def main() -> None:
         seen_ids = seen_ids[-MAX_SEEN_IDS:]
     save_json(SEEN_PATH, seen_ids)
 
+    portal_order = [
+        ("Greenhouse", ["Greenhouse"]),
+        ("Lever", ["Lever"]),
+        ("Ashby", ["Ashby"]),
+        ("SmartRecruiters", ["SmartRecruiters"]),
+        ("Workday", ["Workday"]),
+        ("Indeed", ["Indeed"]),
+        ("Search/RSS", ["LinkedIn (Public)", "Darwinbox", "Career Portal"]),
+        ("PublicFeeds", ["Remotive", "Arbeitnow"]),
+    ]
+    summary_parts = []
+    for label, keys in portal_order:
+        r_cnt = sum(raw_counts.get(k, 0) for k in keys)
+        m_cnt = sum(matched_counts.get(k, 0) for k in keys)
+        summary_parts.append(f"{label}: {r_cnt}->{m_cnt}")
+    print("Portal Breakdown (Raw->Matched) | " + " | ".join(summary_parts))
     print(f"Done. New matches: {new_matches}, Telegram alerts sent: {alerts_sent}, Seen tracked: {len(seen_ids)}")
 
 

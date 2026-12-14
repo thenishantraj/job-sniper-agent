@@ -27,7 +27,7 @@ def fetch_jobspy_boards() -> List[Dict[str, str]]:
     for term in SEARCH_TERMS:
         try:
             df = scrape_jobs(
-                site_name=["indeed", "google"],
+                site_name=["indeed"],
                 search_term=term,
                 location="India",
                 results_wanted=12,

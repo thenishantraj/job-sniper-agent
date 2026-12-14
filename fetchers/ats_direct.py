@@ -117,71 +117,116 @@ def fetch_ashby(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
     return jobs
 
 
+def _parse_sr_postings(slug: str, comp_name: str, data: Dict[str, Any]) -> List[Dict[str, str]]:
+    out: List[Dict[str, str]] = []
+    for j in data.get("content", []):
+        loc_obj = j.get("location") or {}
+        city = loc_obj.get("city", "")
+        country = loc_obj.get("country", "")
+        loc = ", ".join(x for x in [city, country] if x)
+        if country.lower() == "in" and "india" not in loc.lower():
+            loc = f"{loc}, India".strip(", ")
+        if loc_obj.get("remote"):
+            loc = f"{loc} (Remote)".strip()
+        pid = j.get("id", "")
+        out.append({
+            "id": f"sr_{slug}_{pid}",
+            "company": comp_name,
+            "title": j.get("name", ""),
+            "location": loc or "India",
+            "url": f"https://jobs.smartrecruiters.com/{slug}/{pid}",
+            "jd": f"{j.get('name', '')} {(j.get('department') or {}).get('label', '')} {loc}",
+            "source": "SmartRecruiters",
+        })
+    return out
+
+
 def fetch_smartrecruiters(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
     jobs: List[Dict[str, str]] = []
     for comp in boards:
         slug = comp.get("slug", "")
         if not slug:
             continue
-        data = polite_get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=50")
-        if data and isinstance(data.get("content"), list):
-            for j in data["content"]:
-                loc_obj = j.get("location") or {}
-                city = loc_obj.get("city", "")
-                country = loc_obj.get("country", "")
-                loc = ", ".join(x for x in [city, country] if x)
-                if loc_obj.get("remote"):
-                    loc = f"{loc} (Remote)".strip()
-                pid = j.get("id", "")
-                jobs.append({
-                    "id": f"sr_{slug}_{pid}",
-                    "company": comp["name"],
-                    "title": j.get("name", ""),
-                    "location": loc,
-                    "url": f"https://jobs.smartrecruiters.com/{slug}/{pid}",
-                    "jd": f"{j.get('name', '')} { (j.get('department') or {}).get('label', '') } {loc}",
-                    "source": "SmartRecruiters",
-                })
+        url_in = f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?country=in&limit=100"
+        try:
+            resp = requests.get(url_in, headers=HEADERS, timeout=12)
+            if resp.status_code in (400, 404):
+                print(f"[SmartRecruiters WARNING] {comp['name']} ({slug}) returned HTTP {resp.status_code}")
+            elif resp.status_code == 200:
+                data = resp.json()
+                parsed = _parse_sr_postings(slug, comp["name"], data)
+                if not parsed:
+                    # Fallback to ?q=India&limit=100
+                    url_q = f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?q=India&limit=100"
+                    resp_q = requests.get(url_q, headers=HEADERS, timeout=12)
+                    if resp_q.status_code == 200:
+                        parsed = _parse_sr_postings(slug, comp["name"], resp_q.json())
+                jobs.extend(parsed)
+        except Exception as exc:
+            print(f"[SmartRecruiters WARNING] {comp['name']} ({slug}) error: {exc}")
         time.sleep(REQUEST_DELAY)
     return jobs
 
 
+INDIA_CITY_RE = re.compile(
+    r"\b(india|bengaluru|bangalore|pune|hyderabad|gurugram|gurgaon|noida|mumbai|chennai|kolkata)\b",
+    re.IGNORECASE,
+)
+
+
 def fetch_workday(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
     jobs: List[Dict[str, str]] = []
-    wd_headers = {
-        **HEADERS,
-        "Content-Type": "application/json",
-        "Accept": "application/json",
-    }
+    seen_paths = set()
     for comp in boards:
         tenant = comp.get("tenant", "")
         wd = comp.get("wd", "wd5")
         board = comp.get("board", "")
         if not tenant or not board:
             continue
-        api_url = f"https://{tenant}.{wd}.myworkdayjobs.com/wday/cxs/{tenant}/{board}/jobs"
-        payload = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "India"}
-        try:
-            resp = requests.post(api_url, headers=wd_headers, json=payload, timeout=12)
-            if resp.status_code == 200:
-                data = resp.json()
-                for j in data.get("jobPostings", []):
-                    ext_path = j.get("externalPath", "")
-                    loc = j.get("locationsText", "") or "India"
-                    title = j.get("title", "")
-                    apply_url = f"https://{tenant}.{wd}.myworkdayjobs.com/en-US/{board}{ext_path}"
-                    jobs.append({
-                        "id": f"wd_{tenant}_{ext_path}",
-                        "company": comp["name"],
-                        "title": title,
-                        "location": loc,
-                        "url": apply_url,
-                        "jd": f"{title} {loc} {j.get('postedOn', '')}",
-                        "source": "Workday",
-                    })
-        except Exception:
-            pass
-        time.sleep(REQUEST_DELAY)
+        base_host = f"https://{tenant}.{wd}.myworkdayjobs.com"
+        api_url = f"{base_host}/wday/cxs/{tenant}/{board}/jobs"
+        wd_headers = {
+            **HEADERS,
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+            "Origin": base_host,
+            "Referer": f"{base_host}/{board}",
+        }
+        for search_term in ("India", "Software"):
+            payload = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": search_term}
+            try:
+                resp = requests.post(api_url, headers=wd_headers, json=payload, timeout=12)
+                if resp.status_code in (400, 404, 429):
+                    print(f"[Workday WARNING] {comp['name']} ({tenant}.{wd}/{board}) [{search_term}] -> HTTP {resp.status_code}")
+                    if resp.status_code in (400, 404, 429):
+                        break
+                elif resp.status_code == 200:
+                    data = resp.json()
+                    for j in data.get("jobPostings", []):
+                        ext_path = j.get("externalPath", "")
+                        unique_key = f"{tenant}_{ext_path}"
+                        if not ext_path or unique_key in seen_paths:
+                            continue
+                        loc = j.get("locationsText", "") or ""
+                        if search_term == "Software" and not INDIA_CITY_RE.search(loc):
+                            continue
+                        if not loc:
+                            loc = "India"
+                        seen_paths.add(unique_key)
+                        title = j.get("title", "")
+                        apply_url = f"{base_host}/en-US/{board}{ext_path}"
+                        jobs.append({
+                            "id": f"wd_{tenant}_{ext_path}",
+                            "company": comp["name"],
+                            "title": title,
+                            "location": loc,
+                            "url": apply_url,
+                            "jd": f"{title} {loc} {j.get('postedOn', '')}",
+                            "source": "Workday",
+                        })
+            except Exception as exc:
+                print(f"[Workday WARNING] {comp['name']} ({tenant}.{wd}/{board}) error: {exc}")
+            time.sleep(1.2)
     return jobs
 
 
