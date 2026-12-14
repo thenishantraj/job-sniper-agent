@@ -115,7 +115,7 @@ def fetch_rss_dorks(max_hours_old: int = 6) -> List[Dict[str, str]]:
                 if resp.status_code != 200:
                     continue
                 feed = feedparser.parse(resp.text)
-                for entry in feed.entries[:18]:
+                for entry in feed.entries[:30]:
                     if not _entry_within_hours(entry, effective_hours):
                         continue
                     title = (entry.get("title") or "").strip()
