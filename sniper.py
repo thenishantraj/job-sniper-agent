@@ -1,9 +1,10 @@
 """
-Cloud-Hosted Job Sniper Agent (GitHub Actions + Telegram)
-Fetches public ATS boards (Greenhouse, Lever, Ashby) + public remote/India feeds,
-filters for fresher/entry-level relevance, scores against profile_config.json,
-deduplicates via seen_jobs.json, and sends instant Telegram alerts.
+Cloud-Hosted Multi-Portal Job Sniper Agent (GitHub Actions + Telegram)
+Concurrently fetches from Greenhouse, Lever, Ashby, SmartRecruiters, Workday,
+Remotive, Arbeitnow, Indeed India, Google Jobs (guest mode), and Public RSS Dorks
+(LinkedIn public views & Darwinbox — zero login/cookies, 100% account-safe).
 """
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import html
 import json
 import os
@@ -13,25 +14,25 @@ from datetime import datetime, timezone
 from typing import Any, Dict, List, Tuple
 
 import requests
-from bs4 import BeautifulSoup
+
+from fetchers.ats_direct import (
+    fetch_ashby,
+    fetch_greenhouse,
+    fetch_lever,
+    fetch_public_feeds,
+    fetch_smartrecruiters,
+    fetch_workday,
+)
+from fetchers.job_boards import fetch_jobspy_boards
+from fetchers.search_dorks import fetch_rss_dorks
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PROFILE_PATH = os.path.join(BASE_DIR, "profile_config.json")
 COMPANIES_PATH = os.path.join(BASE_DIR, "companies.json")
 SEEN_PATH = os.path.join(BASE_DIR, "seen_jobs.json")
 
-REQUEST_DELAY = 1.5
 MAX_SEEN_IDS = 1500
-MIN_MATCH_SCORE = 60
-
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/124.0.0.0 Safari/537.36"
-    ),
-    "Accept": "application/json, text/html;q=0.9,*/*;q=0.8",
-}
+MIN_MATCH_SCORE = 45
 
 SENIOR_PATTERNS = re.compile(
     r"\b(senior|sr\.?|staff|principal|lead|manager|director|head|architect|"
@@ -42,7 +43,31 @@ SENIOR_PATTERNS = re.compile(
 
 FRESHER_PATTERNS = re.compile(
     r"\b(fresher|entry[\s-]?level|graduate|new grad|junior|jr\.?|associate|"
-    r"0[\s-]?1\s*years?|0[\s-]?2\s*years?|sde[\s-]?1|sde[\s-]?i)\b",
+    r"trainee|get|0[\s-]?1\s*years?|0[\s-]?2\s*years?|sde[\s-]?1|sde[\s-]?i)\b",
+    re.IGNORECASE,
+)
+
+INDIA_LOCATION_PATTERNS = re.compile(
+    r"\b(india|bengaluru|bangalore|pune|noida|gurugram|gurgaon|hyderabad|"
+    r"mumbai|navi mumbai|thane|chennai|kolkata|delhi|new delhi|ncr|"
+    r"ahmedabad|jaipur|kochi|indore|chandigarh|trivandrum|thiruvananthapuram|"
+    r"coimbatore|nagpur|bhubaneswar|lucknow|patna|surat|vadodara|mysore|"
+    r"karnataka|maharashtra|telangana|tamil nadu|west bengal|uttar pradesh|"
+    r"haryana|kerala|gujarat|rajasthan|odisha|madhya pradesh|bihar|in-remote)\b",
+    re.IGNORECASE,
+)
+
+GLOBAL_REMOTE_PATTERNS = re.compile(
+    r"\b(global|worldwide|anywhere|apac|work from anywhere)\b|^remote$|^remote\s*[-–/,]\s*remote$",
+    re.IGNORECASE,
+)
+
+FOREIGN_RESTRICTION_PATTERNS = re.compile(
+    r"\b(u\.?s\.?a?\.?|united states|us-remote|remote in us|canada|toronto|vancouver|"
+    r"united kingdom|u\.?k\.?|london|europe|emea|latam|brazil|mexico|germany|berlin|"
+    r"france|paris|poland|israel|tel aviv|korea|seoul|japan|tokyo|singapore|"
+    r"australia|sydney|san francisco|new york|seattle|chicago|austin|boston|"
+    r"foster city|california|texas|nyc|bay area|washington)\b",
     re.IGNORECASE,
 )
 
@@ -57,15 +82,6 @@ def load_json(path: str, default: Any) -> Any:
 def save_json(path: str, data: Any) -> None:
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
-
-
-def clean_html(raw_html: str) -> str:
-    if not raw_html:
-        return ""
-    unescaped = html.unescape(raw_html)
-    soup = BeautifulSoup(unescaped, "html.parser")
-    text = soup.get_text(separator=" ")
-    return re.sub(r"\s+", " ", text).strip()
 
 
 def extract_jd_summary(jd_text: str, max_lines: int = 4) -> str:
@@ -94,37 +110,12 @@ def extract_jd_summary(jd_text: str, max_lines: int = 4) -> str:
     return "\n".join(selected) if selected else jd_text[:450]
 
 
-INDIA_LOCATION_PATTERNS = re.compile(
-    r"\b(india|bengaluru|bangalore|pune|noida|gurugram|gurgaon|hyderabad|"
-    r"mumbai|chennai|kolkata|delhi|ncr|ahmedabad|jaipur|kochi|indore|chandigarh|"
-    r"karnataka|maharashtra|telangana|tamil nadu|west bengal|uttar pradesh|haryana)\b",
-    re.IGNORECASE,
-)
-
-GLOBAL_REMOTE_PATTERNS = re.compile(
-    r"\b(global|worldwide|anywhere|apac)\b|^remote$|^remote\s*[-–/,]\s*remote$",
-    re.IGNORECASE,
-)
-
-FOREIGN_RESTRICTION_PATTERNS = re.compile(
-    r"\b(u\.?s\.?a?\.?|united states|us-remote|remote in us|canada|toronto|vancouver|"
-    r"united kingdom|u\.?k\.?|london|europe|emea|latam|brazil|mexico|germany|berlin|"
-    r"france|paris|poland|israel|tel aviv|korea|seoul|japan|tokyo|singapore|"
-    r"australia|sydney|san francisco|new york|seattle|chicago|austin|boston|"
-    r"foster city|california|texas|nyc|bay area|washington)\b",
-    re.IGNORECASE,
-)
-
-
-def is_location_match(location_str: str, preferred_locations: List[str]) -> bool:
+def is_location_match(location_str: str) -> bool:
     if not location_str:
         return False
     loc_clean = location_str.strip()
-    # 1. Always allow any job in India (onsite, hybrid, or remote)
     if INDIA_LOCATION_PATTERNS.search(loc_clean):
         return True
-    # 2. Allow international remote ONLY if it's genuinely Global/APAC/Anywhere/plain Remote
-    #    and NOT restricted to US/UK/Canada/Europe/etc.
     if "remote" in loc_clean.lower() or GLOBAL_REMOTE_PATTERNS.search(loc_clean):
         if FOREIGN_RESTRICTION_PATTERNS.search(loc_clean):
             return False
@@ -144,16 +135,21 @@ def score_job(title: str, jd_text: str, profile: Dict[str, Any]) -> Tuple[int, L
             role_score = 40
             break
     if role_score == 0:
-        core_title_words = ["software", "backend", "python", "developer", "engineer", "ai", "ml", "data", "analyst", "sde"]
+        core_title_words = [
+            "software", "backend", "python", "developer", "engineer",
+            "ai", "ml", "data", "analyst", "sde", "trainee",
+        ]
         hits = sum(1 for w in core_title_words if re.search(rf"\b{w}\b", title_l))
         role_score = min(35, hits * 15)
 
     if role_score == 0:
         return (0, [])
 
-    # 2. Technical skill overlap (up to 45 pts)
+    # 2. Technical skill overlap (up to 45 pts, strictly excluding C++)
     matched_skills = []
     for skill in profile.get("skills", []):
+        if skill.strip().lower() == "c++":
+            continue
         pattern = re.compile(rf"(?<![a-z0-9]){re.escape(skill.lower())}(?![a-z0-9])")
         if pattern.search(combined_l):
             matched_skills.append(skill)
@@ -167,120 +163,6 @@ def score_job(title: str, jd_text: str, profile: Dict[str, Any]) -> Tuple[int, L
     return (total, matched_skills[:10])
 
 
-def polite_get(url: str) -> Any:
-    try:
-        resp = requests.get(url, headers=HEADERS, timeout=15)
-        if resp.status_code == 200:
-            return resp.json()
-    except Exception:
-        return None
-    return None
-
-
-def fetch_greenhouse(company: Dict[str, str]) -> List[Dict[str, str]]:
-    url = f"https://boards-api.greenhouse.io/v1/boards/{company['slug']}/jobs?content=true"
-    data = polite_get(url)
-    if not data or "jobs" not in data:
-        return []
-    jobs = []
-    for j in data["jobs"]:
-        loc = (j.get("location") or {}).get("name", "")
-        jobs.append({
-            "id": f"gh_{company['slug']}_{j.get('id')}",
-            "company": company["name"],
-            "title": j.get("title", ""),
-            "location": loc,
-            "url": j.get("absolute_url", ""),
-            "jd": clean_html(j.get("content", "")),
-            "source": "Greenhouse",
-        })
-    return jobs
-
-
-def fetch_lever(company: Dict[str, str]) -> List[Dict[str, str]]:
-    url = f"https://api.lever.co/v0/postings/{company['slug']}?mode=json"
-    data = polite_get(url)
-    if not isinstance(data, list):
-        return []
-    jobs = []
-    for j in data:
-        cats = j.get("categories") or {}
-        loc = cats.get("location", "") or ", ".join(cats.get("allLocations") or [])
-        jd_raw = f"{j.get('descriptionPlain', '')} {j.get('additionalPlain', '')}"
-        if not jd_raw.strip():
-            jd_raw = clean_html(j.get("description", ""))
-        jobs.append({
-            "id": f"lv_{company['slug']}_{j.get('id')}",
-            "company": company["name"],
-            "title": j.get("text", ""),
-            "location": loc,
-            "url": j.get("hostedUrl", ""),
-            "jd": jd_raw.strip(),
-            "source": "Lever",
-        })
-    return jobs
-
-
-def fetch_ashby(company: Dict[str, str]) -> List[Dict[str, str]]:
-    url = f"https://api.ashbyhq.com/posting-api/job-board/{company['slug']}"
-    data = polite_get(url)
-    if not data or "jobs" not in data:
-        return []
-    jobs = []
-    for j in data["jobs"]:
-        loc = j.get("location", "")
-        if j.get("isRemote") and "remote" not in loc.lower():
-            loc = f"{loc} (Remote)".strip()
-        jobs.append({
-            "id": f"ash_{company['slug']}_{j.get('id')}",
-            "company": company["name"],
-            "title": j.get("title", ""),
-            "location": loc,
-            "url": j.get("jobUrl", "") or j.get("applyUrl", ""),
-            "jd": clean_html(j.get("descriptionHtml", "") or j.get("descriptionPlain", "")),
-            "source": "Ashby",
-        })
-    return jobs
-
-
-def fetch_public_feeds() -> List[Dict[str, str]]:
-    jobs = []
-    # Remotive Software Dev & Data feeds
-    for cat in ("software-dev", "data"):
-        data = polite_get(f"https://remotive.com/api/remote-jobs?category={cat}&limit=40")
-        if data and isinstance(data.get("jobs"), list):
-            for j in data["jobs"]:
-                loc = j.get("candidate_required_location", "") or "Remote"
-                jobs.append({
-                    "id": f"remotive_{j.get('id')}",
-                    "company": j.get("company_name", "Unknown"),
-                    "title": j.get("title", ""),
-                    "location": loc,
-                    "url": j.get("url", ""),
-                    "jd": clean_html(j.get("description", "")),
-                    "source": "Remotive",
-                })
-        time.sleep(REQUEST_DELAY)
-
-    # Arbeitnow public feed
-    an_data = polite_get("https://www.arbeitnow.com/api/job-board-api")
-    if an_data and isinstance(an_data.get("data"), list):
-        for j in an_data["data"][:60]:
-            loc = j.get("location", "")
-            if j.get("remote") and "remote" not in loc.lower():
-                loc = f"{loc} (Remote)".strip()
-            jobs.append({
-                "id": f"arbeitnow_{j.get('slug')}",
-                "company": j.get("company_name", "Unknown"),
-                "title": j.get("title", ""),
-                "location": loc,
-                "url": j.get("url", ""),
-                "jd": clean_html(j.get("description", "")),
-                "source": "Arbeitnow",
-            })
-    return jobs
-
-
 def send_telegram_alert(token: str, chat_id: str, job: Dict[str, Any]) -> bool:
     url = f"https://api.telegram.org/bot{token}/sendMessage"
     skills_str = ", ".join(job["matched_skills"]) if job["matched_skills"] else "General Engineering Fit"
@@ -288,7 +170,7 @@ def send_telegram_alert(token: str, chat_id: str, job: Dict[str, Any]) -> bool:
 
     message = (
         f"🎯 <b>{html.escape(job['company'])}</b> — <b>{html.escape(job['title'])}</b>\n"
-        f"📍 <b>Location:</b> {html.escape(job['location'] or 'Remote / India')} | <b>ATS:</b> {html.escape(job['source'])}\n"
+        f"📍 <b>Location:</b> {html.escape(job['location'] or 'India')} | 🌐 <b>Portal:</b> {html.escape(job['source'])}\n"
         f"📊 <b>Match Score:</b> <b>{job['score']}%</b>\n"
         f"🛠 <b>Matched Skills:</b> {html.escape(skills_str)}\n\n"
         f"📝 <b>Key Requirements (Copy to ATS Resume Forge):</b>\n"
@@ -312,39 +194,53 @@ def send_telegram_alert(token: str, chat_id: str, job: Dict[str, Any]) -> bool:
 
 
 def main() -> None:
+    start_ts = time.time()
     profile = load_json(PROFILE_PATH, {})
-    companies = load_json(COMPANIES_PATH, [])
+    companies_data = load_json(COMPANIES_PATH, {})
     seen_ids: List[str] = load_json(SEEN_PATH, [])
     seen_set = set(seen_ids)
+
+    ats_boards = companies_data.get("ats_boards", {}) if isinstance(companies_data, dict) else {}
 
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
     if not token or not chat_id:
         print("WARNING: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID not set. Running in dry-run log mode.")
 
+    tasks = [
+        ("Greenhouse", fetch_greenhouse, ats_boards.get("greenhouse", [])),
+        ("Lever", fetch_lever, ats_boards.get("lever", [])),
+        ("Ashby", fetch_ashby, ats_boards.get("ashby", [])),
+        ("SmartRecruiters", fetch_smartrecruiters, ats_boards.get("smartrecruiters", [])),
+        ("Workday", fetch_workday, ats_boards.get("workday", [])),
+        ("PublicFeeds", fetch_public_feeds, None),
+        ("JobSpy", fetch_jobspy_boards, None),
+        ("RSSDorks", fetch_rss_dorks, None),
+    ]
+
     all_jobs: List[Dict[str, str]] = []
-    fetchers = {
-        "greenhouse": fetch_greenhouse,
-        "lever": fetch_lever,
-        "ashby": fetch_ashby,
-    }
+    with ThreadPoolExecutor(max_workers=6) as executor:
+        future_map = {}
+        for name, fn, arg in tasks:
+            fut = executor.submit(fn, arg) if arg is not None else executor.submit(fn)
+            future_map[fut] = name
 
-    for comp in companies:
-        ats = comp.get("ats", "").lower()
-        fn = fetchers.get(ats)
-        if fn:
-            all_jobs.extend(fn(comp))
-            time.sleep(REQUEST_DELAY)
+        for fut in as_completed(future_map):
+            name = future_map[fut]
+            try:
+                res = fut.result()
+                print(f"[{name}] fetched {len(res)} listings.")
+                all_jobs.extend(res)
+            except Exception as exc:
+                print(f"[{name}] error: {exc}")
 
-    all_jobs.extend(fetch_public_feeds())
-    print(f"[{datetime.now(timezone.utc).isoformat()}] Fetched {len(all_jobs)} total listings.")
+    print(f"[{datetime.now(timezone.utc).isoformat()}] Total fetched: {len(all_jobs)} in {time.time() - start_ts:.1f}s.")
 
-    preferred_locations = profile.get("preferred_locations", [])
     alerts_sent = 0
     new_matches = 0
 
     for job in all_jobs:
-        jid = job["id"]
+        jid = job.get("id", "")
         if not jid or jid in seen_set:
             continue
 
@@ -352,12 +248,10 @@ def main() -> None:
         jd = job.get("jd", "")
         location = job.get("location", "")
 
-        # Skip senior / experienced roles
         if SENIOR_PATTERNS.search(title) or SENIOR_PATTERNS.search(jd[:1200]):
             continue
 
-        # Location relevance filter
-        if not is_location_match(location, preferred_locations):
+        if not is_location_match(location):
             continue
 
         score, matched_skills = score_job(title, jd, profile)
@@ -369,14 +263,13 @@ def main() -> None:
         seen_set.add(jid)
 
         job_payload = {**job, "score": score, "matched_skills": matched_skills}
-        print(f"MATCH ({score}%): {job['company']} - {title} [{location}]")
+        print(f"MATCH ({score}% | {job['source']}): {job['company']} - {title} [{location}]")
 
         if token and chat_id:
             if send_telegram_alert(token, chat_id, job_payload):
                 alerts_sent += 1
-            time.sleep(0.5)
+            time.sleep(0.35)
 
-    # Cap seen_jobs.json to latest 1,500 IDs
     if len(seen_ids) > MAX_SEEN_IDS:
         seen_ids = seen_ids[-MAX_SEEN_IDS:]
     save_json(SEEN_PATH, seen_ids)
