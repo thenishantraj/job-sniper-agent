@@ -1,11 +1,9 @@
 """
 Public RSS & Search Dork fetcher for:
 1. Public LinkedIn job views (zero login/cookies)
-2. Workday portals (site:myworkdayjobs.com — replaces rate-limited direct POSTs)
+2. Workday portals (site:myworkdayjobs.com + 6 company-batch queries covering 70+ India employers)
 3. Darwinbox portals (site:darwinbox.in)
-4. Dedicated VIP Radar for Top Indian IT, Consulting & Big-4 Employers:
-   TCS (NQT/Off-Campus), HCLTech, Accenture, Capgemini, Cognizant, PwC,
-   Deloitte, EY, KPMG, Tech Mahindra, LTIMindtree, L&T, Wipro, Infosys, IBM.
+4. Dedicated VIP Radar for Top Indian IT, Consulting & Big-4 Employers
 """
 from calendar import timegm
 from datetime import datetime, timezone
@@ -30,10 +28,40 @@ RSS_QUERIES = [
         "LinkedIn (Public)",
         'site:linkedin.com/jobs/view ("Software Engineer" OR "Python" OR "Backend" OR "AI" OR "Data Analyst" OR "Technical Support" OR "QA") "India"',
     ),
+    # --- Workday: 2 Broad Location Queries + 6 Company-Batch Queries (70+ India employers) ---
     (
         "Workday",
-        'site:myworkdayjobs.com ("India" OR "Bengaluru" OR "Hyderabad" OR "Pune" OR "Kolkata") ("Graduate" OR "Associate" OR "Analyst" OR "Software" OR "Engineer" OR "Fresher")',
+        'site:myworkdayjobs.com "India" ("Software" OR "Engineer" OR "Developer" OR "Analyst" OR "Graduate" OR "Support")',
     ),
+    (
+        "Workday",
+        'site:myworkdayjobs.com ("Bengaluru" OR "Hyderabad" OR "Pune" OR "Gurugram" OR "Noida" OR "Mumbai" OR "Chennai" OR "Kolkata") ("Associate" OR "Trainee" OR "Fresher" OR "Engineer" OR "Analyst")',
+    ),
+    (
+        "Workday",
+        '"myworkdayjobs.com" ("Accenture" OR "Deloitte" OR "PwC" OR "EY" OR "KPMG" OR "Capgemini" OR "Cognizant" OR "Infosys" OR "HCLTech" OR "Tech Mahindra" OR "DXC" OR "NTT DATA" OR "Publicis Sapient" OR "Thoughtworks") "India"',
+    ),
+    (
+        "Workday",
+        '"myworkdayjobs.com" ("Barclays" OR "Citi" OR "Morgan Stanley" OR "Goldman Sachs" OR "JPMorgan" OR "Bank of America" OR "Wells Fargo" OR "HSBC" OR "Deutsche Bank" OR "UBS" OR "Standard Chartered" OR "BNY" OR "Northern Trust") "India"',
+    ),
+    (
+        "Workday",
+        '"myworkdayjobs.com" ("Fidelity" OR "American Express" OR "Visa" OR "Mastercard" OR "PayPal" OR "BlackRock" OR "State Street" OR "S&P Global" OR "Moody\'s" OR "Morningstar" OR "FIS" OR "Fiserv" OR "Broadridge") "India"',
+    ),
+    (
+        "Workday",
+        '"myworkdayjobs.com" ("Salesforce" OR "Adobe" OR "ServiceNow" OR "VMware" OR "Broadcom" OR "Dell" OR "HP" OR "HPE" OR "Cisco" OR "Palo Alto Networks" OR "CrowdStrike" OR "NetApp" OR "Nutanix" OR "Intuit" OR "Autodesk") "India"',
+    ),
+    (
+        "Workday",
+        '"myworkdayjobs.com" ("NVIDIA" OR "Intel" OR "Qualcomm" OR "AMD" OR "Texas Instruments" OR "Micron" OR "Applied Materials" OR "Synopsys" OR "Cadence" OR "NXP" OR "Marvell" OR "Western Digital") "India"',
+    ),
+    (
+        "Workday",
+        '"myworkdayjobs.com" ("Walmart" OR "Target" OR "Lowes" OR "Tesco" OR "Bosch" OR "Continental" OR "Mercedes-Benz" OR "Volvo" OR "Honeywell" OR "Siemens" OR "Schneider Electric" OR "Philips" OR "GE HealthCare" OR "Medtronic" OR "Sanofi" OR "Abbott") "India"',
+    ),
+    # --- Darwinbox & VIP Radar ---
     (
         "Darwinbox",
         'site:darwinbox.in ("Software Engineer" OR "Developer" OR "Analyst" OR "Graduate Engineer Trainee" OR "Technical Support") "India"',
@@ -69,9 +97,13 @@ def _entry_within_hours(entry: Dict, max_hours_old: int) -> bool:
 
 def fetch_rss_dorks(max_hours_old: int = 6) -> List[Dict[str, str]]:
     jobs: List[Dict[str, str]] = []
-    days_param = max(1, (int(max_hours_old or 6) + 23) // 24)
+    seen_uids = set()
 
     for source_label, query in RSS_QUERIES:
+        # Use at least 48h freshness window for Workday search-indexed pages
+        effective_hours = max(int(max_hours_old or 6), 48) if source_label == "Workday" else int(max_hours_old or 6)
+        days_param = max(1, (effective_hours + 23) // 24)
+
         encoded = quote_plus(query)
         urls = [
             f"https://news.google.com/rss/search?q={encoded}+when:{days_param}d&hl=en-IN&gl=IN&ceid=IN:en",
@@ -84,14 +116,18 @@ def fetch_rss_dorks(max_hours_old: int = 6) -> List[Dict[str, str]]:
                     continue
                 feed = feedparser.parse(resp.text)
                 for entry in feed.entries[:18]:
-                    if not _entry_within_hours(entry, max_hours_old):
+                    if not _entry_within_hours(entry, effective_hours):
                         continue
                     title = (entry.get("title") or "").strip()
                     link = (entry.get("link") or "").strip()
                     summary = (entry.get("summary") or title).strip()
                     if not title or not link:
                         continue
-                    uid = hashlib.md5(link.encode("utf-8")).hexdigest()[:16]
+                    uid = f"rss_{hashlib.md5(link.encode('utf-8')).hexdigest()[:16]}"
+                    if uid in seen_uids:
+                        continue
+                    seen_uids.add(uid)
+
                     company = "India Tech Hiring"
                     if " - " in title:
                         parts = title.rsplit(" - ", 1)
@@ -100,7 +136,7 @@ def fetch_rss_dorks(max_hours_old: int = 6) -> List[Dict[str, str]]:
                     else:
                         title_clean = title
                     jobs.append({
-                        "id": f"rss_{uid}",
+                        "id": uid,
                         "company": company,
                         "title": title_clean,
                         "location": "India",
@@ -110,5 +146,5 @@ def fetch_rss_dorks(max_hours_old: int = 6) -> List[Dict[str, str]]:
                     })
             except Exception:
                 pass
-            time.sleep(0.8)
+            time.sleep(0.5)
     return jobs
