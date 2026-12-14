@@ -1,8 +1,9 @@
 """
 Cloud-Hosted Multi-Portal Job Sniper Agent (GitHub Actions + Telegram)
-Concurrently fetches from Greenhouse, Lever, Ashby, SmartRecruiters, Workday,
-Remotive, Arbeitnow, Indeed India, Google Jobs (guest mode), and Public RSS Dorks
-(LinkedIn public views & Darwinbox — zero login/cookies, 100% account-safe).
+Concurrently fetches from Greenhouse, Lever, Ashby, SmartRecruiters,
+Remotive, Arbeitnow, Indeed India (guest mode), and Public RSS Dorks
+(LinkedIn public views, Workday RSS, Darwinbox, and VIP IT/Big-4 Radar).
+Zero login/cookies — 100% account-safe.
 """
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import html
@@ -42,10 +43,18 @@ SENIOR_PATTERNS = re.compile(
 )
 
 FRESHER_PATTERNS = re.compile(
-    r"\b(fresher|entry[\s-]?level|graduate|new grad|junior|jr\.?|associate|"
-    r"trainee|get|0[\s-]?1\s*years?|0[\s-]?2\s*years?|sde[\s-]?1|sde[\s-]?i)\b",
+    r"\b(fresher|freshers|entry[\s-]?level|graduate|new grad|junior|jr\.?|associate|"
+    r"trainee|get|nqt|off[\s-]?campus|0[\s-]?1\s*years?|0[\s-]?2\s*years?|sde[\s-]?1|sde[\s-]?i)\b",
     re.IGNORECASE,
 )
+
+QUALIFICATION_PATTERNS = re.compile(
+    r"\b(b\.?tech|b\.?e\.?|computer science|cse|information technology|artificial intelligence|"
+    r"data science|cybersecurity|diploma|any bachelor|any graduate|12th pass)\b",
+    re.IGNORECASE,
+)
+
+CPP_ONLY_PATTERN = re.compile(r"(?<![a-z0-9])c\+\+(?![a-z0-9])", re.IGNORECASE)
 
 INDIA_LOCATION_PATTERNS = re.compile(
     r"\b(india|bengaluru|bangalore|pune|noida|gurugram|gurgaon|hyderabad|"
@@ -91,7 +100,8 @@ def extract_jd_summary(jd_text: str, max_lines: int = 4) -> str:
     priority_kws = (
         "python", "java", "sql", "fastapi", "django", "backend", "api",
         "rag", "llm", "ai", "ml", "machine learning", "data", "aws", "docker",
-        "postgres", "mongodb", "experience", "responsibilities", "requirements",
+        "postgres", "mongodb", "b.tech", "graduate", "fresher", "support",
+        "analyst", "qa", "testing", "experience", "responsibilities", "requirements",
     )
     selected = []
     for s in sentences:
@@ -124,9 +134,29 @@ def is_location_match(location_str: str) -> bool:
     return False
 
 
-def score_job(title: str, jd_text: str, profile: Dict[str, Any]) -> Tuple[int, List[str]]:
+def is_cpp_only_role(title: str, jd_text: str) -> bool:
+    """Reject roles that require C++ in title or rely on C++ without Python/Java/SQL."""
+    if CPP_ONLY_PATTERN.search(title):
+        return True
+    if CPP_ONLY_PATTERN.search(jd_text):
+        has_core = any(
+            re.search(rf"\b{lang}\b", jd_text, re.IGNORECASE)
+            for lang in ("python", "java", "sql", "javascript")
+        )
+        if not has_core:
+            return True
+    return False
+
+
+def score_job(
+    title: str,
+    company: str,
+    jd_text: str,
+    profile: Dict[str, Any],
+) -> Tuple[int, List[str]]:
     title_l = title.lower()
     combined_l = f"{title} {jd_text}".lower()
+    company_l = company.lower()
 
     # 1. Role / Title relevance (up to 40 pts)
     role_score = 0
@@ -136,13 +166,19 @@ def score_job(title: str, jd_text: str, profile: Dict[str, Any]) -> Tuple[int, L
             break
     if role_score == 0:
         core_title_words = [
-            "software", "backend", "python", "developer", "engineer",
-            "ai", "ml", "data", "analyst", "sde", "trainee",
+            "software", "developer", "engineer", "sde", "trainee", "get",
+            "tester", "qa", "automation", "data", "scientist", "analyst",
+            "sql", "database", "ai", "ml", "generative", "support",
+            "service desk", "associate", "system",
         ]
-        hits = sum(1 for w in core_title_words if re.search(rf"\b{w}\b", title_l))
+        hits = sum(1 for w in core_title_words if re.search(rf"\b{re.escape(w)}\b", title_l))
         role_score = min(35, hits * 15)
 
-    if role_score == 0:
+    has_qual = bool(QUALIFICATION_PATTERNS.search(combined_l))
+    has_fresher = bool(FRESHER_PATTERNS.search(combined_l))
+    is_vip = any(v.lower() in company_l or v.lower() in combined_l for v in profile.get("vip_companies", []))
+
+    if role_score == 0 and not (has_qual and has_fresher):
         return (0, [])
 
     # 2. Technical skill overlap (up to 45 pts, strictly excluding C++)
@@ -156,23 +192,28 @@ def score_job(title: str, jd_text: str, profile: Dict[str, Any]) -> Tuple[int, L
 
     skill_score = min(45, len(matched_skills) * 7)
 
-    # 3. Fresher / Entry-level signal (up to 15 pts)
-    fresher_score = 15 if FRESHER_PATTERNS.search(combined_l) else 8
+    # 3. Fresher, Qualification & VIP Company Boost (up to 30 pts)
+    fresher_score = 15 if has_fresher else 8
+    qual_boost = 15 if (has_qual and has_fresher) else (8 if has_qual else 0)
+    vip_boost = 10 if is_vip else 0
 
-    total = min(100, role_score + skill_score + fresher_score)
+    if has_qual and "Qualification Match" not in matched_skills and len(matched_skills) < 3:
+        matched_skills.append("B.Tech/Graduate Eligible")
+
+    total = min(100, role_score + skill_score + fresher_score + qual_boost + vip_boost)
     return (total, matched_skills[:10])
 
 
 def send_telegram_alert(token: str, chat_id: str, job: Dict[str, Any]) -> bool:
     url = f"https://api.telegram.org/bot{token}/sendMessage"
-    skills_str = ", ".join(job["matched_skills"]) if job["matched_skills"] else "General Engineering Fit"
+    skills_str = ", ".join(job["matched_skills"]) if job["matched_skills"] else "Entry-Level / Qualification Match"
     summary_escaped = html.escape(extract_jd_summary(job["jd"], max_lines=4))
 
     message = (
         f"🎯 <b>{html.escape(job['company'])}</b> — <b>{html.escape(job['title'])}</b>\n"
         f"📍 <b>Location:</b> {html.escape(job['location'] or 'India')} | 🌐 <b>Portal:</b> {html.escape(job['source'])}\n"
         f"📊 <b>Match Score:</b> <b>{job['score']}%</b>\n"
-        f"🛠 <b>Matched Skills:</b> {html.escape(skills_str)}\n\n"
+        f"🛠 <b>Matched Skills / Fit:</b> {html.escape(skills_str)}\n\n"
         f"📝 <b>Key Requirements (Copy to ATS Resume Forge):</b>\n"
         f"<pre>{summary_escaped}</pre>\n\n"
         f"🔗 <a href=\"{html.escape(job['url'])}\">Apply Directly Here</a>"
@@ -200,6 +241,7 @@ def main() -> None:
     seen_ids: List[str] = load_json(SEEN_PATH, [])
     seen_set = set(seen_ids)
 
+    max_hours_old = int(profile.get("max_hours_old", 6) or 6)
     ats_boards = companies_data.get("ats_boards", {}) if isinstance(companies_data, dict) else {}
 
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
@@ -207,25 +249,24 @@ def main() -> None:
     if not token or not chat_id:
         print("WARNING: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID not set. Running in dry-run log mode.")
 
+    print(f"Starting Job Sniper (max_hours_old={max_hours_old}h, min_score={MIN_MATCH_SCORE}%)...")
+
     tasks = [
-        ("Greenhouse", fetch_greenhouse, ats_boards.get("greenhouse", [])),
-        ("Lever", fetch_lever, ats_boards.get("lever", [])),
-        ("Ashby", fetch_ashby, ats_boards.get("ashby", [])),
-        ("SmartRecruiters", fetch_smartrecruiters, ats_boards.get("smartrecruiters", [])),
-        ("Workday", fetch_workday, ats_boards.get("workday", [])),
-        ("PublicFeeds", fetch_public_feeds, None),
-        ("JobSpy", fetch_jobspy_boards, None),
-        ("RSSDorks", fetch_rss_dorks, None),
+        ("Greenhouse", fetch_greenhouse, (ats_boards.get("greenhouse", []), max_hours_old)),
+        ("Lever", fetch_lever, (ats_boards.get("lever", []), max_hours_old)),
+        ("Ashby", fetch_ashby, (ats_boards.get("ashby", []), max_hours_old)),
+        ("SmartRecruiters", fetch_smartrecruiters, (ats_boards.get("smartrecruiters", []), max_hours_old)),
+        ("Workday", fetch_workday, (ats_boards.get("workday", []), max_hours_old)),
+        ("PublicFeeds", fetch_public_feeds, (max_hours_old,)),
+        ("JobSpy", fetch_jobspy_boards, (max_hours_old,)),
+        ("RSSDorks", fetch_rss_dorks, (max_hours_old,)),
     ]
 
     raw_counts: Dict[str, int] = {}
     matched_counts: Dict[str, int] = {}
     all_jobs: List[Dict[str, str]] = []
     with ThreadPoolExecutor(max_workers=6) as executor:
-        future_map = {}
-        for name, fn, arg in tasks:
-            fut = executor.submit(fn, arg) if arg is not None else executor.submit(fn)
-            future_map[fut] = name
+        future_map = {executor.submit(fn, *args): name for name, fn, args in tasks}
 
         for fut in as_completed(future_map):
             name = future_map[fut]
@@ -250,16 +291,20 @@ def main() -> None:
             continue
 
         title = job.get("title", "")
+        company = job.get("company", "")
         jd = job.get("jd", "")
         location = job.get("location", "")
 
         if SENIOR_PATTERNS.search(title) or SENIOR_PATTERNS.search(jd[:1200]):
             continue
 
+        if is_cpp_only_role(title, jd):
+            continue
+
         if not is_location_match(location):
             continue
 
-        score, matched_skills = score_job(title, jd, profile)
+        score, matched_skills = score_job(title, company, jd, profile)
         if score < MIN_MATCH_SCORE:
             continue
 
@@ -270,7 +315,7 @@ def main() -> None:
         seen_set.add(jid)
 
         job_payload = {**job, "score": score, "matched_skills": matched_skills}
-        print(f"MATCH ({score}% | {job['source']}): {job['company']} - {title} [{location}]")
+        print(f"MATCH ({score}% | {src}): {company} - {title} [{location}]")
 
         if token and chat_id:
             if send_telegram_alert(token, chat_id, job_payload):
@@ -288,7 +333,7 @@ def main() -> None:
         ("SmartRecruiters", ["SmartRecruiters"]),
         ("Workday", ["Workday"]),
         ("Indeed", ["Indeed"]),
-        ("Search/RSS", ["LinkedIn (Public)", "Darwinbox", "Career Portal"]),
+        ("Search/RSS", ["LinkedIn (Public)", "Darwinbox", "Career Portal", "VIP IT & Big-4", "VIP Big-4 & L&T"]),
         ("PublicFeeds", ["Remotive", "Arbeitnow"]),
     ]
     summary_parts = []

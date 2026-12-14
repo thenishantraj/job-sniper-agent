@@ -1,9 +1,12 @@
 """
 Direct public ATS API fetchers:
-- Greenhouse, Lever, Ashby, SmartRecruiters, Workday
+- Greenhouse, Lever, Ashby, SmartRecruiters
 - Plus public Remote/Tech feeds (Remotive, Arbeitnow)
+Direct Workday wday/cxs POSTs are disabled here to prevent HTTP 429 rate-limits
+on shared GitHub Actions IPs; Workday jobs are fetched via site:myworkdayjobs.com RSS instead.
 Zero login/cookies required.
 """
+from datetime import datetime, timezone
 import html
 import re
 import time
@@ -42,7 +45,28 @@ def polite_get(url: str, timeout: int = 12) -> Any:
     return None
 
 
-def fetch_greenhouse(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
+def is_within_hours(ts_value: Any, max_hours_old: int) -> bool:
+    """Return True if timestamp is within max_hours_old (or if timestamp is missing)."""
+    if not max_hours_old or max_hours_old <= 0 or not ts_value:
+        return True
+    try:
+        now = datetime.now(timezone.utc)
+        if isinstance(ts_value, (int, float)):
+            # Lever uses epoch milliseconds
+            epoch_s = ts_value / 1000.0 if ts_value > 1e12 else float(ts_value)
+            dt = datetime.fromtimestamp(epoch_s, tz=timezone.utc)
+        else:
+            s = str(ts_value).strip().replace("Z", "+00:00")
+            dt = datetime.fromisoformat(s)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+        age_hours = (now - dt).total_seconds() / 3600.0
+        return age_hours <= max_hours_old
+    except Exception:
+        return True
+
+
+def fetch_greenhouse(boards: List[Dict[str, str]], max_hours_old: int = 6) -> List[Dict[str, str]]:
     jobs: List[Dict[str, str]] = []
     for comp in boards:
         slug = comp.get("slug", "")
@@ -51,6 +75,8 @@ def fetch_greenhouse(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
         data = polite_get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true")
         if data and isinstance(data.get("jobs"), list):
             for j in data["jobs"]:
+                if not is_within_hours(j.get("updated_at"), max_hours_old):
+                    continue
                 loc = (j.get("location") or {}).get("name", "")
                 jobs.append({
                     "id": f"gh_{slug}_{j.get('id')}",
@@ -65,7 +91,7 @@ def fetch_greenhouse(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
     return jobs
 
 
-def fetch_lever(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
+def fetch_lever(boards: List[Dict[str, str]], max_hours_old: int = 6) -> List[Dict[str, str]]:
     jobs: List[Dict[str, str]] = []
     for comp in boards:
         slug = comp.get("slug", "")
@@ -74,6 +100,8 @@ def fetch_lever(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
         data = polite_get(f"https://api.lever.co/v0/postings/{slug}?mode=json")
         if isinstance(data, list):
             for j in data:
+                if not is_within_hours(j.get("createdAt"), max_hours_old):
+                    continue
                 cats = j.get("categories") or {}
                 loc = cats.get("location", "") or ", ".join(cats.get("allLocations") or [])
                 jd_raw = f"{j.get('descriptionPlain', '')} {j.get('additionalPlain', '')}".strip()
@@ -92,7 +120,7 @@ def fetch_lever(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
     return jobs
 
 
-def fetch_ashby(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
+def fetch_ashby(boards: List[Dict[str, str]], max_hours_old: int = 6) -> List[Dict[str, str]]:
     jobs: List[Dict[str, str]] = []
     for comp in boards:
         slug = comp.get("slug", "")
@@ -101,6 +129,8 @@ def fetch_ashby(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
         data = polite_get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}")
         if data and isinstance(data.get("jobs"), list):
             for j in data["jobs"]:
+                if not is_within_hours(j.get("publishedAt") or j.get("publishedDate"), max_hours_old):
+                    continue
                 loc = j.get("location", "")
                 if j.get("isRemote") and "remote" not in loc.lower():
                     loc = f"{loc} (Remote)".strip()
@@ -117,9 +147,11 @@ def fetch_ashby(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
     return jobs
 
 
-def _parse_sr_postings(slug: str, comp_name: str, data: Dict[str, Any]) -> List[Dict[str, str]]:
+def _parse_sr_postings(slug: str, comp_name: str, data: Dict[str, Any], max_hours_old: int) -> List[Dict[str, str]]:
     out: List[Dict[str, str]] = []
     for j in data.get("content", []):
+        if not is_within_hours(j.get("releasedDate"), max_hours_old):
+            continue
         loc_obj = j.get("location") or {}
         city = loc_obj.get("city", "")
         country = loc_obj.get("country", "")
@@ -141,7 +173,7 @@ def _parse_sr_postings(slug: str, comp_name: str, data: Dict[str, Any]) -> List[
     return out
 
 
-def fetch_smartrecruiters(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
+def fetch_smartrecruiters(boards: List[Dict[str, str]], max_hours_old: int = 6) -> List[Dict[str, str]]:
     jobs: List[Dict[str, str]] = []
     for comp in boards:
         slug = comp.get("slug", "")
@@ -154,13 +186,12 @@ def fetch_smartrecruiters(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
                 print(f"[SmartRecruiters WARNING] {comp['name']} ({slug}) returned HTTP {resp.status_code}")
             elif resp.status_code == 200:
                 data = resp.json()
-                parsed = _parse_sr_postings(slug, comp["name"], data)
+                parsed = _parse_sr_postings(slug, comp["name"], data, max_hours_old)
                 if not parsed:
-                    # Fallback to ?q=India&limit=100
                     url_q = f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?q=India&limit=100"
                     resp_q = requests.get(url_q, headers=HEADERS, timeout=12)
                     if resp_q.status_code == 200:
-                        parsed = _parse_sr_postings(slug, comp["name"], resp_q.json())
+                        parsed = _parse_sr_postings(slug, comp["name"], resp_q.json(), max_hours_old)
                 jobs.extend(parsed)
         except Exception as exc:
             print(f"[SmartRecruiters WARNING] {comp['name']} ({slug}) error: {exc}")
@@ -168,12 +199,16 @@ def fetch_smartrecruiters(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
     return jobs
 
 
-INDIA_CITY_RE = re.compile(
-    r"\b(india|bengaluru|bangalore|pune|hyderabad|gurugram|gurgaon|noida|mumbai|chennai|kolkata)\b",
-    re.IGNORECASE,
-)
+def fetch_workday(boards: List[Dict[str, str]], max_hours_old: int = 6) -> List[Dict[str, str]]:
+    """
+    Direct Workday wday/cxs POST requests are disabled to avoid HTTP 429 rate-limits
+    on GitHub Actions datacenter IPs. Workday jobs are fetched cleanly via
+    site:myworkdayjobs.com RSS queries in fetchers/search_dorks.py.
+    """
+    return []
 
 
+<<<<<<< Updated upstream
 def fetch_workday(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
     """Fetch Workday postings sequentially with 1 query per company and a polite 1.8s delay."""
     jobs: List[Dict[str, str]] = []
@@ -224,11 +259,16 @@ def fetch_workday(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
     return jobs
 
 def fetch_public_feeds() -> List[Dict[str, str]]:
+=======
+def fetch_public_feeds(max_hours_old: int = 6) -> List[Dict[str, str]]:
+>>>>>>> Stashed changes
     jobs: List[Dict[str, str]] = []
     for cat in ("software-dev", "data"):
         data = polite_get(f"https://remotive.com/api/remote-jobs?category={cat}&limit=40")
         if data and isinstance(data.get("jobs"), list):
             for j in data["jobs"]:
+                if not is_within_hours(j.get("publication_date"), max_hours_old):
+                    continue
                 loc = j.get("candidate_required_location", "") or "Remote"
                 jobs.append({
                     "id": f"remotive_{j.get('id')}",
@@ -244,6 +284,8 @@ def fetch_public_feeds() -> List[Dict[str, str]]:
     an_data = polite_get("https://www.arbeitnow.com/api/job-board-api")
     if an_data and isinstance(an_data.get("data"), list):
         for j in an_data["data"][:60]:
+            if not is_within_hours(j.get("created_at"), max_hours_old):
+                continue
             loc = j.get("location", "")
             if j.get("remote") and "remote" not in loc.lower():
                 loc = f"{loc} (Remote)".strip()
