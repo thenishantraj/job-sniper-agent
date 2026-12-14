@@ -65,34 +65,6 @@ flowchart LR
 
 ---
 
-## 📁 Repository Structure
-
-```text
-job-sniper-agent/
-├── .github/workflows/
-│   └── job_sniper.yml      # Hourly GitHub Actions workflow & auto-commit
-├── fetchers/
-│   ├── ats_direct.py       # Workday, SmartRecruiters, Greenhouse, Lever, Ashby, Remotive, Arbeitnow
-│   ├── job_boards.py       # Guest-mode Indeed India & Google Jobs (python-jobspy)
-│   └── search_dorks.py     # Public RSS feeds for LinkedIn, Darwinbox & career portals
-├── sniper.py               # Concurrent orchestrator, filter, scorer & Telegram notifier
-├── companies.json          # 929+ deduplicated employers & ATS board mappings
-├── profile_config.json     # Target roles, locations & verified technical skills
-├── seen_jobs.json          # Deduplication state (auto-updated by CI)
-└── requirements.txt        # Python dependencies
-```
-
----
-
-## 🚀 Setup & Deployment
-
-1. Fork or clone this repository.
-2. Customize `profile_config.json` with your target roles, preferred locations, and skills.
-3. Add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` under **Settings → Secrets and variables → Actions**.
-4. Enable **Read and write permissions** under **Settings → Actions → General → Workflow permissions**.
-5. Trigger **Run workflow** in the **Actions** tab or let the hourly schedule run automatically.
-
----
 
 <div align="center">
 
