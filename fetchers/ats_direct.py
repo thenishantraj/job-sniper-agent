@@ -175,6 +175,7 @@ INDIA_CITY_RE = re.compile(
 
 
 def fetch_workday(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
+    """Fetch Workday postings sequentially with 1 query per company and a polite 1.8s delay."""
     jobs: List[Dict[str, str]] = []
     seen_paths = set()
     for comp in boards:
@@ -192,43 +193,35 @@ def fetch_workday(boards: List[Dict[str, str]]) -> List[Dict[str, str]]:
             "Origin": base_host,
             "Referer": f"{base_host}/{board}",
         }
-        for search_term in ("India", "Software"):
-            payload = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": search_term}
-            try:
-                resp = requests.post(api_url, headers=wd_headers, json=payload, timeout=12)
-                if resp.status_code in (400, 404, 429):
-                    print(f"[Workday WARNING] {comp['name']} ({tenant}.{wd}/{board}) [{search_term}] -> HTTP {resp.status_code}")
-                    if resp.status_code in (400, 404, 429):
-                        break
-                elif resp.status_code == 200:
-                    data = resp.json()
-                    for j in data.get("jobPostings", []):
-                        ext_path = j.get("externalPath", "")
-                        unique_key = f"{tenant}_{ext_path}"
-                        if not ext_path or unique_key in seen_paths:
-                            continue
-                        loc = j.get("locationsText", "") or ""
-                        if search_term == "Software" and not INDIA_CITY_RE.search(loc):
-                            continue
-                        if not loc:
-                            loc = "India"
-                        seen_paths.add(unique_key)
-                        title = j.get("title", "")
-                        apply_url = f"{base_host}/en-US/{board}{ext_path}"
-                        jobs.append({
-                            "id": f"wd_{tenant}_{ext_path}",
-                            "company": comp["name"],
-                            "title": title,
-                            "location": loc,
-                            "url": apply_url,
-                            "jd": f"{title} {loc} {j.get('postedOn', '')}",
-                            "source": "Workday",
-                        })
-            except Exception as exc:
-                print(f"[Workday WARNING] {comp['name']} ({tenant}.{wd}/{board}) error: {exc}")
-            time.sleep(1.2)
+        payload = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "India"}
+        try:
+            resp = requests.post(api_url, headers=wd_headers, json=payload, timeout=12)
+            if resp.status_code in (400, 404, 429):
+                print(f"[Workday WARNING] {comp['name']} ({tenant}.{wd}/{board}) -> HTTP {resp.status_code}")
+            elif resp.status_code == 200:
+                data = resp.json()
+                for j in data.get("jobPostings", []):
+                    ext_path = j.get("externalPath", "")
+                    unique_key = f"{tenant}_{ext_path}"
+                    if not ext_path or unique_key in seen_paths:
+                        continue
+                    loc = j.get("locationsText", "") or "India"
+                    seen_paths.add(unique_key)
+                    title = j.get("title", "")
+                    apply_url = f"{base_host}/en-US/{board}{ext_path}"
+                    jobs.append({
+                        "id": f"wd_{tenant}_{ext_path}",
+                        "company": comp["name"],
+                        "title": title,
+                        "location": loc,
+                        "url": apply_url,
+                        "jd": f"{title} {loc} {j.get('postedOn', '')}",
+                        "source": "Workday",
+                    })
+        except Exception as exc:
+            print(f"[Workday WARNING] {comp['name']} ({tenant}.{wd}/{board}) error: {exc}")
+        time.sleep(1.8)
     return jobs
-
 
 def fetch_public_feeds() -> List[Dict[str, str]]:
     jobs: List[Dict[str, str]] = []
