@@ -26,6 +26,7 @@ from fetchers.ats_direct import (
 )
 from fetchers.job_boards import fetch_jobspy_boards
 from fetchers.search_dorks import fetch_rss_dorks
+from fetchers.telegram_channels import fetch_telegram_channels
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PROFILE_PATH = os.path.join(BASE_DIR, "profile_config.json")
@@ -266,6 +267,7 @@ def main() -> None:
         ("PublicFeeds", fetch_public_feeds, (max_hours_old,)),
         ("JobSpy", fetch_jobspy_boards, (max_hours_old,)),
         ("RSSDorks", fetch_rss_dorks, (max_hours_old,)),
+        ("TelegramChannels", fetch_telegram_channels, (max_hours_old,)),
     ]
 
     raw_counts: Dict[str, int] = {}
@@ -376,6 +378,9 @@ def main() -> None:
         r_cnt = sum(raw_counts.get(k, 0) for k in keys)
         m_cnt = sum(matched_counts.get(k, 0) for k in keys)
         summary_parts.append(f"{label}: {r_cnt}->{m_cnt}")
+    tg_raw = sum(v for k, v in raw_counts.items() if k.startswith("Telegram ("))
+    tg_matched = sum(v for k, v in matched_counts.items() if k.startswith("Telegram ("))
+    summary_parts.append(f"Telegram: {tg_raw}->{tg_matched}")
     print("Portal Breakdown (Raw->Matched) | " + " | ".join(summary_parts))
     print(f"Done. New matches: {new_matches}, Telegram alerts sent: {alerts_sent}, Seen tracked: {len(seen_ids)}")
 
