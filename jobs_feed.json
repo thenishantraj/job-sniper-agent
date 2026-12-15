@@ -1,5 +1,53 @@
 [
   {
+    "id": "rss_aff5255db2178e07",
+    "title": "AI Engineer - Full Stack",
+    "company": "wk.wd3.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T21:02:24.003479+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZF9tR25rSi10cmtnem53M29vSDhEaE9QZ2dmWVV6Sk9ieC1qbjh2bFpHRE5mN0ItQVJzWjI4VjZub09uaFRKcU9uZ3lhRGdMdlhiQVNBQWN5MTV4MGNBMFJ2ZjZyRExLUmtnRWhkTnZyaDROeUJKR3dwUGdPSTlHVWRDNUQ0YVpRMnczcVlHMmMtdU9vWUhpWTl6T3pCVy1QUWdiMC1zcTh6S3BsM09oMmVTZVk0RVBjZFdjMnU1bzcwU3dENy0tbEtUeng?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQZF9tR25rSi10cmtnem53M29vSDhEaE9QZ2dmWVV6Sk9ieC1qbjh2bFpHRE5mN0ItQVJzWjI4VjZub09uaFRKcU9uZ3lhRGdMdlhiQVNBQWN5MTV4MGNBMFJ2ZjZyRExLUmtnRWhkTnZyaDROeUJKR3dwUGdPSTlHVWRDNUQ0YVpRMnczcVlHMmMtdU9vWUhpWTl6T3pCVy1QUWdiMC1zcTh6S3BsM09oMmVTZVk0RVBjZFdjMnU1bzcwU3dENy0tbEtUeng?oc=5\" target=\"_blank\">AI Engineer - Full Stack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">wk.wd3.myworkdayjobs.com</font>"
+  },
+  {
+    "id": "rss_7648003a743993b7",
+    "title": "Software Engineer - JAVA",
+    "company": "barclays.wd3.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 65,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T21:02:22.819504+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQXluNEdUbVQyemdoaUlPUVdiWUhRVHNkZWxIOF9pTmVXSHZiRnVzT19lcmdZZXNTS1BCMmh4eU02NGxlT2xRU1l6ZU9Xd3ZZMDRRaEhsRUpXRkxtNHM1X0l6RkF4UTRqcFR2ejNocDdwcUlzLVNKRmdzR0VLN2E1QUwxWkFLbEJKdGd4dUhWWThrcVJNRk9nbzNaQTVBMXR4a01mRTRmd0hkVmNFbUFmZmt3ZWtIeEtWN1pGXzdBRnZqT2Q1MmV3dEZEd0tCZnlkLVpEZU1KWGgxS0M0VktfbEYxaS1waGZyLTRtb3RJZ2dLUGtC?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQXluNEdUbVQyemdoaUlPUVdiWUhRVHNkZWxIOF9pTmVXSHZiRnVzT19lcmdZZXNTS1BCMmh4eU02NGxlT2xRU1l6ZU9Xd3ZZMDRRaEhsRUpXRkxtNHM1X0l6RkF4UTRqcFR2ejNocDdwcUlzLVNKRmdzR0VLN2E1QUwxWkFLbEJKdGd4dUhWWThrcVJNRk9nbzNaQTVBMXR4a01mRTRmd0hkVmNFbUFmZmt3ZWtIeEtWN1pGXzdBRnZqT2Q1MmV3dEZEd0tCZnlkLVpEZU1KWGgxS0M0VktfbEYxaS1waGZyLTRtb3RJZ2dLUGtC?oc=5\" target=\"_blank\">Software Engineer - JAVA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">barclays.wd3.myworkdayjobs.com</font>"
+  },
+  {
+    "id": "js_indeed_4a9f7341f0d2b0bb",
+    "title": "AI ML DevOps Engineer",
+    "company": "Siemens Healthineers",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 88,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T21:02:21.706871+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=104588810b2a9640",
+    "description": "**Job Requirements**  \n\n**Role Overview**\n\nWe are seeking an experienced AI/ML DevOps & Platform Engineer to support the development, deployment, and operations of enterprise AI platforms and applications. The role focuses on scalable, secure, reliable Azure infrastructure for Generative AI, machine learning, AI agents, and enterprise integrations. The engineer will partner with AI developers, architects, platform teams, and business stakeholders to enable efficient production operations.\n\n**Key Responsibilities**\n\n*Azure Cloud Infrastructure & Platform Engineering*\n\n* Design, deploy, configure, and maintain Microsoft Azure infrastructure for AI/ML applications.\n* Provision and manage Azure resources using Terraform and Infrastructure as Code (IaC).\n* Manage cloud networking, private endpoints, DNS, identity integration, and secure connectivity.\n* Support Azure OpenAI, Azure AI Foundry, Azure AI Search, Storage, Key Vault, and AKS.\n* Optimize scalability, availability, performance, and cloud costs.\n\n*DevOps, CI/CD & Deployment Automation*\n\n* Build and maintain CI/CD pipelines using Azure DevOps and GitHub Actions.\n* Automate infrastructure provisioning, application releases, and environment configuration.\n* Deploy AI applications, APIs, agents, and backend services with version control and automated testing.\n* Manage development, testing, and production environments and release governance.\n* Use Docker and Kubernetes for containerization and deployment automation.\n\n*AI/ML Platform & MLOps Engineering*\n\n* Support deployment and operations of AI/ML workloads on Azure.\n* Enable Generative AI, LLM applications, RAG solutions, and AI agent deployments.\n* Support Azure AI Foundry, Azure OpenAI, vector search, and model/application release pipelines.\n* Support AI agent orchestration frameworks and Model Context Protocol (MCP) integrations.\n* Monitor latency, token consumption, resource utilization, and operational costs.\n\n*Monitoring, Observability & Cost Optimization*\n\n* Implement Azure Monitor, Application Insights, Log Analytics, and enterprise monitoring.\n* Develop dashboards for infrastructure utilization, application performance, and operational health.\n* Configure alerts, investigate incidents, and conduct root-cause analysis.\n* Track cloud and AI resource consumption; identify optimization opportunities.\n* Support cost estimation for LLM workloads, ingestion, and new use-case onboarding.\n\n*Security, Identity & Platform Governance*\n\n* Implement secure authentication and authorization for AI applications and agents.\n* Configure Microsoft Entra ID, managed identities, RBAC, and Azure Key Vault.\n* Support API authentication, network isolation, and secure service communications.\n* Implement enterprise security controls, vulnerability remediation, and governance standards.\n\n*Platform Operations & Collaboration*\n\n* Onboard AI applications and agents onto enterprise platforms.\n* Troubleshoot deployment and infrastructure issues with application and AI e"
+  },
+  {
+    "id": "js_indeed_5023f8d35984b81b",
+    "title": "Engineer - Target India",
+    "company": "Target",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T21:02:20.577260+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=8a790f15143e35b5",
+    "description": "**About us:**\n\nAs a Fortune 50 company with more than 400,000 team members worldwide, Target is an iconic brand and one of America's leading retailers. At Target, we have a timeless purpose and a proven strategy and that hasn’t happened by accident. Some of the best minds from diverse backgrounds come together at Target to redefine retail in an inclusive learning environment that values people and delivers world-class outcomes. That winning formula is especially apparent in Bengaluru, where Target in India operates as a fully integrated part of Target’s global team and has more than 4,000 team members supporting the company’s global strategy and operations.Joining Target means promoting a culture of mutual care and respect and striving to make the most meaningful and positive impact. Becoming a Target team member means joining a community that values diverse backgrounds. We believe your unique perspective is important, and you'll build relationships by being authentic and respectful. At Target, inclusion is part of the core value. We aim to create equitable experiences for all, regardless of their dimensions of difference. As an equal opportunity employer, Target provides diverse opportunities for everyone to grow and win\n\n**Position Overview:**\n\nAs a Engineer, you serve as a specialist in the engineering team that supports the product. You help develop and gain insight in the application architecture. You can distill an abstract architecture into concrete design and influence the implementation. You show expertize in applying the appropriate software engineering patterns to build robust and scalable systems. You are an expert in programming and apply your skills in developing the product. You have the skills to design and implement the architecture on your own, but choose to influence your fellow engineers by proposing software designs, providing feedback on software designs and/or implementation. You show good problem solving skills and can help the team in triaging operational issues. You leverage your expertise in eliminating repeat occurrences.\n\n* **1-3 years of experience** in software design & development with experience in building scalable backend applications using Java\n* Demonstrates broad and deep expertise in **Java/Kotlin and frameworks.** Designs, develops, and approves end-to-end functionality of a product line, platform, or infrastructure.\n* Communicates and coordinates with project team, partners, and stakeholders.\n* Demonstrates expertise in analysis and optimization of systems capacity, performance, and operational health.\n* Maintains deep technical knowledge within areas of expertise.\n* Stays current with new and evolving technologies via formal training and self-directed education.\n* Experience integrating with third party and opensource frameworks.\n\n**About You:**\n\n* 4 year degree or equivalent experience\n* Experience**: 1-3 years**\n* Programming experience with **Java - Springboot & Kotlin - micronaut**\n* Strong problem-so"
+  },
+  {
     "id": "tg_6866fc4d8ac718f2",
     "title": "HCLTech Walkin | Process Associate (Non Voice) @ Chennai",
     "company": "Off-Campus / Telegram",
