@@ -31,8 +31,10 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PROFILE_PATH = os.path.join(BASE_DIR, "profile_config.json")
 COMPANIES_PATH = os.path.join(BASE_DIR, "companies.json")
 SEEN_PATH = os.path.join(BASE_DIR, "seen_jobs.json")
+JOBS_FEED_PATH = os.path.join(BASE_DIR, "jobs_feed.json")
 
 MAX_SEEN_IDS = 1500
+MAX_FEED_JOBS = 500
 MIN_MATCH_SCORE = 45
 
 SENIOR_PATTERNS = re.compile(
@@ -242,7 +244,11 @@ def main() -> None:
     seen_set = set(seen_ids)
 
     max_hours_old = int(profile.get("max_hours_old", 6) or 6)
+    forge_api_url = (os.getenv("FORGE_API_URL") or profile.get("forge_api_url") or "").strip()
+    forge_api_secret = os.getenv("FORGE_API_SECRET", "").strip()
     ats_boards = companies_data.get("ats_boards", {}) if isinstance(companies_data, dict) else {}
+    existing_feed: List[Dict[str, Any]] = load_json(JOBS_FEED_PATH, [])
+    new_feed_items: List[Dict[str, Any]] = []
 
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
@@ -317,6 +323,20 @@ def main() -> None:
         job_payload = {**job, "score": score, "matched_skills": matched_skills}
         print(f"MATCH ({score}% | {src}): {company} - {title} [{location}]")
 
+        discovered_iso = datetime.now(timezone.utc).isoformat()
+        new_feed_items.append({
+            "id": jid,
+            "title": title,
+            "company": company,
+            "location": location or "India",
+            "source": src,
+            "match_score": score,
+            "posted_at": job.get("posted_at", ""),
+            "discovered_at": discovered_iso,
+            "apply_url": job.get("url", ""),
+            "description": jd,
+        })
+
         if token and chat_id:
             if send_telegram_alert(token, chat_id, job_payload):
                 alerts_sent += 1
@@ -325,6 +345,21 @@ def main() -> None:
     if len(seen_ids) > MAX_SEEN_IDS:
         seen_ids = seen_ids[-MAX_SEEN_IDS:]
     save_json(SEEN_PATH, seen_ids)
+
+    # Save structured job feed (latest 500 jobs, newest first)
+    if new_feed_items:
+        combined_feed = list(reversed(new_feed_items)) + existing_feed
+        # Deduplicate by id while preserving newest-first order
+        seen_feed_ids = set()
+        deduped_feed = []
+        for item in combined_feed:
+            fid = item.get("id")
+            if fid and fid not in seen_feed_ids:
+                seen_feed_ids.add(fid)
+                deduped_feed.append(item)
+        save_json(JOBS_FEED_PATH, deduped_feed[:MAX_FEED_JOBS])
+    elif not os.path.isfile(JOBS_FEED_PATH):
+        save_json(JOBS_FEED_PATH, existing_feed[:MAX_FEED_JOBS])
 
     portal_order = [
         ("Greenhouse", ["Greenhouse"]),
