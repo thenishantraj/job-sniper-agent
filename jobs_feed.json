@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "id": "js_indeed_b3cd8ef835167207",
+    "title": "Cybersecurity Engineering-AI/ML Assessment",
+    "company": "Avature",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 46,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T08:02:11.185130+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=57ffc1d3abb87b24",
+    "description": "Kyndryl’s Security & Resiliency is one of our most critical practices, ensuring enterprises, regardless of their size and complexity, remain secure, available, reliable, and resilient. We take Cybersecurity seriously. We're not just invested; we're committed. We're not just protecting data; we're empowering. Kyndryl is committed to making the world safer, not only by investing in state-of-the-art services and technologies but also by empowering underserved communities with essential cyber skills.  \n  \nWhen you walk through our doors, you're not only joining a team but you're also becoming part of a legacy. Welcome to Kyndryl, where Cybersecurity isn't just a job – it’s a passion; a commitment to designing, running, and managing the most modern and reliable technology infrastructure that the world depends on every day.  \n  \nAre you ready to take on the cyber threats of tomorrow? As a Cybersecurity Engineer working alongside our Cybersecurity Architecture team, you'll be on the front line of protecting computer systems and networks from the ever-evolving landscape of hacking, viruses, and malicious attacks. Through the implementation, deployment, and maintenance of security solutions you’ll ensure the utmost confidentiality, integrity, and availability of data. We're not looking for ordinary; we need individuals with deep expertise in specific technologies, a flair for automation, and a passion for developing innovative use cases.  \n  \nThis role isn’t just protecting data – it’s a vital operation for facilitating trust with our customers. With your technical expertise in cybersecurity and infrastructure, covering everything from networks and servers to systems and hardware devices, you'll lead the charge in deploying high-tech solutions that not only meet compliance with regulations and industry standards but also exceed expectations.  \n  \nAs a Cybersecurity Engineer you'll oversee incident response, vulnerability management, and cyber threat hunting. You'll execute security solutions applying cutting-edge technologies like firewalls, intrusion detection and prevention systems, antivirus software, and vulnerability scanners. You will be instrumental in not only addressing threats but also proactively recommending system tuning, identifying new use cases, and providing additional insight from customer and industry data to continually enhance the value of our services.  \n  \nIf you're ready to take on a role where every line of code and every solution you implement could be the difference between security and vulnerability, then Kyndryl is the place for you. Your expertise is not just welcome here – it’s celebrated and valued. Join us as a Cybersecurity Engineer, and together we’ll fortify our cyber defenses making the world a safer place in the digital age.  \n  \nYour Future at Kyndryl  \nWhen you join Kyndryl, you're not just joining a company – you're entering a space of opportunities. Our partnerships with industry alliances and vendors mean you'll "
+  },
+  {
+    "id": "js_indeed_e396e007e30ea5b7",
+    "title": "Gen AI and GCP Developer",
+    "company": "Medhansh Business Services Pvt. Ltd.",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 90,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T08:02:10.296471+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=cd0993ed57fd501c",
+    "description": "Job Description: Gen AI & Google Cloud Platform (GCP) Engineer\n\n**Job Title:** Generative AI Engineer  \n**Mandatory Skills:** Generative AI (Gen AI) & Google Cloud Platform (GCP)  \n**Job Location:** Chennai  \n**Employment Type:** Full-Time  \n**Interview Date**: 19 December\n\nJob Overview\n\nWe are looking for skilled professionals with hands-on experience in Generative AI and Google Cloud Platform (GCP) to design, develop, and deploy AI-powered applications and scalable cloud-based solutions.\n\nKey Responsibilities\n\n* Design and develop Generative AI and LLM-based applications.\n* Build and deploy AI/ML solutions using Google Cloud Platform.\n* Work with Vertex AI, Gemini APIs, and other GCP AI services.\n* Develop and integrate APIs for AI-powered applications.\n* Implement prompt engineering, RAG (Retrieval-Augmented Generation), and vector databases.\n* Optimize AI models for performance, scalability, and cost efficiency.\n* Collaborate with cross-functional teams to deliver AI-driven solutions.\n\nRequired Skills\n\n* Strong hands-on experience in Generative AI.\n* Good experience with Google Cloud Platform (GCP).\n* Knowledge of LLMs, Prompt Engineering, and RAG.\n* Experience with Vertex AI and Gemini APIs.\n* Understanding of Python and REST APIs.\n* Knowledge of cloud architecture, deployment, and AI model integration.\n\nGood to Have\n\n* Experience with LangChain or LlamaIndex.\n* Knowledge of vector databases and embeddings.\n* Familiarity with Docker and Kubernetes.\n* Experience with CI/CD and cloud deployment.\n\nPreferred Candidate Profile\n\n* Strong problem-solving and analytical skills.\n* Hands-on experience developing AI-based solutions.\n* Ability to work in a collaborative environment.\n\n**Interested candidates with relevant Gen AI and GCP experience are encouraged to apply.**\n\nPay: ₹1,000,000.00 - ₹2,000,000.00 per year\n\nWork Location: In person"
+  },
+  {
+    "id": "js_indeed_f0b9764383d08715",
+    "title": "Engineering-L2-Bengaluru-Associate-Software Engineering",
+    "company": "Goldman Sachs",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 91,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T08:02:09.373002+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=09216a62d645f4ae",
+    "description": "**HOW YOU WILL FULFILL YOUR POTENTIAL**\n---------------------------------------\n\nAs an Associate, you will be a hands-on engineer in building and operating secure, cloud-native services, while developing your expertise across software engineering, cloud and security.\n\nYou will:\n\n* Design, build, test and operate secure, resilient platform services supporting critical identity and access capabilities.\n* Contribute across the engineering lifecycle, from requirements and design through development, testing, deployment and production support.\n* Build and operate applications and infrastructure on Amazon Web Services (AWS) using modern cloud engineering practices.\n* Develop high-quality software in Java and/or Python, with a focus on reliability, maintainability and security.\n* Use AI-assisted coding tools to accelerate development, testing, debugging and problem solving, while validating generated code for quality and security.\n* Apply infrastructure-as-code, CI/CD and automation to improve the consistency and efficiency of software delivery.\n* Troubleshoot and resolve problems across applications, infrastructure and distributed systems.\n* Contribute to technical design, evaluate new technologies, and work with other engineers to improve our platforms.\n* Partner with users of our platforms to improve capabilities, simplify adoption and support migration from legacy technologies.\n* Continuously improve how we build and operate our platforms through **curiosity, new ideas and a willingness to challenge existing approaches**.\n\n**SKILLS AND EXPERIENCE WE ARE LOOKING FOR**\n--------------------------------------------\n\n### **Engineering and Cloud**\n\n* Experience developing and supporting enterprise applications or distributed services.\n* Experience with AWS and an understanding of cloud architecture, infrastructure, networking, and security fundamentals.\n* Programming experience in Java or comparable modern programming languages.\n* Understanding APIs, databases and service-oriented or distributed architectures.\n* Familiarity with infrastructure-as-code, CI/CD and automation, using technologies such as Terraform, CloudFormation or equivalent.\n* Understanding engineering practices for building reliable, scalable and maintainable software.\n* Ability to debug and troubleshoot issues across application and infrastructure layers.\n\n### **AI-Assisted Engineering**\n\n* Experience using, or demonstrated ability to effectively adopt, modern AI coding tools to generate, analyze, debug, test and improve software.\n* Ability to review AI-generated solutions for correctness, security and maintainability.\n* Interest in applying AI and automation to improve engineering productivity and software quality.\n\n### **Security Fundamentals**\n\n* Understanding of software and cloud security fundamentals, including secure coding, authentication, authorization, encryption and secrets management.\n* Ability to consider security throughout application design, development and operation.\n* I"
+  },
+  {
+    "id": "js_indeed_348088131a4c25b9",
+    "title": "Associate, Cloud Ops",
+    "company": "Forterro",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 84,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T08:02:08.474420+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=8a718c01d07a7ece",
+    "description": "### **Description**\n\nAs an Associate Cloud Operations Engineer, you will join Forterro’s international shared-services Cloud Operations team, supporting the day-to-day operation, availability, security, and reliability of our customer-facing SaaS environments.  \n  \nYou will work alongside experienced Cloud Operations Engineers to support and maintain Forterro’s AWS and Kubernetes environments across multiple products and customer platforms. Your day-to-day responsibilities will include monitoring cloud infrastructure, responding to alerts, performing initial incident troubleshooting, supporting deployments, executing routine maintenance activities, patching, backup monitoring, and following established operational runbooks. Working closely with Cloud Operations, SRE, Platform Engineering, Security, and Product teams, you will gain hands-on experience supporting production cloud environments while developing your technical and operational capabilities.  \n  \nThis is a hands-on, entry-level cloud operations role focused on learning, operational discipline, service availability, and continuous improvement. You will be expected to follow established procedures, maintain accurate operational records, escalate issues appropriately, and gradually take on greater responsibility as your experience and technical skills develop.\n\n### **Responsibilities**\n\n  \n\n* Support the day-to-day operation and maintenance of Forterro’s customer-facing SaaS environments hosted on AWS and Kubernetes.\n* Perform routine infrastructure health checks and basic administration activities across AWS, Kubernetes, Linux, and supporting infrastructure.\n* Execute standard operational tasks, configuration updates, patching, and maintenance activities using established procedures and runbooks.\n* Assist experienced engineers with production and non-production environment maintenance.\n* Identify and report infrastructure issues, service degradation, or unexpected system behavior.\n* Follow defined operational processes, maintenance windows, and change controls to minimize customer impact.\n\n* Support application and infrastructure deployments using established deployment procedures and tools such as ArgoCD, Helm, Git, and GitLab CI.\n* Perform basic deployment validation and post-deployment health checks.\n* Assist experienced engineers with troubleshooting deployment failures and executing rollback procedures.\n* Follow documented deployment runbooks and established GitOps workflows.\n* Develop familiarity with Infrastructure-as-Code, version control, and automation practices.\n* Identify repetitive manual activities that could benefit from documentation or automation.\n\n* Monitor cloud infrastructure, applications, and customer environments using Grafana and other monitoring tools.\n* Respond to monitoring alerts, perform initial investigation, and follow documented procedures to identify potential issues.\n* Perform basic troubleshooting using dashboards, metrics, logs, and system health indica"
+  },
+  {
+    "id": "js_indeed_99094b07cc95aa65",
+    "title": "Full Stack Developer Intern",
+    "company": "Dialabank.com",
+    "location": "PB, India",
+    "source": "Indeed",
+    "match_score": 73,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T08:02:07.561950+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3ea22d24dc8f3458",
+    "description": "**Title: Full Stack Developer Intern (AI-Focused)**\n\n**About the Role**\n\nWe're looking for a passionate **Full Stack Developer Intern** who enjoys building modern web applications and exploring AI-powered development. If you love creating projects, experimenting with AI tools, and continuously learning new technologies, we'd love to hear from you.\n\n**Responsibilities :**\n\n* Develop and maintain full-stack web applications.\n* Build responsive user interfaces using modern frontend frameworks.\n* Develop backend functionality, RESTful APIs, and database integrations.\n* Work with frontend and backend technologies to build end-to-end applications.\n* Leverage AI tools like **ChatGPT, GitHub Copilot, Cursor, and Claude Code** to write, debug, and optimize code.\n* Build AI-powered features such as chatbots, automation tools, intelligent dashboards, and semantic search.\n* Debug, test, and optimize applications for performance and scalability.\n* Document technical solutions and collaborate with the team to deliver high-quality software.\n\n**Requirement :**\n\n* Currently pursuing or recently completed a Bachelor's or Master's degree in Computer Science, IT, or a related field.\n* Knowledge of **HTML, CSS, and JavaScript**.\n* Basic experience with **React.js, Node.js**, or similar frontend and backend technologies.\n* Familiarity with frameworks such as **React, Vue, or Angular**.\n* Understanding of databases like **MySQL, MongoDB, or PostgreSQL**.\n* Basic knowledge of REST APIs and backend development.\n* Experience with **Git and GitHub** is a plus.\n* Strong problem-solving skills, curiosity, and a passion for learning emerging technologies.\n\nJob Types: Full-time, Permanent\n\nPay: ₹15,000.00 - ₹20,000.00 per month\n\nBenefits:\n\n* Health insurance\n* Provident Fund\n\nAbility to commute/relocate:\n\n* Mohali, Punjab: Reliably commute or planning to relocate before starting work (Required)\n\nApplication Question(s):\n\n* What is your School Education Board ?\n\nLocation:\n\n* Mohali, Punjab (Required)\n\nWork Location: In person"
+  },
+  {
+    "id": "js_indeed_eceaa6ce4a04d05e",
+    "title": "Web Developer",
+    "company": "WEINTERN PRIVATE LIMITED",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 61,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T08:02:06.653405+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=0118cbcd2b109362",
+    "description": "Web Developer Intern\n\n**Company:** WeIntern Private Limited  \n**Location:** Kharadi, Pune  \n**Job Type:** Online\n\nJob Description\n\nWeIntern Private Limited is looking for enthusiastic Web Developer Interns interested in website development and building modern, responsive web applications.\n\nCandidates will get an opportunity to work on practical assignments and real-world projects while improving their development skills.\n\nKey Responsibilities\n\n* Develop and maintain responsive websites.\n* Work on frontend and backend development.\n* Build user-friendly web pages and interfaces.\n* Integrate APIs and databases.\n* Test websites and fix technical issues.\n* Collaborate with the development team.\n\nRequired Skills\n\n* Basic knowledge of HTML, CSS, and JavaScript.\n* Understanding of responsive web design.\n* Knowledge of React.js is preferred.\n* Basic understanding of APIs and databases.\n* Knowledge of Git and GitHub is an advantage.\n\nInternship Details\n\n* Duration: 3–6 Months\n* Location: Kharadi, Pune\n* Work Mode: Online\n* Stipend: ₹10,000 – ₹20,000 per month\n\n**Interested candidates can apply through Indeed.**\n\nPay: ₹10,000.00 - ₹20,000.00 per month\n\nWork Location: Remote"
+  },
+  {
+    "id": "js_indeed_09e02d2906420df8",
+    "title": "Backend Developer",
+    "company": "HouseBanao",
+    "location": "DL, India",
+    "source": "Indeed",
+    "match_score": 76,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T08:02:05.738837+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=70b70ec1dfcd6d88",
+    "description": "Position - **\"Backend developer\"**\n\nWe are looking for a passionate and detail-oriented Backend Developer to join our team. The ideal candidate will have strong experience in PHP (Core PHP, Laravel, LAMP stack), MySQL, and modern backend development practices. The role involves designing, building, and optimizing secure, scalable, and maintainable backend systems, with opportunities to work on cloud security, ethical hacking, and application security projects.\n\n**Job Responsibilities :-**  \n\\* Design, develop, and maintain backend services, APIs, and databases using PHP, MySQL, and RESTful architecture.  \n\\* Collaborate with front-end developers to integrate user-facing elements with server-side logic.  \n\\* Ensure application security by implementing best practices in authentication, encryption, and data protection.  \n\\* Optimize performance and scalability of backend systems for high-traffic environments.\\* Write clean, well-documented code and produce detailed technical reports.  \n\\* Conduct debugging, troubleshooting, and performance tuning for web applications.  \n\\* Stay updated with the latest backend frameworks, security standards, and cloud practices.  \n\\* Strong programming experience in Core PHP, MySQL, JavaScript, HTML, CSS.  \n\\* Solid understanding of MVC architecture, CRUD operations, RESTful APIs, and database optimization.  \n\\* Experience with backend frameworks/libraries: jQuery, AJAX, Bootstrap, React, Next.js (preferred).  \n\\* Familiarity with security concepts: Application Security, Ethical Hacking, Ransomware/Malware Analysis, VAPT.  \n\\* Hands-on experience in Linux (Ubuntu), Git/GitHub, XAMPP/WAMP, phpMyAdmin.  \n\\* Knowledge of Agile/Scrum methodologies and teamwork in collaborative environments.\n\n**Perks & Benefits**  \n-Performance Based Good Hikes  \n-Career Booster  \n-Holidays Benefits\n\nInterested Candidates can share there resumes on 8595401616\n\nPay: ₹10,000.00 - ₹25,000.00 per month\n\nWork Location: In person"
+  },
+  {
+    "id": "js_indeed_c2d327a92b522e28",
+    "title": "Junior Python Developer",
+    "company": "Altos Technologies",
+    "location": "KL, India",
+    "source": "Indeed",
+    "match_score": 62,
+    "posted_at": "",
+    "discovered_at": "2026-12-15T08:02:04.780130+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=c334c4c4c0a6cff9",
+    "description": "We are hiring junior python developer to join our team. Freshers only can apply.\n\nPay: ₹12,000.00 - ₹15,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n* Work from home\n\nWork Location: In person"
+  }
+]
