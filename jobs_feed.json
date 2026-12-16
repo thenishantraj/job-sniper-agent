@@ -1,5 +1,17 @@
 [
   {
+    "id": "js_indeed_0b6a40c3cd91296d",
+    "title": "AI Engineer – Generative AI & Agentic Systems",
+    "company": "commversion solutions",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 76,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T08:02:10.540845+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=4043a9bbc13e8e3d",
+    "description": "CommVersion is looking for a hands-on AI Engineer to build, enhance and experiment with Generative AI and Agentic AI applications. You will work across AI Assist, Agentic RAG, conversational AI, summarization, NER, AI-powered message generation, automated responses and other emerging AI capabilities. The role involves working across the AI application lifecycle — from rapid POCs and experimentation to development, testing, evaluation, deployment and continuous improvement. We're looking for someone who enjoys solving ambiguous problems, experimenting with new AI technologies and turning successful ideas into reliable applications.\n\nWho we are?  \nOur mission is to maximize the conversion potential of EVERY website, turning live chat into an indispensable revenue solution for businesses across the world. And we do this through our SmartChat solution that has transformed live chat from a customer support cost to a conversion rate optimisation tool for over 500 global brands, supercharging their website performance in the process. In ten years, we’ve grown from a founder-led business to a team of over 150+ employees spanning four countries. However, we’re still at the tip of the iceberg. So, if you’re looking to join a fast-paced ambitious company with a customer centric mindset, then look no further.\n\nWhat You’ll Do:\n\n* Build and enhance LLM-powered applications, AI agents and RAG pipelines.\n* Design AI workflows involving LLMs, tools, APIs, retrieval and multi-step workflows.\n* Work with LLMs such as OpenAI, Claude and Gemini.\n* Build and improve conversational AI capabilities including summarization, NER, message generation and automated responses.\n* Work with vector databases, embeddings and retrieval pipelines to build knowledge grounded AI applications.\n* Develop POCs and experiments to evaluate new models, frameworks and approaches.\n* Implement AI evaluation, testing and guardrails to improve the reliability and quality of AI applications.\n* Work with AI observability to monitor traces, latency, token usage, cost and application performance.\n* Integrate AI agents, tool calling and external APIs/services into AI applications.\n* Understand and experiment with emerging AI approaches such as multi-agent systems and agentic architectures.\n* Deploy AI applications to Dev and Pre-Prod environments, working closely with the DevOps team.\n* Investigate and improve AI application quality, latency, reliability and cost.\n* Collaborate with engineering, data, product and other teams to turn business requirements into practical AI solutions.\n\nWhat We're Looking For:  \nMust Have\n\n* 3+ years of software/AI engineering experience, with practical experience building AI/GenAI applications\n* Strong Python programming and backend/API development skills. • Hands-on experience building LLM-powered applications.\n* Strong understanding of RAG, embeddings, vector databases and vector search/retrieval. • Practical experience with AI agents, tool calling and agentic workf"
+  },
+  {
     "id": "gh_stripe_7975698",
     "title": "Product Support Operations Associate, Weekend Shift",
     "company": "Stripe",
