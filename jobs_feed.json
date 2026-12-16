@@ -1,5 +1,29 @@
 [
   {
+    "id": "js_indeed_b8eb82e818beaad7",
+    "title": "Advisory Consultant - Azure Cloud and AI Platform Engineer",
+    "company": "Optum",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T01:02:13.804723+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=47f1c288f3e8bcce",
+    "description": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. Here, you will find a culture guided by inclusion, talented peers, comprehensive benefits and career development opportunities. Come make an impact on the communities we serve as you help us advance health optimization on a global scale. Join us to start **Caring. Connecting. Growing together.**\n\nAzure Cloud & AI Platform Engineer is responsible for designing, deploying, implementing, securing, and managing cloud-native platforms, DevSecOps capabilities, and AI-enabled solutions using Microsoft Azure. The role combines cloud engineering, platform engineering, infrastructure automation, AI enablement, and operational excellence to deliver scalable, secure, and enterprise-grade cloud and Generative AI solutions.\n\n**Primary Responsibilities:**\n\n* Design, Deploy & Platform Engineering: Design, build, deploy, and support Azure cloud platforms, cloud-native services, AI-enabled solutions, reusable infrastructure components, deployment pipelines, and automation frameworks using Infrastructure as Code (IaC)\n* AI Enablement & Integration: Design, deploy, integrate, and operationalize Generative AI, Retrieval-Augmented Generation (RAG), AI Agents, intelligent search, workflow automation solutions, Large Language Models (LLMs), enterprise APIs, databases, knowledge repositories, and business applications\n* DevSecOps & Security: Implement and maintain CI/CD pipelines, infrastructure automation, automated testing, deployment governance, vulnerability management, code scanning, dependency scanning, container security scanning, secrets management, secure coding practices, and enterprise security controls to ensure compliance, reliability, scalability, and operational readiness of cloud and AI workloads\n* Observability & Reliability Engineering: Implement monitoring, logging, tracing, alerting, AI telemetry, operational dashboards, performance monitoring, capacity planning, resiliency, backup, disaster recovery, and business continuity solutions for cloud and AI platforms\n* Operations & Troubleshooting: Monitor, maintain, support, and optimize Azure infrastructure, Kubernetes platforms, AI services, integrations, and cloud workloads. Perform troubleshooting, root cause analysis, incident resolution, and operational support for infrastructure, networking, deployment, platform, and AI integration issues\n* Collaboration, Documentation & Knowledge Sharing: Work closely with developers, architects, data engineers, security teams, and business stakeholders. Define and document best practices, standards, deployment procedures, operational runbooks, architecture guidance, and provide technical mentoring, training, and knowledge sharing on Azure cloud, DevSecOps, and AI platform techn"
+  },
+  {
+    "id": "js_indeed_c4e40cb638714aa5",
+    "title": "Dot Net Developer",
+    "company": "Xforia",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 61,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T01:02:12.890368+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=85e5128e8cfeefab",
+    "description": "Job Summary We are looking for a skilled and motivated .NET Developer to join our development team in Chennai. The ideal candidate should have strong experience in Microsoft .NET technologies, C#, ASP.NET Core, and SQL Server, along with a passion for developing scalable and high-performance applications. Key Responsibilities Design, develop, test, and maintain web applications using .NET technologies. Develop backend services and RESTful APIs using ASP.NET Core and C#. Work with SQL Server databases, including writing queries and stored procedures. Collaborate with frontend developers, QA engineers, and project teams. Troubleshoot, debug, and resolve application issues. Participate in code reviews and follow coding best practices. Optimize application performance and ensure scalability. Maintain technical documentation and support application deployment. Required Skills Strong knowledge of C# and .NET Framework / .NET Core. Experience with ASP.NET MVC and ASP.NET Core. Good understanding of REST APIs and Web Services. Experience with Microsoft SQL Server. Knowledge of HTML, CSS, JavaScript, and Bootstrap. Understanding of Object-Oriented Programming (OOP). Familiarity with Git or other version control systems. Good analytical and problem-solving skills.\n\nPay: Up to ₹50,000.00 per month\n\nBenefits:\n\n* Cell phone reimbursement\n* Food provided\n* Health insurance\n* Life insurance\n* Paid sick time\n* Paid time off\n* Provident Fund\n\nWork Location: In person"
+  },
+  {
     "id": "tg_8a84813d011d328f",
     "title": "HCLTech Walkin | Process Associate (Non Voice) @ Chennai",
     "company": "Off-Campus / Telegram",
