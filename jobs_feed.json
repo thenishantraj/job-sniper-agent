@@ -1,5 +1,53 @@
 [
   {
+    "id": "tg_2342a8f6ebca11a7",
+    "title": "Associate Engineer",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@getjobss)",
+    "match_score": 55,
+    "posted_at": "2026-12-16T21:57:52+00:00",
+    "discovered_at": "2026-12-16T22:02:18.837942+00:00",
+    "apply_url": "https://careers.qualcomm.com/careers/job/446722574744?domain=qualcomm.com&hl=en",
+    "description": "Qualcomm\nPosition: Associate Engineer\nQualifications: Bachelor’s Degree\nExperience: Freshers/ Experienced\nLocation: Hyderabad, India\n📌\nApply Now:\nhttps://careers.qualcomm.com/careers/job/446722574744?domain=qualcomm.com&hl=en\nLike for more job opportunities\n❤️"
+  },
+  {
+    "id": "js_indeed_23fa6076dd3aab69",
+    "title": "Node.js and .Net with AWS Developer",
+    "company": "McAfee",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 62,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T22:02:17.950773+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3964508354048bc1",
+    "description": "Role Overview:\n\nJoin our Software Engineering team as a Software Development Engineer, where you'll have the opportunity to build scalable, high-performance solutions powering large-scale E-commerce platforms. Take ownership of impactful projects, solve complex engineering challenges, and collaborate with talented cross-functional teams to create seamless customer experiences.\n\nThis is a Hybrid position located at our Bangalore, India development center. You will be required to be on-site 2 to 3 days per week. When you are not working on-site, you will be working from your home office. We are only considering candidates within a commutable distance to our Bangalore office and are not offering relocation assistance at this time.\n\nPosition Details:\n\n**About the role:**\n\n* You will play a key role in designing, developing, and enhancing scalable, high-performance E-commerce applications.\n* You will build robust backend systems and deliver innovative solutions that enhance customer experiences.\n* Collaborating with Product, Engineering, DevOps, and Architecture teams, you will translate business requirements into efficient technical solutions.\n* You will contribute to system design, architectural decisions, and database optimization to ensure seamless application performance.\n* You will take ownership of troubleshooting complex technical challenges while maintaining high standards of code quality, security, and reliability.\n* This role offers an exciting opportunity to drive technical innovation and make a meaningful impact on large-scale E-commerce platforms.\n\n**About You:**\n\n* You should have 4–8 years of experience in building scalable and high-performance backend systems.\n* You bring strong programming expertise in **js and C# (.NET)**, along with hands-on experience in **MSSQL, PostgreSQL, and AWS cloud services**.\n* You have a solid understanding of API development, backend architecture, and scalable system design.\n* Experience in E-commerce platforms is highly desirable, while knowledge of payment systems is an added advantage.\n* You are familiar with AI-powered coding tools and have exposure to basic machine learning concepts and frameworks.\n* You are a proactive problem-solver with strong debugging skills who thrives in collaborative, cross-functional, and distributed team environments.\n\n  \nCompany Benefits and Perks: We work hard to embrace diversity and inclusion and encourage everyone at McAfee to bring their authentic selves to work every day. We’re proud to be Great Place to Work® Certified in 10 countries, a reflection of the supportive, empowering environment we’ve built where people feel seen, valued, and energized to reach their full potential and thrive.\n\nWe offer a variety of social programs, flexible work hours and family-friendly benefits to all of our employees.\n\n* Bonus Program\n* Pension and Retirement Plans\n* Medical, Dental, and Vision Coverage\n* Paid Time Off\n* Paid Parental Leave\n* Support for Community Involvement\n\nWe're "
+  },
+  {
+    "id": "js_indeed_c5d643ed7c216d45",
+    "title": "Software Engineer",
+    "company": "Qualys",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 91,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T22:02:17.049227+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=7713bb4fe75888bb",
+    "description": "Come work at a place where innovation and teamwork come together to support the most exciting missions in the world!\n\n**Description**\n\nYou will get to team up with incredibly talented and highly motivated engineers and architects innovating the next generation of Qualys Technology Platform processing over one hundred million transactions and terabytes of data per day. As a part of this team, you will be working in a fast-paced environment prototyping, designing, developing, and supporting a highly scalable SaaS-based cloud security platform. We leverage open-source technologies to solve challenging problems aligned with the enterprise security business needs  \nYou will be working on groundbreaking ideas and innovations which will be translated into products as features or new products themselves.  \nMust be curious and enthusiastic for **AI-assisted engineering, MCP tools, and agentic automation**. Have working knowledge in **Java, Spring Boot, Microservices, Linux, Oracle, Kafka**.\n\n**Responsibilities**\n\nDevelop cloud native solutions across available public clouds e.g. AWS, AZURE, GCP, OCI etc.  \nDesign and implement distributed, scalable, high-performance micro service-based applications  \nProduce high-quality software with a scalable architecture and design principles  \nWrite unit/integration tests for your code  \nDocument your code, design and provide solutions\n\n**Requisite Qualifications**  \nStrong problem solving, analytical and communication skills  \nExcellent programming and designing skills in Java with minimum 2+ years of professional experience developing applications using Spring Boot / micro-services.  \nUnderstanding of relational databases and/or NoSQL DB, preferably Cassandra, Elasticsearch  \nExperience working on indexing technology like Elastic Search and caching technologies like Redis.  \nGood understanding of data structures and algorithms, application design.  \nProfessional experience developing software using micro services oriented architecture.\n\n**Preferred Qualifications**  \nHands on knowledge of public cloud providers like AWS/Azure/GCP/OCI\n\nBachelor or Masters degree in Computer Science"
+  },
+  {
+    "id": "js_indeed_813a66c1c09902fc",
+    "title": "Software Engineer - AI",
+    "company": "Barclays",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T22:02:16.187683+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=a04385e9646169c9",
+    "description": "Date live: 12/16/2026\n\nBusiness Area: Customer Digital and Data\n\nArea of Expertise: Technology\n\nContract: Permanent\n\nReference Code: JR-0000137783\n\n  \n\nJoin us as Software Engineer - AI at Barclays, where you will spearhead the evolution of our infrastructure and deployment pipelines, driving innovation and operational excellence. You will harness cutting-edge technology to build and manage robust, scalable and secure infrastructure, ensuring seamless delivery of our digital solutions.\n\n  \n\nTo be successful as a Software Engineer - AI you should have experience with:\n\n  \n  \n\n* Java 8/21 and above, good experience in Core Java, multi-threading processing, RESTful API, Spring Batch, Microservices Architecture.\n* Spring MVC / Spring Boot / Spring Security.\n* React, Java Script.\n* Design and implementation of RESTful services.\n* Build Tools like Maven or Gradle.\n* Using Test Framework - Unit Test (Junit/Mockito) / Mutation (Pi Test/Stryker) / Component Test (Karate Wiremock / React Test Library).\n* Back-end development with Java/SpringBoot.\n* Relational databases like SQL Server and Oracle.\n* Experience using observability tools such as logging and metrics for debugging (Elastic/Kibana).\n  \n\n  \n\nSome other highly valued skills may include:\n\n  \n  \n\n* GitLab/Bit Bucket.\n* Understanding of cloud, working with DevOps, Jenkins pipeline.\n* Continuous integration and DevOps using GitLab.\n* Hands-on experience with Docker/K8s/OpenShift.\n* Good experience in Database queries design and Unix commands.\n* Banking domain / Reg Reporting knowledge.\n* Problem solving skills.\n* Strong interpersonal and written/oral communications skills.\n* Understanding of JIRA and Confluence process.\n* Sound time management and organizational skills.\n* Knowledge of CI/CD pipelines and DevOps practices.\n* Experience in Software development methodologies (Agile, Scrum).\n  \n\n  \n\nYou may be assessed on key critical skills relevant for success in role, such as risk and controls, change and transformation, business acumen, strategic thinking and digital and technology, as well as job-specific technical skills.\n\n  \n  \n\nThis role is based out of Pune.\n\n**Purpose of the role**\n\nTo design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues.\n\n**Accountabilities**\n\n* Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and optimized for performance.\n* Cross-functional collaboration with product managers, designers, and other engineers to define software requirements, devise solution strategies, and ensure seamless integration and alignment with business objectives.\n* Collaboration with peers, participate in code reviews, and promote a culture of code quality and knowledge sharing.\n* Stay informed of industry technology trends and innovations and actively"
+  },
+  {
     "id": "js_indeed_ad791bcd63c1a9f7",
     "title": "Engineer",
     "company": "Team Computers Pvt Ltd",
