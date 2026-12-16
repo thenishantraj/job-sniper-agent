@@ -1,5 +1,29 @@
 [
   {
+    "id": "rss_3664673146c365f2",
+    "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
+    "company": "India Tech Hiring",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 65,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T02:02:17.616463+00:00",
+    "apply_url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here",
+    "description": "India to buy $500bn of US goods under trade deal: How did they get here? After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal."
+  },
+  {
+    "id": "js_indeed_81a288f72f506445",
+    "title": "Systems software Engineer",
+    "company": "Hewlett Packard Enterprise | HPE",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T02:02:16.023628+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=84af61d9d060d06b",
+    "description": "Systems software EngineerThis role has been designed as 'Hybrid' with a requirement that you will work on average 2 days per week from an HPE office.\n\n**Who We Are:**\n\nHewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on their data and applications wherever they live, from edge to cloud, so they can turn insights into outcomes at the speed required to thrive in today’s complex world. Our culture thrives on finding new and better ways to accelerate what’s next. We know varied backgrounds are valued and succeed here. We have the flexibility to manage our work and personal needs. We make bold moves, together, and are a force for good. If you are looking to stretch and grow your career our culture will embrace you. Open up opportunities with HPE.\n\n**Job Description:**\n\nAs an AI Engineer, you will design, develop, and deploy intelligent solutions that transform business processes, enhance productivity, and accelerate innovation. You will work at the intersection of machine learning, generative AI, software engineering, and cloud technologies to build scalable AI-powered products and platforms.\n\nYou will collaborate with data scientists, and engineering teams to bring advanced AI capabilities into real-world applications. The role requires strong technical expertise, creativity, and a passion for solving complex business challenges using state-of-the-art AI technologies.\n\n**What you will do:**\n\n**Responsibilities**\n\n* Design and build production-grade AI and Generative AI solutions using large language models (LLMs).\n* Develop AI agents, copilots, and workflow automation systems that improve user productivity and business outcomes.\n* Implement Retrieval-Augmented Generation (RAG) architectures using vector databases and enterprise knowledge sources.\n* Fine-tune, evaluate, and optimize machine learning and foundation models for accuracy, performance, safety, and cost.\n* Build scalable APIs, services, and platforms to serve AI models in production environments.\n* Partner with cross-functional teams to identify high-impact AI opportunities and translate business requirements into technical solutions.\n* Establish monitoring, observability, and governance mechanisms to ensure responsible AI deployment.\n* Drive experimentation, innovation, and adoption of emerging AI technologies across the organization.\n* Mentor engineers and promote engineering excellence, code quality, and AI best practices.\n\n**What you need to bring:**\n---------------------------\n\n  \n\n**Technical Skills**\n\n**Programming**\n\n* Python\n* SQL\n* Java, Go, or C++ (preferred)\n\n**AI/ML**\n\n* PyTorch\n* TensorFlow\n* Scikit-learn\n* Hugging Face\n* LangChain\n* Semantic Kernel\n\n**Generative AI**\n\n* GPT, Claude, Llama\n* Prompt Engineering\n* Fine-tuning\n* RAG\n* Agentic AI\n* Vector Databases\n\n**Cloud & MLOps**\n\n* AWS Bedrock\n* Kubernetes\n* Docker\n* MLflow\n* CI/CD\n\n**Minimum Qualifications**\n\n* Bachelor"
+  },
+  {
     "id": "js_indeed_b8eb82e818beaad7",
     "title": "Advisory Consultant - Azure Cloud and AI Platform Engineer",
     "company": "Optum",
