@@ -1,5 +1,41 @@
 [
   {
+    "id": "rss_747f9851d024f860",
+    "title": "Software Engineer at Meridian Review Group — India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T02:02:19.769838+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnJEZjA4X05uNThWR3NtdXBTWUpCTXV5NURCSzhxUlhxSDJiMVVyY1h1YVFTTV9TTTN3bTY0M2RMNzBBM0tqalpld0l4ckVIZ2VfREZrdDJDbklZVDRoTXVPSk5BVTQ1Y0wtUV9GTHZiMzJEcEc1TU9vRXBCZ1dRMDVWdG9tOEcwRHhvZmpxUms?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnJEZjA4X05uNThWR3NtdXBTWUpCTXV5NURCSzhxUlhxSDJiMVVyY1h1YVFTTV9TTTN3bTY0M2RMNzBBM0tqalpld0l4ckVIZ2VfREZrdDJDbklZVDRoTXVPSk5BVTQ1Y0wtUV9GTHZiMzJEcEc1TU9vRXBCZ1dRMDVWdG9tOEcwRHhvZmpxUms?oc=5\" target=\"_blank\">Software Engineer at Meridian Review Group — India | LinkedIn Jobs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
+  },
+  {
+    "id": "rss_fdce03bfbd522deb",
+    "title": "Software Engineer, AVP at NatWest Group — Bengaluru, Karnataka, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T02:02:18.816825+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT181eGllWXNQeV9YT0V0TXNpVHJXNExTWndnQzRQdFMzZkQwb29lT2NBM0ZHYzVzQ1pHYTVlWHpuS01vd2swZ2xQaFVXOEtzRWlPaXVNVHpLUGpqMGFXQ2NZSUdodlc5NG9mU0JlektoTVY1Q2VlQ3FJMlBsdFVEbmtwbUxMSjlxcUtj?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT181eGllWXNQeV9YT0V0TXNpVHJXNExTWndnQzRQdFMzZkQwb29lT2NBM0ZHYzVzQ1pHYTVlWHpuS01vd2swZ2xQaFVXOEtzRWlPaXVNVHpLUGpqMGFXQ2NZSUdodlc5NG9mU0JlektoTVY1Q2VlQ3FJMlBsdFVEbmtwbUxMSjlxcUtj?oc=5\" target=\"_blank\">Software Engineer, AVP at NatWest Group — Bengaluru, Karnataka, India | LinkedIn Jobs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
+  },
+  {
+    "id": "js_indeed_5a70ed2b896ea007",
+    "title": "AI-First Full Stack Developer - Bangalore",
+    "company": "McAfee",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 67,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T02:02:17.296117+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=6401d60bf1c84a32",
+    "description": "Role Overview:\n\nAs an AI-first Full Stack Developer on the Checkout Platform team, you will build our new checkout end to end: the React/Preact components customers use, the Node.js (TypeScript) render service and APIs behind them, the Akamai edge logic that serves pages fast, and the integrations with our subscription, pricing and payment services. You will use AI coding assistants and agents as a core part of every stage of your work, and help set the AI-first engineering practices for the team.\n\nThis is a Hybrid position located at our Bangalore, India development center. You will be required to be on-site 2 to 3 days per week. When you are not working on-site, you will be working from your home office. We are only considering candidates within a commutable distance to our Bangalore office and are not offering relocation assistance at this time.\n\nPosition Details:\n\n**About the role**\n\n**Full stack delivery**\n\n* You will build features end to end, from UI components to Node.js services, APIs and data integrations\n* You will build the checkout widget library and interactive islands, including personalized states such as saved payment methods and signed-in customers\n* You will integrate with ecommerce API applications\n* You will own your services in production: deployment, monitoring, alerting and incident response\n\nAI-first engineering\n\n* You will use AI coding assistants and agents daily to design, write, refactor, test and document code\n* You will give AI tools strong context: clear specs, project instruction files (such as CLAUDE.md), architecture notes and component contracts\n* You will run multi-step agentic tasks safely, with scoped permissions and human review before merge\n* You will use AI with connected tools (Jira, GitHub, Figma) to go from ticket and design to working, tested code\n* You will use AI for test generation, debugging, log analysis and incident triage\n* You will share what works: reusable prompts, team skills and AI review standards that raise the whole team's productivity\n\n**About candidate**\n\n* You should have 4 to 8 years of software engineering experience building production web applications across both front end and backend\n* You should have expert TypeScript and strong React (hooks, context, component lifecycle), with experience in server-side rendering and hydration (Astro, Next.js or similar)\n* You should have built and run production Node.js services: API design, caching, resilience patterns and stateless scaling\n* You should be proficient with HTML5, CSS3, responsive design, web performance (Core Web Vitals) and accessibility (WCAG 2.2)\n* You should be experienced with testing (Jest, React Testing Library, Playwright), Git, CI/CD, Docker/Kubernetes and observability (logs, traces, metrics)\n* You should have demonstrated, hands-on AI-first development experience: shipping production code with AI coding assistants or agents, and examples of how you caught and fixed AI mistakes\n\n#LI-Hybrid\n\nCompany Benefits and Perks"
+  },
+  {
     "id": "rss_de0ccc07e844ec12",
     "title": "Software Engineer",
     "company": "gevernova.wd5.myworkdayjobs.com",
