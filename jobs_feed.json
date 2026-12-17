@@ -1,5 +1,41 @@
 [
   {
+    "id": "js_indeed_00af5fc5daae0f12",
+    "title": "Python AI/ML Engineer",
+    "company": "ExxonMobil",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 73,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T21:02:23.358402+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=5580a4a085ca1672",
+    "description": "**About us**\n\n  \n\nFor well over a century, ExxonMobil has been at the heart of creating and growing a modern world. We embrace the power and promise of technology, pushing the boundaries of what's possible. For billions around the world, lives are better and last longer because of the innovative problem solving and reliable energy we provide. And when it comes to developing industrial solutions to reduce carbon emissions, ExxonMobil is truly the leader.\n\nWe don't stop at \"good enough.\" We are committed to doing what's right, even if it's difficult or unpopular. We hold ourselves to high standards, challenge what's possible and invest in innovation to meet society's critical needs.\n\nReal change begins with bold questions, drive, and ambition. Here, your talent, determination and contributions shape how far you'll go and the impact you'll make along the way.\n\nOur future success depends on exceptional people. We invest in developing talent through meaningful work, challenging assignments, mentorship, and experiences that help build the next generation of leaders.\n\n  \n\n**Our Culture**\n\nWe are uniquely ExxonMobil. Integrity, care, excellence, resilience and courage, these core values determine how we work every day. At ExxonMobil, our values aren't just words— they're how we show up, focused on delivering the right answer, the right way, every day.\n\n**Job Group Capability**\n------------------------\n\nInformation Technology\n\n**Job Group**\n-------------\n\nCompute & Application Platform\n\n**Job Role Description**\n------------------------\n\nWe are seeking a highly skilled and motivated **Python Developer with strong expertise in AI/ML Engineering, MLOps, and Azure cloud technologies** to design, develop, and productionize scalable AI/ML and analytics solutions.\n\n  \n\nThe ideal candidate will bring strong software engineering fundamentals, hands-on experience with **Python, MLflow, PySpark, Databricks, MLOps, and Microsoft Azure**, and the ability to transform innovative AI/ML proofs of concept into reliable, enterprise-grade production solutions.\n\n  \n\nThis role requires close collaboration with **EMTEC, business stakeholders, and global IT delivery teams** to translate business needs into robust technical solutions that enable advanced analytics, automation, and AI-driven business outcomes.\n\n**Job Role Responsibilities**\n-----------------------------\n\n**1. Python Development & Solution Engineering**\n\n* Design, develop, and maintain scalable, high-performance applications and services using Python.\n* Build robust RESTful APIs, backend services, and automation solutions to support enterprise applications and AI/ML workflows.\n* Develop reusable, modular, and maintainable code following software engineering best practices.\nImplement automated testing, code reviews, performance optimization, and secure development practices.  \n\n**2. AI/ML Engineering & Productionization**\n\n* Lead the technical development and deployment of AI/ML solutions, transitioning proofs of c"
+  },
+  {
+    "id": "js_indeed_a0ea6cb278aa8810",
+    "title": "Development Engineer - Java / Spring Boot / Microservices",
+    "company": "Avature",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 45,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T21:02:22.489436+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=8cda5c17e10c7d44",
+    "description": "**Your Role**\n\nAre you passionate about solving complex problems? Do you thrive in a fast-paced environment? Then there’s a good chance you will love being a part of our Software Engineering – Development team at Kyndryl, where you will be able to see the immediate value of your work.  \n  \nAs a Development Engineer - Java / Spring Boot / Microservices at Kyndryl, you will be at the forefront of designing, developing, and implementing cutting-edge software solutions. Your work will play a critical role in our business offering, your code will deliver value to our customers faster than ever before, and your attention to detail and commitment to quality will be critical in ensuring the success of our products\n\n**What you will do**\n\n* Design and develop backend services using Java and Spring Boot\n* Build and maintain microservices architecture for scalable applications\n* Develop RESTful APIs and integrate with internal/external systems\n* Collaborate with business analysts, QA teams, and architects\n* Write clean, maintainable, and efficient code following best practices\n* Perform unit testing, integration testing, and code reviews\n* Troubleshoot, debug, and resolve production issues\n* Participate in Agile ceremonies (sprint planning, stand-ups, retrospectives)\n* Optimize application performance and ensure high availability\n* Support deployment and release activities\n\nUsing design documentation and functional programming specifications, you will be responsible for implementing identified components. You will ensure that implemented components are appropriately documented, unit-tested, and ready for integration into the final product. You will have the opportunity to architect the solution, test the code, and deploy and build a CI/CD pipeline for it.As a valued member of our team, you will provide work estimates for assigned development work, and guide features, functional objectives, or technologies being built for interested parties. Your contributions will have a significant impact on our products' success, and you will be part of a team that is passionate about innovation, creativity, and excellence. Above all else, you will have the freedom to drive innovation and take ownership of your work while honing your problem-solving, collaboration, and automation skills. Together, we can make a difference in the world of cloud-based managed services.\n\n**Your Future at Kyndryl**  \nEvery position at Kyndryl offers a way forward to grow your career. We have opportunities that you won’t find anywhere else, including hands-on experience, learning opportunities, and the chance to certify in all four major platforms. Whether you want to broaden your knowledge base or narrow your scope and specialize in a specific sector, you can find your opportunity here.\n\nYou’re good at what you do and possess the required experience to prove it. However, equally as important – you have a growth mindset; keen to drive your own personal and professional development. You are cust"
+  },
+  {
+    "id": "js_indeed_30940d7ed4687024",
+    "title": "Graduate Trainee Engineer",
+    "company": "The Language Bureau",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T21:02:21.544897+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=d18d690e1ed15431",
+    "description": "**Hiring – Graduate Trainee Engineer (GTE)**\n\n**Location:** Pune  \n**Industry:** Power & Renewable Energy  \n**Level:** Junior / Entry Level  \n**Openings:** 2\n\n**Requirements:**\n\n* B.E./B.Tech in Electrical or Mechanical Engineering.\n* Basic knowledge of power systems and renewable energy.\n* Assist in engineering, project execution and technical documentation.\n\n* Interested candidates can share their updated CV at **hr@thelanguagebureau.org**.\n\nPay: ₹15,000.00 - ₹20,000.00 per month\n\nWork Location: In person"
+  },
+  {
     "id": "tg_d7bb653d1985564a",
     "title": "Sagility Freshers Walkin | International Non Voice Process @ Chennai",
     "company": "Off-Campus / Telegram",
