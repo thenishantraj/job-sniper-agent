@@ -1,5 +1,29 @@
 [
   {
+    "id": "js_indeed_fa47f950d8cdfe91",
+    "title": "GCP AI / Backend Engineer",
+    "company": "Newvision Softcom & Consultancy Pvt. Ltd",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 72,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T03:02:18.279609+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3693cbe0055508f7",
+    "description": "**Role Overview:**\n\nLooking for an experienced GCP AI / Backend Engineer to develop backend APIs, build AI-powered agent services, and deploy applications using Google Cloud Run, Vertex AI, and Gemini.\n\n### **Key Responsibilities**\n\n* Design and develop backend APIs and AI agent services.\n* Build and deploy applications on Google Cloud Run.\n* Integrate Vertex AI and Gemini into backend applications.\n* Develop and manage AI agent workflows.\n  \n\n  \n\n### **Must-Have Skills**\n\n* Strong hands-on experience in **Backend API Development** .\n* Google Cloud Platform (GCP) and Cloud Run.\n* Vertex AI / Gemini integration.\n* Experience developing AI-powered applications and agent services.\n* Google Agent Development Kit (ADK).\n* Comparable agent frameworks such as LangChain or LangGraph.\n* Agent Development\n* Multi-agent workflows and orchestration."
+  },
+  {
+    "id": "js_indeed_75488e0f07dd71e5",
+    "title": "PHP Developer",
+    "company": "OMR India Outsources Pvt Ltd",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 51,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T03:02:16.718090+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=f7b4d17b353cdc43",
+    "description": "* PHP (Core PHP)\n* MySQL Database\n* HTML, CSS, JavaScript\n* REST API knowledge\n* Git basic knowledge (optional)\n\nJob Type: Full-time\n\nPay: ₹12,185.41 - ₹20,250.15 per month\n\nBenefits:\n\n* Provident Fund\n* Work from home\n\nWork Location: In person"
+  },
+  {
     "id": "rss_364b34fcb847bc5b",
     "title": "Apprentice – Associate Data Scientist (AI & Data)",
     "company": "redhat.wd5.myworkdayjobs.com",
