@@ -34,9 +34,9 @@ COMPANIES_PATH = os.path.join(BASE_DIR, "companies.json")
 SEEN_PATH = os.path.join(BASE_DIR, "seen_jobs.json")
 JOBS_FEED_PATH = os.path.join(BASE_DIR, "jobs_feed.json")
 
-MAX_SEEN_IDS = 1500
-MAX_FEED_JOBS = 500
-MIN_MATCH_SCORE = 45
+MAX_SEEN_IDS = 2500
+MAX_FEED_JOBS = 2500
+MIN_MATCH_SCORE = 40
 
 SENIOR_PATTERNS = re.compile(
     r"\b(senior|sr\.?|staff|principal|lead|manager|director|head|architect|"
