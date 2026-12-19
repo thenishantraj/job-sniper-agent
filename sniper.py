@@ -33,9 +33,11 @@ PROFILE_PATH = os.path.join(BASE_DIR, "profile_config.json")
 COMPANIES_PATH = os.path.join(BASE_DIR, "companies.json")
 SEEN_PATH = os.path.join(BASE_DIR, "seen_jobs.json")
 JOBS_FEED_PATH = os.path.join(BASE_DIR, "jobs_feed.json")
+JOBS_HISTORY_PATH = os.path.join(BASE_DIR, "jobs_history.json")
 
-MAX_SEEN_IDS = 2500
+MAX_SEEN_IDS = 5000
 MAX_FEED_JOBS = 2500
+FEED_RETENTION_DAYS = 10
 MIN_MATCH_SCORE = 40
 
 SENIOR_PATTERNS = re.compile(
@@ -94,6 +96,35 @@ def load_json(path: str, default: Any) -> Any:
 def save_json(path: str, data: Any) -> None:
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
+
+
+def _is_older_than_days(item: Dict[str, Any], days: int) -> bool:
+    raw_ts = (item.get("posted_at") or item.get("discovered_at") or "").strip()
+    if not raw_ts or days <= 0:
+        return False
+    try:
+        dt = datetime.fromisoformat(raw_ts.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        age_seconds = (datetime.now(timezone.utc) - dt).total_seconds()
+        return age_seconds > (days * 86400)
+    except Exception:
+        return False
+
+
+def _to_history_entry(item: Dict[str, Any]) -> Dict[str, Any]:
+    """Strip heavy description while keeping apply_url and core metadata for lifetime history."""
+    return {
+        "id": item.get("id", ""),
+        "title": item.get("title", ""),
+        "company": item.get("company", ""),
+        "location": item.get("location", "India"),
+        "source": item.get("source", ""),
+        "match_score": item.get("match_score", 0),
+        "posted_at": item.get("posted_at", ""),
+        "discovered_at": item.get("discovered_at", ""),
+        "apply_url": item.get("apply_url", ""),
+    }
 
 
 def extract_jd_summary(jd_text: str, max_lines: int = 4) -> str:
@@ -348,20 +379,36 @@ def main() -> None:
         seen_ids = seen_ids[-MAX_SEEN_IDS:]
     save_json(SEEN_PATH, seen_ids)
 
-    # Save structured job feed (latest 500 jobs, newest first)
-    if new_feed_items:
-        combined_feed = list(reversed(new_feed_items)) + existing_feed
-        # Deduplicate by id while preserving newest-first order
-        seen_feed_ids = set()
-        deduped_feed = []
-        for item in combined_feed:
-            fid = item.get("id")
-            if fid and fid not in seen_feed_ids:
-                seen_feed_ids.add(fid)
-                deduped_feed.append(item)
-        save_json(JOBS_FEED_PATH, deduped_feed[:MAX_FEED_JOBS])
-    elif not os.path.isfile(JOBS_FEED_PATH):
-        save_json(JOBS_FEED_PATH, existing_feed[:MAX_FEED_JOBS])
+    # Save structured 10-day active feed + compact lifetime history archive
+    existing_history: List[Dict[str, Any]] = load_json(JOBS_HISTORY_PATH, [])
+    combined_feed = list(reversed(new_feed_items)) + existing_feed
+
+    seen_feed_ids = set()
+    active_feed: List[Dict[str, Any]] = []
+    overflow_items: List[Dict[str, Any]] = []
+    for item in combined_feed:
+        fid = item.get("id")
+        if not fid or fid in seen_feed_ids:
+            continue
+        seen_feed_ids.add(fid)
+        if _is_older_than_days(item, FEED_RETENTION_DAYS) or len(active_feed) >= MAX_FEED_JOBS:
+            overflow_items.append(item)
+        else:
+            active_feed.append(item)
+
+    if new_feed_items or overflow_items or not os.path.isfile(JOBS_FEED_PATH):
+        save_json(JOBS_FEED_PATH, active_feed)
+
+    if overflow_items or not os.path.isfile(JOBS_HISTORY_PATH):
+        combined_history = [_to_history_entry(x) for x in overflow_items] + existing_history
+        seen_hist_ids = set()
+        deduped_history: List[Dict[str, Any]] = []
+        for hitem in combined_history:
+            hid = hitem.get("id")
+            if hid and hid not in seen_hist_ids:
+                seen_hist_ids.add(hid)
+                deduped_history.append(_to_history_entry(hitem))
+        save_json(JOBS_HISTORY_PATH, deduped_history)
 
     portal_order = [
         ("Greenhouse", ["Greenhouse"]),
