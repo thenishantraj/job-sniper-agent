@@ -1,5 +1,17 @@
 [
   {
+    "id": "js_indeed_bb6b2b7f46db2ba8",
+    "title": "Data Scientist",
+    "company": "Persistent Systems",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 86,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T22:49:54.961950+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=46ee2b0d18e9f197",
+    "description": "Job Description\n\n**About Persistent**\n\n  \n\nWe are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what’s next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of the 10 technology companies, and numerous innovators across the healthcare ecosystem.\n\n  \n\nOur disruptor’s mindset, commitment to client success, and agility to thrive in the dynamic environment have enabled us to sustain our growth momentum. Persistent has been recognized across top industry platforms for innovation, leadership, and inclusion. We have delivered 26 sequential quarters of growth with $487.6M in Q2 FY27 revenue, up 7.8% Q-o-Q and 20.0% Y-o-Y. Our 29,500+ global team members, located in 21 countries, have been instrumental in helping the market leaders transform their industries. We received five awards at the ISG (Information Services Group) Provider Lens™ Awards 2026 and, for the second year in a row, were awarded the Growth Honor of the Year at the Everest Group Elevate 2026.\n\n  \n\n**About Position:**\n\n  \n\nWe are looking for a Data Scientist specializing in LLM Fine-Tuning and Clinical NLP to lead the model-science side of LoRA adaptation for a healthcare-focused solution. The role will focus on preparing and curating clinical datasets, fine-tuning LLMs using LoRA/PEFT, designing evaluation frameworks, and measuring model quality against clinical standards. The person will work closely with ML Engineers and clinical/domain experts to ensure the adapted model produces accurate, safe, and clinically relevant outputs.\n\n  \n\n* **Role: Data Scientist**\n* **Location: Pune**\n* **Experience: 7 to 12 Years**\n* **Job Type: Full-Time Employment**\n  \n\n**What You'll Do:**\n\n  \n\n* Design, develop, and optimize machine learning and deep learning models using Python and PyTorch.\n* Train, fine-tune, and evaluate Large Language Models (LLMs) for various business applications.\n* Utilize Hugging Face libraries and ecosystems for model development, fine-tuning, and deployment.\n* Implement parameter-efficient fine-tuning techniques such as LoRA to optimize model performance and resource utilization.\n* Conduct model experimentation, benchmarking, and performance analysis to improve accuracy and efficiency.\n* Manage model training workflows, experiment tracking, and reproducibility using MLflow or Weights & Biases.\n* Collaborate with data scientists, engineers, and product teams to integrate machine learning solutions into production systems.\n* Develop and maintain data preprocessing, feature engineering, and model validation pipelines.\n* Monitor model performance and recommend improvements through continuous experimentation and evaluation.\n* C"
+  },
+  {
     "id": "rss_3bd003d4b19b5439",
     "title": "Software Network Engineer - TAC Support",
     "company": "hpe.wd5.myworkdayjobs.com",
