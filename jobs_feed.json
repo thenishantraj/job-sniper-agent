@@ -1,5 +1,17 @@
 [
   {
+    "id": "js_indeed_771838824baa69ac",
+    "title": "Full Stack Engineer",
+    "company": "Investec",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T03:02:17.187744+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=dba1962f630cdc8a",
+    "description": "* Location:\n\n  Mumbai\n* Department:\n\n  Client Digital Experience(IBP)\n* Division:\n\n  IBP Digital and Technology\n* Employment Type:\n\n  Full time\n* Salary:\n\n  Competitive\n\n**Full Stack Engineer (12827)**\n===============================\n\nInvestec is a distinctive Specialist Bank serving clients principally in the UK and South Africa. Our culture gives us our edge: we work hard to find colleagues who'll think out of the ordinary and we put them in environments where they'll flourish. We combine a flat structure with a focus on internal mobility. If you can bring an entrepreneurial spirit and a desire to learn and collaborate to your work, this could be the boost your career deserves.\n\nThis role is for a Full Stack Developer with experience required in the Full Development Life Cycle to work across application/platform. The full stack engineer will be responsible for developing and maintaining the applications for end users, including building new client facing systems, maintaining old systems and scaling systems to the whole organisation. Work collaboratively within a product team to create and support rich, interactive web applications that help clients manage their banking and investments needs.\n\n**Key Responsibilities:**\n\n* Accountability for technical delivery aspects on assigned projects through Full Development Life Cycle.\n* Provide systems analysis skills including technical specifications.\n* Develop new functionality on existing systems.\n* Developing tools to automate operational support.\n* Lean / agile development mind set.\n* Act with integrity and embrace the philosophy of treating clients fairly.\n* Developing systems for both high availability and scalability i.e. architecting for failure.\n* Integrating and communicating in a technical environment.\n* Developing using industry best practice & established RESTful design principles (when applicable).\n* Working in a software development team environment using source control and continuous integration.\n* Applying problem solving skills to technical issues.\n* A good knowledge of effective test automation techniques and methods.\n* Focus on knowledge sharing, pairing, team support and joint problem solving to drive communal learning.\n\n**Technical knowledge:**\n\n* Experience developing REST Web API's using C# and .NET Core / .NET Framework.\n* Experience working with the platforms and tools from major cloud service providers such as Microsoft Azure and AWS.\n* Experience developing single page applications (SPAs) using Angular 2+ and/or React.\n* Understanding of the Document Object Model (DOM) and DOM Functions.\n* Working with continuous integration & deployment pipelines.\n* Understanding of front-end state management tools like Mobx, Redux, NGXS, NgRx Store.\n* Experience working with Document store databases e.g. Mongo DB, Cosmos DB.\n* Strong knowledge of design patterns, refactoring, and unit testing.\n* Able to communicate well to various technical and non-technical audiences.\n* Use DevOps and Agile"
+  },
+  {
     "id": "rss_c08cf9d6320b4352",
     "title": "Software Engineer - AI",
     "company": "barclays.wd3.myworkdayjobs.com",
