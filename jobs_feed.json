@@ -1,5 +1,41 @@
 [
   {
+    "id": "tg_f2747b2a94ec1416",
+    "title": "Applied R&D Engineer Software",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@getjobss)",
+    "match_score": 55,
+    "posted_at": "2026-12-21T20:35:21+00:00",
+    "discovered_at": "2026-12-21T21:02:41.791331+00:00",
+    "apply_url": "https://jobs.nokia.com/en/sites/CX_1/jobs/preview/42764/?keyword=Applied+R%26D+Engineer+SW&location=India&locationId=300000000471745&locationLevel=country&mode=location",
+    "description": "Nokia\nPosition: Applied R&D Engineer Software\nQualification: Bachelor’s/ Master’s Degree\nExperienc﻿e: Freshers/ Experienced\nLocation: Across India\n📌\nApply Now:\nhttps://jobs.nokia.com/en/sites/CX_1/jobs/preview/42764/?keyword=Applied+R%26D+Engineer+SW&location=India&locationId=300000000471745&locationLevel=country&mode=location\n👉\nWhatsApp Channel:\nhttps://whatsapp.com/channel/0029VaI5CV93AzNUiZ5Tt226\n👉\nTelegram Link:\nhttps://t.me/addlist/4q2PYC0pH_VjZDk5\nLike for more job opportunities\n❤️"
+  },
+  {
+    "id": "js_indeed_7d244853ed7f4564",
+    "title": "Software Engineer III - India",
+    "company": "ＤＩＳＣＯ",
+    "location": "HR, India",
+    "source": "Indeed",
+    "match_score": 72,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T21:02:40.703375+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=f748ca4367b096cb",
+    "description": "### **Your Impact**\n\nThe Software Engineer III (Backend) is an experienced engineer that handles complex tasks and contributes significantly to their team's goals. They are expected to start leading small projects or components, while building feature sets / capabilities that are well-crafted and follow Architecture Quality Attributes.\n\n### **What You'll Do**\n\n* Advanced Software Development: Contributes significantly to the development, and implementation of complicated software solutions, ensuring functionality, scalability, testability and reliability. Helps with System Design & Grooming.\n* Code Quality and Optimization: Upholds and enhances code quality through rigorous review processes, optimization techniques, and adherence to best practices.\n* Innovative Problem Solving: Addresses complex technical challenges with innovative solutions.\n* Collaboration and Communication: Works effectively within the engineering team and cross-functional teams, collaborating with other engineers, product managers, and stakeholders.\n* Continuous Learning and Adaptation: Stays updated with the latest technology trends and advancements, continually enhancing skills and knowledge.\n* Technical Documentation: Creates and maintains comprehensive technical documentation, ensuring clarity and accessibility of information.\n\n### **Who You Are**\n\n* 5-7+ years of experience in software development, with a demonstrated track record in SaaS or similar environments.\n* 3+ years of professional experience with each of the following: Service Oriented Architecture, Docker-based services, micro-services, API and Data Model Design or Implementation\n* Experience in playing key roles (for example: development, testing, design, product interfacing, etc) in significant software projects, showing an ability to work effectively both independently and as part of a team.\n* Involvement in developing and maintaining large-scale, high-availability software systems.\n* Experience with gRPC and Protocol Buffers for efficient, language-agnostic service-to-service communication\n* Understand how to design and develop from a Security Perspective\n* Experience selecting and extending 3rd party components (commercial or open source) that provide operational leverage.\n* Experience with Continuous Integration and Continuous Deployment (CI/CD) with an emphasis on a well-maintained testing pyramid.\n* Experience with Agile development methodologies and practices.\n* Experience using feature or release toggles as a code branching strategy\n* Experience with Contract-first designing and negotiating with other systems (UI or Backend)\n* Experience contributing to technical documentation\n\n### **Even Better If You Have...**\n\n* Practical understanding of microservices design patterns and principles, with experience in developing microservices using containerized tools like Docker\n* Knowledge of system architecture, design patterns, and best practices in software development.\n* Strong skills with designing and oper"
+  },
+  {
+    "id": "js_indeed_c424ff44beb20ea6",
+    "title": "Software Development Engineer III",
+    "company": "Expedia Group",
+    "location": "HR, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T21:02:39.606325+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=c6f80ebebe1fa66d",
+    "description": "At Expedia Group, we help travelers explore the world, one journey at a time. As a global travel company powered by passionate people, trusted partnerships, and leading technology, we connect travelers, partners, and advertisers through our consumer brands, B2B network, and travel advertising business.\n\n  \n\nHere, you'll do meaningful work that helps millions of people discover, book, and experience travel with more ease, confidence, and joy. Our five Behaviors-Traveler First, Think Big, Operate with Excellence, Ownership Mindset, and Succeed Together-help foster a supportive environment where people can grow their careers and have the flexibility, benefits, and support to do their best work. Join us and build for travelers everywhere.\n\n**Team Introduction:**  \nOrders Air builds the backend services and APIs that help travelers manage their flight bookings after purchase. We make Traveller's Booking and Post Booking experience seamless and hassle free. We work with teams across ordering, reservations, and traveler servicing to make those experiences dependable for both travelers and the agents who support them.\n  \n  \nAs a Software Development Engineer III (Backend), you’ll own changes that span multiple services, from API and workflow design through implementation, testing, rollout, and production support. You’ll improve the accuracy of eligibility decisions and the reliability and response times of post-booking workflows, so more travelers can confidently manage their flights without needing to contact support. You’ll define success measures for your changes, verify the impact in production, and help teammates through design reviews, code reviews, and mentoring.\n  \n  \n**In this role, you will:**\n\n* Lead design and implement products and solutions that are highly scalable with high-quality, clean, maintainable, and well-documented code.\n* Find opportunities for process and technology improvements, and work towards adoption and implementation.\n* Assist with supporting Production systems (includes investigating issues and working towards resolution)\n* Exercise creativity and provide alternative solutions to a given problem removing roadblocks and driving issues to closure\n* Create/update documentation for the purpose of sharing knowledge between team members\n* Actively participate in group technology reviews to critique the work of self and others\n* Participate and formulate user story creation in partnership with the team, product managers.\nClosely collaborate with Senior and Principal Developers, as well as the Product Manager, to find effective solutions to problems.  \n\n  \n\n**Minimum Qualifications:**\n\n* Bachelor’s or Master’s in a related technical field; or equivalent related professional experience\n* 5+ years of software development experience with a Bachelor’s degree or 3+ years with a Master’s degree\n* Experience in an object-oriented language (e.g., Java, Kotlin) and designing, REST/grpc/graphql APIs/MCP servers.\nAbility to design and build"
+  },
+  {
     "id": "tg_104535bba288c199",
     "title": "Tech Mahindra Walkin | HR Recruiter @ Navi Mumbai",
     "company": "Off-Campus / Telegram",
