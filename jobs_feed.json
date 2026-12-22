@@ -1,5 +1,53 @@
 [
   {
+    "id": "rss_18cf8c6e4feefd44",
+    "title": "Associate Software Analyst-2",
+    "company": "ptc.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T18:51:06.705365+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnI0RzNrN1N6Ui11YXdocWxkVXRLaUMzTDdTRHo1RDItYjlEVFgxOW9YYU9UREpnU0cyaEZNbENTZ1R4WWNBSldSRE1vMmVhWHd4TENNSXRFODE2N3dYTkpFWEhEbGVidEpPZ3JXYW8wZDFXYjhXSEFGbkN3c2Q2SERwb1RRTG90Zm43NEZDMnY0cld2S2JR?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnI0RzNrN1N6Ui11YXdocWxkVXRLaUMzTDdTRHo1RDItYjlEVFgxOW9YYU9UREpnU0cyaEZNbENTZ1R4WWNBSldSRE1vMmVhWHd4TENNSXRFODE2N3dYTkpFWEhEbGVidEpPZ3JXYW8wZDFXYjhXSEFGbkN3c2Q2SERwb1RRTG90Zm43NEZDMnY0cld2S2JR?oc=5\" target=\"_blank\">Associate Software Analyst-2</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ptc.wd1.myworkdayjobs.com</font>"
+  },
+  {
+    "id": "rss_3f7b29ebf5d1c4c9",
+    "title": "AI Automation Engineer at Elite Web Solutions — Ahmedabad, Gujarat, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 43,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T18:51:05.714273+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcmRDeF9BN204MXJxb01kM3pSTkU3X1RtcTJiZzJDQWZnSWRUMW9hY1NwMnN5bDRRWTN4akFqY0VwWWEzc2x4SDNKNUdlSUVHbDBtckhWMU9tRlBVWmN3SFZnY09lcnRrN0NlazUwOTVqWVZxSnVwenZnT182cW9xWDZPQ3R3cjN0VTNhOUNudVJxS182?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQcmRDeF9BN204MXJxb01kM3pSTkU3X1RtcTJiZzJDQWZnSWRUMW9hY1NwMnN5bDRRWTN4akFqY0VwWWEzc2x4SDNKNUdlSUVHbDBtckhWMU9tRlBVWmN3SFZnY09lcnRrN0NlazUwOTVqWVZxSnVwenZnT182cW9xWDZPQ3R3cjN0VTNhOUNudVJxS182?oc=5\" target=\"_blank\">AI Automation Engineer at Elite Web Solutions — Ahmedabad, Gujarat, India | LinkedIn Jobs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
+  },
+  {
+    "id": "js_indeed_1f64fc650cab5ab6",
+    "title": "Analyst, Forward Deployed Quality Engineer",
+    "company": "MUFG",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 69,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T18:51:04.752894+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=9ccf947edec39d5c",
+    "description": "**Make your mark with impactful and meaningful work.**\n\nDiscover your opportunity with Mitsubishi UFJ Financial Group (MUFG), one of the world’s leading financial groups. With operations in over 50 countries, we combine global presence with over 360 years of Japanese heritage.\n\nGuided by the MUFG Way, we are committed to empowering a brighter future, creating a space where you can make meaningful contributions and thrive.\n\n  \n\nOur commitment to Impact, Growth, and Wellbeing is at the heart of the employee experience. Here, your perspective is valued. Your growth is supported. Your potential is empowered.\n\n  \n\nJoin MUFG – your brighter future starts here.\n\n**About the Role**\n\nMUFG is transforming how quality is assured across its Working Capital Solutions platforms—\n\nspanning supply chain finance, trade payables, and trade finance. At the core of this transformation is\n\nthe Scaled Agentic Quality Platform (SAQP), our in-house, AI-driven quality engineering platform.\n\nSAQP pairs a deterministic BDD execution and evidence engine with an agentic, knowledgegrounded\n\nharness where specialized AI agents accelerate test design, orchestrate execution, and\n\nstreamline triage while humans retain full oversight and accountability.\n\nMGS Bengaluru is the primary engineering center building, operating, and scaling SAQP for MUFG's\n\nU.S. businesses in close partnership with onsite product and technology leaders. As a hands-on\n\nForward Deployed Quality Engineer, you will help translate Working Capital Solutions workflows\n\ninto executable, evidence-backed code on SAQP. Working alongside experienced engineers, AI\n\nPlatform Engineers, and U.S. business owners, you will build risk-based automated tests, extend the\n\nharness, contribute knowledge and tools for AI-assisted testing, and produce the deterministic\n\nevidence that underpins release decisions.\n\n  \n  \n\nKey Responsibilities\n\n  \n\n**1. Platform Harness & Automation Engineering**\n\n  \n\nExecutable BDD & Step Definitions: Write Gherkin feature files and BDD step definitions in\n\nJava, Python, or TypeScript, reusing shared step libraries and test templates and following team\n\ncoding standards.\n\nHarness Extensions & Checks: Build harness extensions as production code—data resolvers,\n\nadapters, and MCP tool servers—with automated checks across UI (Playwright), APIs, databases\n\n(SQL), messaging (MQ, Kafka), and files, backed by unit tests and code review.\n\nTest Execution & Evidence: Run suites in Azure DevOps pipelines on every commit, re-run\n\nfailures, and assemble deterministic evidence packages with requirement-to-test traceability using\n\nprivacy-safe synthetic test data.\n\n  \n  \n\n**2. Working Capital Solutions Domain Quality**\n\n  \n\nSupply Chain Finance & Trade Payables: Build risk-based, evidence-backed automated\n\ncoverage across buyer/supplier onboarding, program and limit setup, invoice upload and\n\nvalidation, approval, early-payment offers, discounting, funding, settlement, maturity, and\n\nrepayment.\n\nFinancial Accura"
+  },
+  {
+    "id": "js_indeed_079eafb182adc8b5",
+    "title": "Associate Engineer",
+    "company": "Conneqt",
+    "location": "HR, India",
+    "source": "Indeed",
+    "match_score": 65,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T18:51:03.682790+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=7b206f0b07a769fd",
+    "description": "A Desktop Support Engineer is responsible for resolving user issues, maintaining IT equipment, and ensuring systems operate efficiently. They support desktops, laptops, peripherals, and network connectivity while delivering customer‑focused service.\n\n  \n\n* Respond to user inquiries and troubleshoot hardware/software issues.\n* Install, configure, and maintain desktops, peripherals, and software.\n* Provide phone, email, remote, and in‑person technical support.\n* Diagnose system failures and identify root causes.\n* Perform regular updates, system checks, and preventive maintenance.\n* Manage user accounts, permissions, and system images.\n* Document issues, solutions, and configurations in a ticketing system.\n* Escalate unresolved issues to higher‑level support teams.\n* Ensure IT security compliance through antivirus, firewalls, and updates.\n\n  \n\nGraduate"
+  },
+  {
     "id": "tg_7d7406dbad0786d9",
     "title": "Astrotalk is doing a quirky hiring campaign for Tech roles. Many vacancies available.",
     "company": "Astrotalk is doing a quirky",
