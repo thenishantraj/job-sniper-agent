@@ -1,5 +1,29 @@
 [
   {
+    "id": "rss_19ec2d939676040f",
+    "title": "Digital Forensics & Insider Risk Analyst",
+    "company": "shell.wd3.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T03:02:26.363317+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHYzN3FZZ0V4emw5NGpyVTJab0NwNDVSdk1FQ09LSDFCaVRQaldxSVhqZlkyQ1JTYWZqQWI1LXlSUHdzT0FzOGxjRlF2UlZER3M0MV9aQ1gxRnZUcmUybkRyal8yVVY5ejN6eTBFazFIRkNWS05RTzVYcUUwbm5IUmpueDlFNFhaeGRDZU9BMU5SVmtJb0w3SVE5RnJJcHVtdTRUbG1RQWFYZE0?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHYzN3FZZ0V4emw5NGpyVTJab0NwNDVSdk1FQ09LSDFCaVRQaldxSVhqZlkyQ1JTYWZqQWI1LXlSUHdzT0FzOGxjRlF2UlZER3M0MV9aQ1gxRnZUcmUybkRyal8yVVY5ejN6eTBFazFIRkNWS05RTzVYcUUwbm5IUmpueDlFNFhaeGRDZU9BMU5SVmtJb0w3SVE5RnJJcHVtdTRUbG1RQWFYZE0?oc=5\" target=\"_blank\">Digital Forensics & Insider Risk Analyst</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shell.wd3.myworkdayjobs.com</font>"
+  },
+  {
+    "id": "js_indeed_ee0aeee96844f7ff",
+    "title": "FBS - Data Engineer - SQL and Snowflake",
+    "company": "Capgemini",
+    "location": "India",
+    "source": "Indeed",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T03:02:25.490127+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=5fd7fcf4686c14e2",
+    "description": "FBS – Farmers Business Services is part of Farmers operations, with the purpose of building a global approach to identifying, recruiting, hiring, and retaining top talent.\n\nBy combining international reach with U.S. expertise, we build diverse, high-performing teams equipped to thrive in today's competitive marketplace.\n\nJoin a global organization that values innovation, collaboration, continuous learning, and professional development, where your expertise can contribute to meaningful business transformation.\n\n**About the Role**\n------------------\n\nAre you passionate about data engineering, cloud technologies, and transforming complex data into meaningful business solutions?\n\nWe are looking for a talented and proactive **Data Engineer** to join our team and contribute to the design, development, and implementation of scalable enterprise data solutions.\n\nIn this role, you will develop and maintain data pipelines, build data models, integrate multiple data sources, and ensure data is reliable, accessible, and ready for analytical and operational use.\n\nYou will collaborate with business stakeholders, technical teams, reporting specialists, and data scientists to translate business requirements into effective data products that support reporting, visualization, advanced analytics, and AI/ML initiatives.\n\nThis is a hands-on opportunity for a professional who is comfortable working with increasing autonomy, managing moderately complex data projects, and contributing to the continuous improvement of enterprise data capabilities.\n\n**What You Will Do**\n--------------------\n\n* Design, develop, test, deploy, and maintain scalable data pipelines supporting both batch and streaming requirements.\n* Develop data models, data flows, and reusable data components to support enterprise reporting, analytics, and data science initiatives.\n* Acquire, transform, curate, and publish structured and unstructured data across on-premises and cloud environments.\n* Develop and optimize SQL queries and data transformation processes to support business requirements.\n* Build and maintain data workflows using Snowflake, dbt, Apache Airflow, and AWS Step Functions.\n* Develop API integrations to support increasing data volumes and business complexity.\n* Perform data cleansing, transformation, and validation to ensure accuracy, consistency, and reliability.\n* Prepare and optimize datasets for downstream reporting, visualization, and AI/ML applications.\n* Apply data governance, architectural standards, and code management best practices.\n* Translate business requirements into technical user stories, development tasks, and work estimates.\n* Collaborate with business stakeholders and cross-functional teams to understand requirements and deliver effective data solutions.\n* Support production environments, troubleshoot data-related issues, and contribute to continuous improvement initiatives.\n* Plan and execute mid-sized data projects with limited supervision, ensuring timely and high-qu"
+  },
+  {
     "id": "tg_8d05e1d645ab9df0",
     "title": "Software Engineer - IT Enterprise Applications",
     "company": "Off-Campus / Telegram",
