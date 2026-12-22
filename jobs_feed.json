@@ -1,5 +1,77 @@
 [
   {
+    "id": "rss_f902eade3d00a7a9",
+    "title": "Software Engineer II B - GBS IND",
+    "company": "ghr.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T04:02:20.966721+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSGw4YXptZWpDdjVBUzlyY0ZlZ0xmZjZuZzYwQkQ4TVRERUI3NG5COU1OMXVsVkRfSTFZUzQ3a3p0UFVONHpRRmpuejIwamVWaUlpSzVSai13SjA3VlZTaFI0cGxrLWlOei1nZkh3ZnVibFNlTG5LYmhISk1OXzFwbDlYVlZxcjhOT21UelA3a1ZHal92UzZ4emtfS1JVODNrLTdCdEVYam9CR2xV?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPSGw4YXptZWpDdjVBUzlyY0ZlZ0xmZjZuZzYwQkQ4TVRERUI3NG5COU1OMXVsVkRfSTFZUzQ3a3p0UFVONHpRRmpuejIwamVWaUlpSzVSai13SjA3VlZTaFI0cGxrLWlOei1nZkh3ZnVibFNlTG5LYmhISk1OXzFwbDlYVlZxcjhOT21UelA3a1ZHal92UzZ4emtfS1JVODNrLTdCdEVYam9CR2xV?oc=5\" target=\"_blank\">Software Engineer II B - GBS IND</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ghr.wd1.myworkdayjobs.com</font>"
+  },
+  {
+    "id": "tg_693214a0b84fb1cf",
+    "title": "Java Full Stack Developer",
+    "company": "Citi Hiring Freshers for Java Full Stack Developer | Spring ",
+    "location": "India",
+    "source": "Telegram (@way2freshers)",
+    "match_score": 51,
+    "posted_at": "2026-12-22T03:26:00+00:00",
+    "discovered_at": "2026-12-22T04:02:20.000447+00:00",
+    "apply_url": "https://jobs.citi.com/job/-/-/287/104755437920?utm_source=way2fresher.com",
+    "description": "Citi fresher Java Full Stack Software Developer Recruitment By Hema Home Jobs Software Development Citi Fresher Java Full Stack Software Developer Recruitment Citi Fresher Full Time Posted On : 22 Dec 2026 Save job Share About Citi Citi Citi is one of the world's leading global banking and financial services organizations, serving millions of customers, businesses, and institutions across more than 100 countries. In India, Citi's Technology centers build and maintain essential digital banking platforms, cloud services, and enterprise software systems that power global operations. Early-career engineers at Citi work alongside international technology teams in a structured, learning-focused environment with strong mentorship and career growth. Requirements Qualification Bachelor's Degree Experience Fresher Work location Chennai, Tamil Nadu Skills Java SQL Spring Boot Angular REST API Debugging Each skill opens the live listings that ask for it. About the role This full-time hybrid role in Chennai is built for freshers and early-career graduates who want to grow their full-stack software development skills on business-critical applications. Joining Citi's Technology team, you will design, write, test, and improve software applications using Java, Spring Boot, and Angular. Rather than working on isolated tasks, you will team up with fellow engineers to analyze system performance, solve everyday technical challenges, and take new features smoothly from initial design all the way to live deployment. What you'll do Build, update, and maintain full-stack applications using Java, Spring Boot, and Angular to meet everyday business needs. Write clean, working code and run regular testing and debugging checks so applications perform smoothly. Review application performance and suggest practical improvements to make software systems faster and more reliable. Work closely with technology teams to take new and updated features from early design through final launch. Troubleshoot technical issues by looking at past system behavior and picking the safest, most effective fix. Follow Citi's security and compliance guidelines to keep client data and financial systems protected. What you need A Bachelor's degree (or equivalent practical background) with strong logical and problem-solving skills. Hands-on coding experience building web applications with Java, Spring Boot, and Angular. Good comfort testing, debugging, and writing clean code that matches project requirements. Basic understanding of how client-server apps, databases, and networks work together. Clear spoken and written communication skills to collaborate smoothly with global technology teams. Good to have Practical college projects, internships, or GitHub repositories showcasing full-stack Java, Spring Boot,"
+  },
+  {
+    "id": "sr_BoschGroup_744000168425883",
+    "title": "eAxle System engineer_Thermal system",
+    "company": "Bosch",
+    "location": "Bengaluru, in, India",
+    "source": "SmartRecruiters",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T04:02:19.055186+00:00",
+    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168425883",
+    "description": "eAxle System engineer_Thermal system  Bengaluru, in, India"
+  },
+  {
+    "id": "sr_BoschGroup_744000168448311",
+    "title": "eAxle System engineer_Performance ",
+    "company": "Bosch",
+    "location": "Bengaluru, in, India",
+    "source": "SmartRecruiters",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T04:02:18.114458+00:00",
+    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168448311",
+    "description": "eAxle System engineer_Performance   Bengaluru, in, India"
+  },
+  {
+    "id": "js_indeed_744849789b796f13",
+    "title": "Full Stack Developer",
+    "company": "SEEK INDIAZONE NET PRIVATE LIMITED",
+    "location": "KL, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T04:02:17.166417+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=4f0b0eb9aa7455c9",
+    "description": "**Job Type:** Full-time\n\n**Work Location:** Kochi, Kerala (Office-based)\n\n**Job Description:**\n\nWe are looking for a skilled and versatile Full Stack Developer who can work across frontend and backend development, database management, API integrations and application improvements.\n\nThe ideal candidate should be capable of understanding business requirements, developing and maintaining web applications, integrating third-party services and working with our existing development environment.\n\nYou will be involved in the development, enhancement, maintenance and technical improvement of our digital platforms.\n\n**Key Responsibilities:**\n\n* Handle frontend development and UI implementation to deliver responsive and user-friendly interfaces.\n* Develop and maintain backend systems, application logic and business functionalities.\n* Manage, maintain and optimise databases.\n* Develop, integrate and maintain APIs and third-party services.\n* Implement and maintain payment gateway integrations.\n* Integrate AI APIs and develop automation-based functionalities.\n* Identify and resolve bugs, technical issues and application errors.\n* Perform performance optimisation and improve application reliability.\n* Work with Git and version control practices.\n* Handle deployment processes and coordinate technical releases.\n* Work within the existing development environment and understand the current application architecture.\n* Collaborate with the team to implement new features, enhancements and technical requirements.\n\n**Skills & Qualifications:**\n\n* Strong knowledge of frontend and backend web development.\n* Proficiency in relevant programming languages and frameworks.\n* Good understanding of database management and optimisation.\n* Experience in REST API development and third-party integrations.\n* Knowledge of payment gateway integration.\n* Familiarity with AI API integration and automation.\n* Understanding of Git, version control and deployment workflows.\n* Ability to troubleshoot, debug and resolve technical issues.\n* Good problem-solving and analytical skills.\n* Ability to work independently and take ownership of assigned tasks.\n\n**Experience:**\n\n* Candidates with practical Full Stack Development experience will be preferred.\n* Experience working on live web applications and production environments is an advantage.\n* Candidates should be comfortable working with and improving an existing development project.\n\n**What We Offer:**\n\n* Salary based on skills, experience and suitability.\n* Opportunity to work on live digital platforms and practical business applications.\n* Exposure to AI integrations, automation and modern web technologies.\n* Professional working environment and opportunities for technical growth.\n\nPay: From ₹21,000.00 per month\n\nWork Location: In person"
+  },
+  {
+    "id": "js_indeed_584d73e4ede45ed3",
+    "title": "PHP Web Developer",
+    "company": "Deorwine Infotech",
+    "location": "RJ, India",
+    "source": "Indeed",
+    "match_score": 69,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T04:02:16.190342+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3340492c9c840fae",
+    "description": "We are looking for a skilled and passionate PHP Web Developer to join our development team. The ideal candidate should have strong knowledge of PHP, MySQL, HTML, CSS, JavaScript, and modern web development technologies.\n\nYou will be responsible for developing, maintaining, and optimizing dynamic websites and web applications while ensuring high performance, responsiveness, and security.\n\nKey Responsibilities\n\n* Develop and maintain dynamic websites and web applications using PHP.\n* Write clean, efficient, and reusable code.\n* Work with MySQL databases, including database design and query optimization.\n* Develop responsive and user-friendly web interfaces using HTML, CSS, JavaScript, and Bootstrap.\n* Work with PHP frameworks such as Laravel or CodeIgniter.\n* Integrate REST APIs and third-party services.\n* Troubleshoot, debug, and fix website issues.\n* Optimize website performance, security, and scalability.\n* Collaborate with designers, developers, and other team members.\n* Maintain existing websites and implement new features.\n\nRequired Skills & Qualifications\n\n* Good knowledge of Core PHP and Object-Oriented Programming (OOP).\n* Strong understanding of MySQL and database management.\n* Knowledge of HTML5, CSS3, JavaScript, and jQuery.\n* Experience with Bootstrap and responsive web design.\n* Knowledge of Laravel or CodeIgniter is preferred.\n* Understanding of REST APIs and JSON.\n* Basic knowledge of Git and version control.\n* Good problem-solving and debugging skills.\n* Ability to work independently and as part of a team.\n\nPay: ₹369,000.00 - ₹1,210,000.00 per year\n\nWork Location: In person"
+  },
+  {
     "id": "rss_19ec2d939676040f",
     "title": "Digital Forensics & Insider Risk Analyst",
     "company": "shell.wd3.myworkdayjobs.com",
