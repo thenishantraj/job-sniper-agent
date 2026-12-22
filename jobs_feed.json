@@ -1,5 +1,29 @@
 [
   {
+    "id": "js_indeed_b37d6a9b44da200b",
+    "title": "Python Developer",
+    "company": "5100 Kyndryl Solutions Private Limited",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T23:41:38.283361+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=1a1162b747c65741",
+    "description": "**Role Overview**\n\nWe are looking for a strong **Python & API Developer** with hands-on experience in building scalable, secure, and production-grade backend services and REST APIs. The candidate should have solid software engineering fundamentals and experience integrating APIs with databases, cloud services, and enterprise applications.\n\n**Key Responsibilities**\n\n* Design, develop, and maintain **RESTful APIs and backend services using Python**.\n* Build scalable APIs using **FastAPI**, Flask, or similar Python frameworks.\n* Develop request/response models and validation using **Pydantic**.\n* Design and maintain API specifications using **OpenAPI / Swagger**.\n* Implement **authentication and authorization** using OAuth 2.0, JWT, and related security mechanisms.\n* Integrate APIs with databases, downstream applications, and external services.\n* Implement robust **error handling, logging, monitoring, and exception management**.\n* Develop asynchronous and high-performance Python services where required.\n* Write **unit and integration tests using pytest**.\n* Perform code reviews and follow software engineering best practices.\n* Support CI/CD, application deployments, troubleshooting, and production support.\n* Good understanding of backend service architecture, authentication, and API security.\n* Experience with SQL, databases, debugging, and performance optimization.\n* Familiarity with Git, unit testing, and CI/CD practices.\n\n**Required Skills**\n\n**Must Have:** Python, FastAPI, REST APIs, Pydantic, SQL, pytest, Git, API authentication/authorization, asynchronous programming.\n\n**Good to Have:** Azure, Docker, Kubernetes/AKS, Azure DevOps, CI/CD, SQLAlchemy, PostgreSQL, Kafka/Event Hubs, OpenTelemetry, Azure API Management.\n\n**Engineering Practices**\n\nGood understanding of **OOP, SOLID principles, design patterns, microservices, clean architecture, secure coding, API design, and code-quality practices**.\n\n**Experience**\n\n* **4–8 years** of software/backend development experience.\n* Strong hands-on experience with **Python and API development**.\n\nProven experience developing and supporting **production-grade REST APIs and backend applications**.\n\n  \nHard-Coded text"
+  },
+  {
+    "id": "js_indeed_589ea39da8b43ae3",
+    "title": "Full Stack Developer",
+    "company": "Metaphor services",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 66,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T23:41:37.301936+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=a1e00066ce90be11",
+    "description": "Job Position:- Full-Stack Developer\n\nLocation: Remote\n\nJob type: Full Time/ Contract\n\nPreliminary Job Requirements – Full-Stack Developer\n\nBased on our current understanding of the application and its hosting environment, we are looking for a resource with the following technical skills and experience:\n\nFrontend: JavaScript, HTML5, CSS, Angular, React and jQuery.\n\nBackend: Server-side application development and REST API integration.\n\nDatabase: MySQL, including query optimization and troubleshooting.\n\nCloud Infrastructure: AWS, including Amazon EC2, Elastic Load Balancing (ELB), S3 and related services.\n\nOperating System: Linux server environments.\n\nApplication Support: Experience maintaining, troubleshooting, enhancing and optimizing existing enterprise web applications.\n\nDeployment: Application configuration, release management and deployment within AWS environments.\n\nTransition: Ability to quickly understand an existing codebase, work independently and assume end-to-end application ownership.\n\nThe technical requirements are preliminary and will be further refined once we confirm the complete application technology stack with the existing development team.\n\nPay: ₹784,000.00 - ₹1,650,000.00 per year\n\nWork Location: Remote"
+  },
+  {
     "id": "rss_44538bb334b88ade",
     "title": "Apprentice Power BI and SQL Associate",
     "company": "philips.wd3.myworkdayjobs.com",
