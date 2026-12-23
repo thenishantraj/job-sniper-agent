@@ -1,5 +1,41 @@
 [
   {
+    "id": "rss_b246fa175cfcb492",
+    "title": "Custom Software Engineer at Accenture in India — Mumbai Metropolitan Region | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 58,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T21:02:14.460166+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbFdna0xhWnhNWmlpSVo1MFJaOVUwVWNVMlo2UkE3ZVgwV0pLM2FZLUYzeWRxNFJ3QjJLaVNraWdpcXo5ZWNVbzNOVUs5RHgyaUpNZDFoZXRUVEpZSEJVSVU2SkowOERjaWFZNi1Nczl3VDAxYlhGMUVLRFZWNTIzMnM4NG9PbF85UzNkWmQwTEVwM2ZXVVE?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPbFdna0xhWnhNWmlpSVo1MFJaOVUwVWNVMlo2UkE3ZVgwV0pLM2FZLUYzeWRxNFJ3QjJLaVNraWdpcXo5ZWNVbzNOVUs5RHgyaUpNZDFoZXRUVEpZSEJVSVU2SkowOERjaWFZNi1Nczl3VDAxYlhGMUVLRFZWNTIzMnM4NG9PbF85UzNkWmQwTEVwM2ZXVVE?oc=5\" target=\"_blank\">Custom Software Engineer at Accenture in India — Mumbai Metropolitan Region | LinkedIn Jobs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
+  },
+  {
+    "id": "js_indeed_4738fe6ed3c3e1a4",
+    "title": "Middle Frontend Engineer (React, TypeScript)",
+    "company": "N-iX",
+    "location": "India",
+    "source": "Indeed",
+    "match_score": 47,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T21:02:13.603823+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=4083e500610c1d22",
+    "description": "India\n\n**Work type:**\n\nOffice/Remote\n\n**Technical Level:**\n\nMiddle\n\n**Job Category:**\n\nSoftware Development\n\n**N-iX** is a global software development service company that helps businesses across the globe create next-generation software products. Founded in 2002, we unite 2,400+ tech-savvy professionals across 40+ countries, working on impactful projects for industry leaders and Fortune 500 companies. Our expertise spans cloud, data, AI/ML, embedded software, IoT, and more, driving digital transformation across finance, manufacturing, telecom, healthcare, and other industries. Join N-iX and become part of a team where your ideas make a real impact.\n\n**About the Role**\n\nWe are looking for a Middle Frontend Engineer with strong experience in React and TypeScript to support and maintain production web applications. In this role, you will take ownership of client support requests, investigate and resolve production issues, and ensure fixes are successfully deployed and verified.\n\nYou will work across multiple branded deployments, shared libraries, and multi-tenant applications, diagnosing issues in existing code and collaborating with product and engineering teams to identify root causes and prevent recurring problems.\n\nThis role requires hands-on experience with AI-assisted engineering tools and agentic coding workflows to support debugging, root-cause analysis, testing, and issue resolution. It is an ownership-driven engineering position, not a junior or first-line helpdesk role.\n\n**Key Responsibilities**\n\n* Own client support requests end to end, from the initial report to a verified fix in production.\n* Triage, reproduce, investigate, diagnose, and resolve issues across multiple branded deployments.\n* Read, debug, and safely modify existing code to fix production issues and improve application stability.\n* Identify root causes of issues across frontend components, shared libraries, configurations, feature flags, translations, and backend integrations.\n* Communicate issue status, investigation progress, and resolutions to non-technical stakeholders using clear business language.\n* Maintain regular updates and document all communication and progress within Jira tickets.\n* Take fixes through the complete development lifecycle, including implementation, regression testing, pull requests, code reviews, CI checks, deployment, and production verification.\n* Identify recurring issues and collaborate with product teams to implement long-term root-cause fixes, improve documentation, and develop reusable AI agent skills.\n* Work with product and engineering teams to improve application reliability and support processes.\n* Manage multiple support tickets simultaneously, prioritise tasks, provide timely updates, and ensure issues are properly tracked.\n* Balance production support activities with new feature development, with an approximate 50% focus on support and 50% on new features.\n\n**Technical Skills**\n\n* Strong hands-on experience with React 19, React Ho"
+  },
+  {
+    "id": "js_indeed_3793c12da24f852b",
+    "title": "Agentic Data Engineer II",
+    "company": "EchoStar",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 69,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T21:02:12.763707+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=e6b761f627d07ec3",
+    "description": "Agentic Data Engineer II\n\nBoost Mobile - Bengaluru, KA, IN\n\n**Job type:** Fulltime-Regular\n  \n**Resume required:** Yes\n  \n**Posted date:** 2026-12-02\n  \n  \n**Full job description:**  \n  \n  \n\nOur Retail Wireless team, serving Boost Mobile and Gen Mobile, is changing what customers expect from their wireless provider with new platforms, new business models and new ways of thinking. We are now building AI systems that reason, take action and improve over time, from machine learning models that predict customer needs to LLM-powered agents that automate complex workflows.\n\nIn this role you'll build AI systems that work in agentic loops. These are applications where models plan, take actions through tools and APIs, check the results, and adjust until the task is done. You'll own them end to end, from the agent design to the ML models and data pipelines behind them, with a focus on reliability, cost and measurable business impact.\n\n### **What Success Looks Like (Objectives):**\n\n**Agentic and LLM engineering (~40%)**\n\nDesign and build applications with agentic loops (plan act observe evaluate\n\n* iterate) that complete multi-step tasks on their own across enterprise systems\n* Engineer the control layer of the loop: state and memory management, tool and function design, stopping conditions, iteration limits and budget caps, and retries and recovery from failed or incorrect actions\n* Build verification and self-correction steps, so agents check their own outputs against data, rules or evaluators before acting or finishing\n* Orchestrate multi-agent workflows where needed, deciding when one agent is enough and when specialized agents should hand off to each other\n* Build retrieval-augmented generation (RAG) pipelines and tools that give agents grounded, current context from our semantic layer\n* Create evaluation frameworks that test whole agent runs, not just single responses, covering task success rate, steps to completion, accuracy, latency and cost per task\n* Add guardrails, human-in-the-loop approval gates for high-impact actions, and full tracing of each loop iteration for debugging and audit\n* Manage token spend and latency by choosing the right model for each task, caching, and designing efficient prompts and context\n\n**Machine learning engineering (~30%)**\n\n* Develop, train and evaluate ML models for business problems such as churn, propensity, forecasting and classification\n* Take models to production with MLOps practices: experiment tracking, model registry, CI/CD and automated retraining\n* Monitor production models for drift and performance decline, and trigger corrective action\n\n**Data engineering (~25-30%)**\n\n* Build and maintain reliable pipelines on Databricks and Snowflake that feed ML features, retrieval indexes and agent tools\n* Organize complex datasets into standard semantic layers for low-latency access by AI systems and analysts\n* Add observability for data freshness, lineage and quality, with automated detection and self-healing for fai"
+  },
+  {
     "id": "rss_51fd54c39e05fa22",
     "title": "Software Engineer at PayPal — Bengaluru, Karnataka, India | LinkedIn Jobs",
     "company": "LinkedIn India",
