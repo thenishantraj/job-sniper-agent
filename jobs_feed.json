@@ -1,5 +1,17 @@
 [
   {
+    "id": "js_indeed_3b89879359f70a6a",
+    "title": "Software Engineer",
+    "company": "Optum",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-24T01:02:24.003641+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=7efaf69afd82e5e1",
+    "description": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. Here, you will find a culture guided by inclusion, talented peers, comprehensive benefits and career development opportunities. Come make an impact on the communities we serve as you help us advance health optimization on a global scale. Join us to start **Caring. Connecting. Growing together.**\n\nAs part of an agile development team, the candidate will contribute to building enterprise-grade software systems, participating in design, development, and testing phases.\n\n**Primary Responsibilities:**\n\n* Developing APIs using Python and Pandas, building user interfaces with React, and backend services with C# .NET\n* The role involves working with MS SQL and cloud storage, implementing AI features using GitHub Copilot, Gen AI, Vector Databases, and RAG techniques, and creating reports using Power BI or Excel Pivot\n* Comply with all applicable Company policies, procedures, and business directives, changes including those relating to work location, team assignments, work schedules, and flexible work arrangements\n\n**Required Qualifications:**\n\n* Graduate degree\n* AI Tools: Hands-on with GitHub Copilot, Gen AI, Vector Databases, and RAG implementation\n* Experience in Azure Cloud is essential for deploying and managing applications\n* Python: Experience with Pandas and API development\n* Databases: MS SQL and Cloud Storage experience\n* Cloud: Solid working knowledge of Azure\n* Reporting: Power BI or Excel Pivot expertise\n* Frontend & Backend: Proficient in React and C# .NET\n\n*At UnitedHealth Group, our mission is to help people live healthier lives and make the health system work better for everyone. We believe everyone-of every race, gender, sexuality, age, location and income-deserves the opportunity to live their healthiest life. Today, however, there are still far too many barriers to good health which are disproportionately experienced by people of color, historically marginalized groups and those with lower incomes. We are committed to mitigating our impact on the environment and enabling and delivering equitable care that addresses health disparities and improves health outcomes - an enterprise priority reflected in our mission.*\n\n#LITECH"
+  },
+  {
     "id": "js_indeed_e9f81184c6c126cf",
     "title": "SDET - AI &Automation,D&T",
     "company": "West Pharmaceutical Services",
