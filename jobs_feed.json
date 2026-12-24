@@ -1,5 +1,17 @@
 [
   {
+    "id": "js_indeed_30ae9589259025a4",
+    "title": ".NET Full Stack Developer [Backend] [Work from Office - Coimbatore]",
+    "company": "AES Technologies (India) Pvt Ltd",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 44,
+    "posted_at": "",
+    "discovered_at": "2026-12-24T06:02:17.434330+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=030cae9cc67074cb",
+    "description": "**Work from Office [Coimbatore].**  \n  \n**Roles and Responsibilities**\n\n  \n\n* Develop, maintain, and enhance web applications using VB.NET, C#, ASP.NET Core, and .NET 6.\n* Design, develop, and maintain RESTful Web APIs.\n* Implement backend business logic using MediatR and Entity Framework Core.\n* Design, develop, and manage SQL Server and MongoDB databases.\n* Write and optimize SQL queries, database operations, and stored procedures.\n* Implement CRUD operations, bulk data processing, and database transactions.\n* Develop Excel-based data import and export functionalities with data validation and duplicate record handling.\n* Implement user authentication, role-based access control, and company/group-based permission management.\n* Develop and maintain load planning and vehicle optimization application modules.\n* Handle XML and JSON data processing and third-party system integrations.\n* Troubleshoot application issues, debug code, and optimize application performance.\n* Manage source code and version control using Git and GitHub.\n* Build, publish, deploy, and maintain applications in Windows environments.\n* Collaborate with team members to understand business requirements and deliver software enhancements.\n\n**Technical Skills**\n\n* **Programming Languages:** VB.NET, C#, SQL, TypeScript\n* **Backend Technologies:** ASP.NET Core, .NET 6, Web API, MediatR\n* **ORM:** Entity Framework Core\n* **Frontend Technologies:** Angular, HTML, CSS\n* **Databases:** Microsoft SQL Server, MongoDB\n* **Data Formats:** JSON, XML, Excel\n* **Development Tools:** Visual Studio 2022, Git, GitHub, Postman\n* **Architecture:** RESTful API, Layered Architecture, Repository Pattern"
+  },
+  {
     "id": "gh_rubrik_8506024",
     "title": "Product Management Intern",
     "company": "Rubrik",
