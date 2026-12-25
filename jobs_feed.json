@@ -1,5 +1,41 @@
 [
   {
+    "id": "rss_3646b947a9686972",
+    "title": "American Patriot Getaways",
+    "company": "Gatlinburg Cabin Rentals",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-25T01:02:31.286684+00:00",
+    "apply_url": "https://www.patriotgetaways.com/",
+    "description": "Whether you're looking for a romantic getaway, a family retreat, or an adventure-filled escape, our cabins offer the perfect blend of comfort, convenience, and breathtaking mountain views."
+  },
+  {
+    "id": "rss_629e124a70fc587a",
+    "title": "Gatlinburg Cabin Rentals | Your Smoky Mountain Getaway",
+    "company": "India Tech Hiring",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-25T01:02:30.357825+00:00",
+    "apply_url": "https://smokymountains.com/gatlinburg/cabins",
+    "description": "Browse Gatlinburg’s most unique inventory of vacation and cabin rentals for your upcoming vacation. We work with local brands to list inventory you won’t find on sites like Airbnb or Vrbo."
+  },
+  {
+    "id": "js_indeed_360eceed402248e3",
+    "title": "ReactJS Developer",
+    "company": "Xeroadss Pvt Ltd",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 61,
+    "posted_at": "",
+    "discovered_at": "2026-12-25T01:02:29.391355+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=e5b45f69a759b8da",
+    "description": "We are looking for a skilled React.js Developer responsible for designing, developing, and maintaining responsive, scalable, and high-performance web applications. The ideal candidate should have strong expertise in React.js, JavaScript, TypeScript, HTML5, CSS3, and REST API integration.\n\nKey Responsibilities\n\n* Develop and maintain responsive web applications using React.js.\n* Build reusable components, custom hooks, and front-end libraries.\n* Write clean, scalable, and maintainable code using JavaScript and TypeScript.\n* Integrate RESTful APIs and backend services into React applications.\n* Manage application state using Redux, Context API, or other state management libraries.\n* Implement responsive UI designs using HTML5, CSS3, Bootstrap, or Material UI.\n* Optimize application performance, rendering, and loading speed.\n* Implement routing, authentication, and authorization mechanisms.\n* Debug, troubleshoot, and resolve application issues.\n* Collaborate with UI/UX designers, backend developers, and QA teams.\n* Participate in code reviews, testing, and deployment activities.\n\nMandatory Skills\n\n* Strong experience in React.js.\n* JavaScript (ES6+) and TypeScript.\n* HTML5, CSS3, and responsive web design.\n* React Hooks and Functional Components.\n* Redux / Context API.\n* React Router.\n* REST API integration.\n* Git and version control.\n* Strong debugging and problem-solving skills.\n\nGood to Have\n\n* Next.js fundamentals.\n* Material UI, Bootstrap, or Tailwind CSS.\n* Jest and React Testing Library.\n* Node.js fundamentals.\n* Experience with CI/CD pipelines and Agile methodologies.\n\nPay: ₹1,400,000.00 - ₹3,500,000.00 per year\n\nExperience:\n\n* React: 5 years (Required)\n\nWork Location: On the road"
+  },
+  {
     "id": "rss_77b6fd5bd977de46",
     "title": "Technical Advisor - Surveillance & Data Analyst – Polio",
     "company": "fhi.wd1.myworkdayjobs.com",
