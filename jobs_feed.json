@@ -1,5 +1,41 @@
 [
   {
+    "id": "tg_6582500329921c44",
+    "title": "Software Data Engineer",
+    "company": "American Express",
+    "location": "India",
+    "source": "Telegram (@way2freshers)",
+    "match_score": 98,
+    "posted_at": "2026-12-25T03:27:17+00:00",
+    "discovered_at": "2026-12-25T04:02:22.606150+00:00",
+    "apply_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018335/?utm_source=way2fresher.com",
+    "description": "American Express fresher Software Data Engineer Recruitment By Sahasra Home Jobs Data American Express Fresher Software Data Engineer Recruitment A American Express Fresher Full Time Posted On : 25 Dec 2026 Save job Share About American Express A American Express American Express is a globally integrated payments company providing customers with access to products, insights, and experiences that enrich lives and build business success. In India, its technology and data engineering teams build secure, high-performing digital platforms and analytics systems that power global financial services every day. Early-career engineers work in a collaborative, supportive environment with structured mentorship, flexible work options, and long-term growth opportunities. Requirements Qualification Bachelor's Degree Experience Fresher Work location Chennai, Tamil Nadu Skills Python SQL Git Pandas BigQuery Data modelling Each skill opens the live listings that ask for it. About the role This full-time role in Chennai is designed for freshers and early-career graduates who want to build practical software and data engineering skills on real-world enterprise systems. Joining American Express's engineering team as a Fresher Software Data Engineer, you will help design, test, and maintain data pipelines that move and organize information across different business platforms. Rather than working on isolated tasks, you will collaborate closely with fellow engineers and analysts in an Agile setup to keep data accurate, reliable, and ready for business reporting. What you'll do Design, build, test, and maintain data pipelines and ETL/ELT workflows to support everyday business and reporting needs. Write clean, efficient SQL queries and develop Python and Pandas scripts to extract, clean, and process data. Work with Google Cloud Platform (GCP) tools such as BigQuery, Cloud Storage, and workflow orchestration services to run data jobs smoothly. Help build and maintain data models, database tables, and integrations across multiple data sources. Set up automated data quality checks, reconciliation steps, and monitoring to keep data accurate and consistent. Troubleshoot pipeline issues, find root causes, and apply practical improvements to keep systems running reliably. What you need A Bachelor's degree in Computer Science, Information Technology, Data Science, Engineering, or an equivalent technical background. Freshers and early-career graduates with strong analytical and problem-solving fundamentals are eligible to apply. Good working comfort writing SQL queries and coding in Python (including libraries like Pandas). Basic understanding of databases, data warehousing concepts, and how ETL/ELT data pipelines work. Familiarity with version control tools like Git and comfort worki"
+  },
+  {
+    "id": "tg_8a201b6b5d9f8032",
+    "title": "ABB Recruitment 2026: Associate Technical Support Specialist",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@jobscoupe)",
+    "match_score": 84,
+    "posted_at": "2026-12-25T03:52:56+00:00",
+    "discovered_at": "2026-12-25T04:02:21.533375+00:00",
+    "apply_url": "https://careers.abb/global/en/job/ABB1GLOBALJR00055968EXTERNALENGLOBAL/Associate-Technical-Support-Specialist?utm_source=jobscoupe.com",
+    "description": "Experienced Jobs / Fresher Jobs ABB Recruitment 2026: Associate Technical Support Specialist December 25, 2026 admin ABB Recruitment 2026: Explore ABB Recruitment 2026 for Associate Technical Support Specialist jobs. Check eligibility, qualifications, technical skills, and how to apply. 🔍 About ABB: ABB (ABBN: SIX Swiss Ex) is a pioneering technology leader with a comprehensive offering for digital industries. With a history of innovation spanning over 130 years, ABB is today a leader in digital industries with four customer-focused, globally leading businesses: Electrification, Industrial Automation, Motion, and Robotics & Discrete Automation, supported by its common ABB Ability™ digital platform. ABB’s market-leading Power Grids business will be divested to Hitachi in 2020. ABB operates in more than 100 countries with about 147,000 employees. 💼 Job Role: Associate Technical Support Specialist Location: Bangalore Freshers Jobs by City Bangalore Jobs Chennai Jobs Delhi NCR Jobs Hyderabad Jobs Mumbai Jobs Pune Jobs 📝 Job Description: In this role, you will have the opportunity to execute technical assignments. Each day, you will deliver technical solutions as per agreed timeline and standards using established solutions. You will also showcase your expertise by supporting the development of technical expertise solutions and services. The work model for the role is: #Li_Onsite This role is contributing to the Motion business based at Bangalore, India: You will be mainly accountable for: Determining offered solutions and product versions, including the extent of standard and non-standard solution scope to meet customer requirements. Working independently using solid competency in technologies, tools, and methods to solve critical issues. Supporting technical reviews and participating in core technical meetings. Coordinating technical support for the resolution of technical issues. Skills: Basic understanding of PLC, HMI, SCADA, and industrial automation systems. Fundamental knowledge of industrial communication protocols such as Modbus, PROFINET, and Ethernet. Good communication and presentation skills. Ability to understand technical requirements and suggest suitable solutions. Willingness to learn new technologies and interact with customers and channel partners. Willingness to travel extensively across India is mandatory for customer technical support, product training, and product marketing activities BE/B.Tech Ele Exp range 0-1 year Join Our Telegram Group for Instant Job Notification 📌 Eligibility Criteria Qualification : B.E / B.Tech Work Experience : 0 – 1 Year Interview Questions Core Java Interview Questions Hibernate Interview Questions Java Servlets Interview Questions JDBC Interview Questions Python Interview Questions Spring Interview Ques"
+  },
+  {
+    "id": "tg_cbadd25c12c8dab6",
+    "title": "Intern - Technical Support",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@jobupdates240)",
+    "match_score": 40,
+    "posted_at": "2026-12-25T03:53:21+00:00",
+    "discovered_at": "2026-12-25T04:02:20.396046+00:00",
+    "apply_url": "https://www.salesforce.com/company/careers/jobs/JR369932/summer-2027-intern-technical-support/",
+    "description": "Key Responsibilities – Use AI coding and troubleshooting tools such as Claude Code, GitHub Copilot or equivalent tools, together with our internally developed AI agents and AI tools, to investigate technical issues. – Diagnose problems using application logs, APIs, SQL/data, configuration, code, monitoring information and product documentation. – Break ambiguous customer problems into structured hypotheses and guide AI agents through investigation and validation. – Verify AI-generated diagnoses and solutions rather than accepting AI responses at face value. Key Responsibilities – Use AI coding and troubleshooting tools such as Claude Code, GitHub Copilot or equivalent tools, together with our internally developed AI agents and AI tools, to investigate technical issues. – Diagnose problems using application logs, APIs, SQL/data, configuration, code, monitoring information and product documentation. – Break ambiguous customer problems into structured hypotheses and guide AI agents through investigation and validation. – Verify AI-generated diagnoses and solutions rather than accepting AI responses at face value."
+  },
+  {
     "id": "tg_6ad01288db085114",
     "title": "Software Engineer",
     "company": "Cisco",
