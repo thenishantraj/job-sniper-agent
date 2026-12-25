@@ -1,5 +1,29 @@
 [
   {
+    "id": "js_indeed_af9a7d613684bf68",
+    "title": "AI Engineer",
+    "company": "Xeroadss Pvt Ltd",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-25T02:02:38.031839+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3e5fa9a0b983a97a",
+    "description": "We are looking for an experienced AI Engineer responsible for designing, developing, and implementing AI-powered applications and intelligent solutions. The ideal candidate should have strong expertise in Python, Machine Learning, Deep Learning, Generative AI, and Large Language Models (LLMs).\n\nKey Responsibilities\n\n* Design, develop, and deploy AI/ML models for business applications.\n* Build and integrate Generative AI solutions using LLMs, including GPT and other foundation models.\n* Develop AI-powered applications using Python, TensorFlow, PyTorch, and Scikit-learn.\n* Work on Natural Language Processing (NLP), text analytics, and intelligent automation.\n* Implement Retrieval-Augmented Generation (RAG), vector databases, and semantic search solutions.\n* Develop and integrate AI APIs and services into existing applications.\n* Work with frameworks such as LangChain and LlamaIndex.\n* Optimize model performance, accuracy, scalability, and response time.\n* Handle data preprocessing, model training, testing, and deployment.\n* Collaborate with engineering and product teams to deliver scalable AI solutions.\n* Implement responsible AI practices, data security, and model monitoring.\n\nMandatory Skills\n\n* Strong programming experience in Python.\n* Machine Learning and Deep Learning.\n* Generative AI and Large Language Models (LLMs).\n* NLP and prompt engineering.\n* RAG architecture and vector databases.\n* TensorFlow / PyTorch / Scikit-learn.\n* LangChain / LlamaIndex.\n* REST APIs and model deployment.\n* Cloud platforms (AWS / Azure / GCP).\n\nGood to Have\n\n* Experience with OpenAI APIs, Azure OpenAI, or Hugging Face.\n* Knowledge of Docker, Kubernetes, and MLOps.\n* Experience with Pinecone, FAISS, or ChromaDB.\n* Knowledge of AI agents and multi-agent systems.\n\nPay: ₹876,000.00 - ₹2,640,000.00 per year\n\nWork Location: In person"
+  },
+  {
+    "id": "js_indeed_d25b02fb8b915dea",
+    "title": "Software Development Engineer (L2), Backend",
+    "company": "Fox Corporation",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 67,
+    "posted_at": "",
+    "discovered_at": "2026-12-25T02:02:36.500000+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=7cb7852466b9a5a9",
+    "description": "**OVERVIEW OF THE COMPANY**\n\n**JOB DESCRIPTION**\n-------------------\n\nAs a Software Engineer in the Backend/API team, you will be responsible for building and operating scalable, resilient backend systems that power multiple consumer-facing platforms. You will work on high-throughput, low-latency services and APIs that are critical to core product experiences.\n\nThis role requires engineers who take end-to-end ownership - from understanding the problem and designing systems to implementing, deploying, and operating them in production. We are looking for strong backend engineers who can work independently, make sound technical decisions, and deliver reliable systems without the need for constant hand-holding.\n\n### **A Snapshot of Your Responsibilities**\n\n* Design, build, and operate backend services and APIs that run at high scale with strict reliability and performance requirements.\n* Take complete ownership of assigned problem areas, from requirements understanding and system design to production rollout and ongoing operations.\n* Perform high-level and low-level system design, clearly articulating trade-offs and architectural decisions.\n* Write high-quality, maintainable, and well-tested code across backend components.\n* Build and evolve distributed systems that are resilient, fault-tolerant, and observable in production.\n* Optimize existing systems for performance, latency, scalability, and cost.\n* Apply strong problem-solving skills and data structures knowledge to design efficient, real-world solutions.\n* Collaborate with cross-functional teams to deliver backend capabilities that support evolving product needs.\n* Participate actively in code and design reviews, maintaining high engineering standards.\n* Continuously improve system reliability, developer productivity, and engineering best practices within the team.\n\n### **What Will You Need**\n\n* Bachelor’s or Master’s degree in Computer Science or a related technical field.\n* 4-8 years of experience building backend software systems in production environments.\n* Strong programming skills in one or more backend languages, preferably Java.\n* Solid understanding of data structures, algorithms, and their application in backend and distributed systems.\n* Experience designing and building distributed systems with a focus on scalability, availability, and reliability.\n* Hands-on experience working with cloud-based systems (e.g., AWS or equivalent).\n* Experience working with databases and data stores (relational and/or NoSQL) and an understanding of data modeling and performance trade-offs.\n* Practical understanding of modern AI systems, including large language models (LLMs), and how to integrate AI capabilities into backend software.\n* Familiarity with using AI to build, enhance, or operate software systems (e.g., LLM-based APIs, prompt-driven workflows, automation, developer productivity).\n* Ability to work independently, take ownership, and deliver systems end-to-end with minimal guidance.\n\n*We are"
+  },
+  {
     "id": "rss_3646b947a9686972",
     "title": "American Patriot Getaways",
     "company": "Gatlinburg Cabin Rentals",
