@@ -1,5 +1,104 @@
 [
   {
+    "id": "js_indeed_0b6a40c3cd91296d",
+    "title": "AI Engineer – Generative AI & Agentic Systems",
+    "company": "commversion solutions",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 76,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T08:02:10.540845+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=4043a9bbc13e8e3d"
+  },
+  {
+    "id": "gh_stripe_7975698",
+    "title": "Product Support Operations Associate, Weekend Shift",
+    "company": "Stripe",
+    "location": "Bengaluru",
+    "source": "Greenhouse",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T07:41:09.243800+00:00",
+    "apply_url": "https://stripe.com/jobs/search?gh_jid=7975698"
+  },
+  {
+    "id": "rss_1b47e874fe9dc347",
+    "title": "Python Developer at The AES Group — India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T07:41:08.127512+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN1cwSGdBRU1fVUhVbnlKMS1IWUoyVDh0MHQtUnhsME9iNVFNbHFvNnVEVUgyRWpodVhvX0N0aGRiTlJLV085S1EwUDhjYmZ2U2Y5cUZnODUtc3FnMGZiTzJNNEtpbVJSVzJWUjFPcEtGOEdybXVuT2QzeS1vV2diQVE4WVY?oc=5"
+  },
+  {
+    "id": "tg_52e2b0efa28d6c49",
+    "title": "Fresher Software Engineer",
+    "company": "IQVIA HIRING FRESHERS | SOFTWARE ENGINEER | AI/ML INTERN",
+    "location": "India",
+    "source": "Telegram (@way2freshers)",
+    "match_score": 84,
+    "posted_at": "2026-12-16T07:40:00+00:00",
+    "discovered_at": "2026-12-16T07:41:06.965687+00:00",
+    "apply_url": "https://jobs.iqvia.com/en/jobs/R1581771-0?utm_source=way2fresher.com"
+  },
+  {
+    "id": "tg_e9205c11e669e722",
+    "title": "Apprentice",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@freshersvoice)",
+    "match_score": 85,
+    "posted_at": "2026-12-16T07:30:53+00:00",
+    "discovered_at": "2026-12-16T07:41:05.914250+00:00",
+    "apply_url": "https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138"
+  },
+  {
+    "id": "tg_ee35825085e32aa8",
+    "title": "Software Engineer, Global Technology",
+    "company": "Bank of America",
+    "location": "India",
+    "source": "Telegram (@job4fresherss)",
+    "match_score": 80,
+    "posted_at": "2026-12-16T07:35:05+00:00",
+    "discovered_at": "2026-12-16T07:41:04.820336+00:00",
+    "apply_url": "https://careers.bankofamerica.com/en-us/job-detail/26045561/software-engineer-multiple-locations"
+  },
+  {
+    "id": "tg_79aa3f7556bd252b",
+    "title": "Associate Software Developer in Test",
+    "company": "Q2 Holdings, Inc.",
+    "location": "India",
+    "source": "Telegram (@job4softwaree)",
+    "match_score": 87,
+    "posted_at": "2026-12-16T07:13:25+00:00",
+    "discovered_at": "2026-12-16T07:41:03.755686+00:00",
+    "apply_url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Bangalore-India/Associate-Software-Developer-in-Test_REQ-13159"
+  },
+  {
+    "id": "js_indeed_f2f9859e0f14f476",
+    "title": "Applied AI Platform Engineer II",
+    "company": "Deloitte",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 56,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T07:41:02.650614+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=ff1feced21fd8819"
+  },
+  {
+    "id": "js_indeed_0e315e9ab81a43b1",
+    "title": "AI/ML Engineer",
+    "company": "Appmixo Lab LLP",
+    "location": "GJ, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T07:41:01.495220+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=857f65332eb962fb"
+  },
+  {
     "id": "tg_4db91019cb98eeac",
     "title": "Red Hat Off-Campus Drive 2026: Apprentice – Associate Software Engineer",
     "company": "Off-Campus / Telegram",
