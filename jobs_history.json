@@ -1,5 +1,49 @@
 [
   {
+    "id": "tg_eccfe8dddf9a836a",
+    "title": "🚨",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@kickcharm)",
+    "match_score": 51,
+    "posted_at": "2026-12-16T15:28:04+00:00",
+    "discovered_at": "2026-12-16T16:02:32.341777+00:00",
+    "apply_url": "https://jobs.iqvia.com/en/jobs/R1581771-0"
+  },
+  {
+    "id": "js_indeed_cd876730e122ba77",
+    "title": "AI/ML Engineer",
+    "company": "Zoblik International",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T16:02:26.467922+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=2aa54980b4e6cf93"
+  },
+  {
+    "id": "js_indeed_786ea65e1dc6c25f",
+    "title": "Associate III-Application Developer_SUPPORT SERVICES_0749__1113107",
+    "company": "Kotak Securities Ltd",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T16:02:25.452915+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=be69c585abada738"
+  },
+  {
+    "id": "js_indeed_746c31d41fdee989",
+    "title": "Java Developer",
+    "company": "TEACHER TECHNOLOGIES",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 86,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T16:02:24.251065+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=ada4a5d7aba5fff0"
+  },
+  {
     "id": "tg_97815c71f637297b",
     "title": "Fresher Software Quality Engineer",
     "company": "ACCENTURE HIRING FRESHERS | SOFTWARE QUALITY ENGINEER",
