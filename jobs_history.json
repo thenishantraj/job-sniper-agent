@@ -1,5 +1,60 @@
 [
   {
+    "id": "tg_12ae86b7841f863b",
+    "title": "Digital Workplace Practice (Service Desk)",
+    "company": "Cognizant",
+    "location": "India",
+    "source": "Telegram (@freshershunt)",
+    "match_score": 80,
+    "posted_at": "2026-12-16T16:35:37+00:00",
+    "discovered_at": "2026-12-16T17:03:59.877043+00:00",
+    "apply_url": "https://app.joinsuperset.com/join/#/signup/student/jobprofiles/a8af19f3-444e-43bd-8828-e8656f637a17"
+  },
+  {
+    "id": "rss_911bba3cc7ed3ce6",
+    "title": "Junior Production Associate",
+    "company": "rockwoolgroup.wd3.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T16:02:31.301756+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnpUcjI4SlBZcU1MWmt2dFEwZzY4eng0OHdvOXh5ZTJBbENMQUJBRDlEUWswOUp2MnVEbTdoTHF4YTl3OGFaWGNNQ0FxczhiY29YdGZuQlZWQ283UFN0Z0hPcjhIRWZ5NDVkMzRQY2NCbWExc2d0RHA3Tjhic3BfUThiaFZGSU9lN0plWVRpZW1LblNod3dSN2tTWTZWc0NBV1ZPZkJQdEZhVVVSQ3c?oc=5"
+  },
+  {
+    "id": "js_indeed_4dc8254820b87345",
+    "title": "Junior Service Desk Engineer",
+    "company": "Guidehouse",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T16:02:30.301907+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=17121dcca72d4a62"
+  },
+  {
+    "id": "js_indeed_6826ec5871d555dc",
+    "title": "Data Analyst",
+    "company": "Xapads",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T16:02:28.474894+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=7645aea87d4c8772"
+  },
+  {
+    "id": "js_indeed_6fc0bafd9da994fb",
+    "title": "Machine Learning Engineer (Data)",
+    "company": "F-Secure",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T16:02:27.455412+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=5215f918597f3683"
+  },
+  {
     "id": "tg_eccfe8dddf9a836a",
     "title": "🚨",
     "company": "Off-Campus / Telegram",
