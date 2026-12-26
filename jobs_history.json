@@ -1,5 +1,60 @@
 [
   {
+    "id": "rss_c23708a8416aebe6",
+    "title": "Apprentice - Associate Software Engineer",
+    "company": "redhat.wd5.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 65,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T23:02:15.983946+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOdkpScWl0T3RHSTFHMXRTS2FLTklwS1QxczFJUHA3N1BaWlpwelhSdThYUkRFMjFpaWo1MHpPOVVDS2h1VFViRWhMLXl3cjhLWnl1T0EzdzlTcWtXX0s2cWNEd1hBcW1Oa0RxemkyR09zZnJKMTEwSXMzVzZmbVBsZklRT0FQSDVRMzBJc3RqZnNCaW40LVFNOTVDSm9LbkFaT2hULS1mWE9mbWVaaGlZRUpuZkJrcUFlSi1jZy1IRDNfejdFbDdDU2hySTVSbFY2ZjZ2SjZ3dEJZdGVSbjVJWFgycDlMVEhqUTU3WG9XZTZ0czVmUWxZcnlCTkZkN2tEYkgybVplS1BValRfRl82LS1Pd1ZNV2pNelVhbDZIVDRRLVNwQW5DWmZydEZaZk5RcjZpUVlDazF2WmZhTTE0Z3hpQmVuZHRi?oc=5"
+  },
+  {
+    "id": "js_indeed_fcf879e50fd316f2",
+    "title": "Software Engineer",
+    "company": "ANANTICS",
+    "location": "RJ, India",
+    "source": "Indeed",
+    "match_score": 69,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T23:02:14.875108+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=4f36b1febf5e21f0"
+  },
+  {
+    "id": "js_indeed_23fa6076dd3aab69",
+    "title": "Node.js and .Net with AWS Developer",
+    "company": "McAfee",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 62,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T22:02:17.950773+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3964508354048bc1"
+  },
+  {
+    "id": "js_indeed_c5d643ed7c216d45",
+    "title": "Software Engineer",
+    "company": "Qualys",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 91,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T22:02:17.049227+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=7713bb4fe75888bb"
+  },
+  {
+    "id": "js_indeed_813a66c1c09902fc",
+    "title": "Software Engineer - AI",
+    "company": "Barclays",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T22:02:16.187683+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=a04385e9646169c9"
+  },
+  {
     "id": "tg_2342a8f6ebca11a7",
     "title": "Associate Engineer",
     "company": "Off-Campus / Telegram",
