@@ -1,5 +1,104 @@
 [
   {
+    "id": "tg_8538dc300ebae75b",
+    "title": "Wipro Freshers Walkin | Associate (Non Voice) @ Bangalore",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@freshersjobs24)",
+    "match_score": 80,
+    "posted_at": "2026-12-16T17:17:10+00:00",
+    "discovered_at": "2026-12-16T18:02:37.769308+00:00",
+    "apply_url": "https://www.naukri.com/job-listings-walk-in-wipro-associate-fresher-s-wipro-bengaluru-0-to-0-years-161226041976"
+  },
+  {
+    "id": "gh_groww_5048922101",
+    "title": "Surveillance Associate",
+    "company": "Groww",
+    "location": "Mumbai, India",
+    "source": "Greenhouse",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T17:03:58.669389+00:00",
+    "apply_url": "https://job-boards.eu.greenhouse.io/groww/jobs/5048922101"
+  },
+  {
+    "id": "gh_groww_5056757101",
+    "title": "Associate - Influencer Marketing",
+    "company": "Groww",
+    "location": "Bengaluru-VTP, India",
+    "source": "Greenhouse",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T17:03:57.512765+00:00",
+    "apply_url": "https://job-boards.eu.greenhouse.io/groww/jobs/5056757101"
+  },
+  {
+    "id": "rss_3c3cf37545a334f6",
+    "title": "Software Engineer-Java Full stack",
+    "company": "ntst.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T17:03:56.367851+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0toYjlJQzlwTlItNW1NQy1XQ2YyOUFfR3R3OE5tVkE2N09RYk92Q3RvN1YzZUpFNnVDenVsMG82QzVmU1BpdGk4ckNOeDA4Zjd3YTJwU1JZckJ0Nk9oLTVXX2liV0NMTjVrQ01HWkhKY1phb1RwdUVIa0ZZWGxRMnEwcHFGZDRzUXY3clgwb0RkQQ?oc=5"
+  },
+  {
+    "id": "js_indeed_5b0e7d25cd8f5bf1",
+    "title": "Agentic AI Engineer",
+    "company": "Persistent Systems",
+    "location": "HR, India",
+    "source": "Indeed",
+    "match_score": 65,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T17:03:55.186091+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=1c1710f518c4b861"
+  },
+  {
+    "id": "js_indeed_c7d5ea6fe114f5da",
+    "title": "Software Engineer 2",
+    "company": "Microsoft",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 56,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T17:03:54.029757+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=ee20d225abec9ee2"
+  },
+  {
+    "id": "js_indeed_50c2e6a4a8158e7e",
+    "title": "Software Engineer - AI",
+    "company": "Barclays",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T17:03:48.422238+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=069d4e2f0ea5c1de"
+  },
+  {
+    "id": "js_indeed_c1ba6137a3d99589",
+    "title": "Java Full Stack Developer",
+    "company": "ALPHINE TRACEBYL TECHNOLOGIES PRIVATE LIMITED",
+    "location": "KL, India",
+    "source": "Indeed",
+    "match_score": 68,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T17:03:47.263633+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=ff38885ecde07890"
+  },
+  {
+    "id": "js_indeed_fc2361194e7e02a9",
+    "title": "Engineer",
+    "company": "Team Computers Pvt Ltd",
+    "location": "GJ, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T17:03:46.117288+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=dc85672240597d78"
+  },
+  {
     "id": "tg_12ae86b7841f863b",
     "title": "Digital Workplace Practice (Service Desk)",
     "company": "Cognizant",
