@@ -1,5 +1,60 @@
 [
   {
+    "id": "js_indeed_ad791bcd63c1a9f7",
+    "title": "Engineer",
+    "company": "Team Computers Pvt Ltd",
+    "location": "GJ, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T21:02:16.618021+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=817de049ef2ae34f"
+  },
+  {
+    "id": "rss_be5586844c28dc04",
+    "title": "Associate - BCM - Retirement 5A",
+    "company": "genpact.wd108.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T20:02:20.593774+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYk5lcTFEa1pzQkhTM2lZdnJfRnlGaDNJd09XNURpeUJZR1NtMWpwaXBjTlBCZkl5WldrdU90aFdPcXhJa2N2bXgwTlE1QjJUMjgtcnVuTXVPVEVvVUR4ekdhWlpvaGlsVE0yanRqa2I5d3ZGLUJwRTBiWGQ1SUJMNHJXdzNmc2lBdExFR2R0UjA1Q2g4V2JCMklOenJHYWJ6NHBmZFd0TDNRV1gxRWRYQnI3X2NSc3NaUjhsUjNzUWhuN3M?oc=5"
+  },
+  {
+    "id": "rss_bd4f3577fa5fa17c",
+    "title": "Business and Data Analyst",
+    "company": "copeland.wd5.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T20:02:19.616682+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM1loZ0tTNVkwTmR0X3ZmNkg5TC1GdEVpSnNZamVLd2FUcmFOZE5FN0k1ak5CZnNMZklBOGhGckJzTllPYS12RWFjb3pCWnBrMFZfeWJ3VHF5YzNpaUFqN2tPcXZ0M3VTZmh2UDA4bXdWTHhfS3lZVHNOc2hZdGJKUVlPSDdVYzRKa0d1a2lEbmo0Ukp3cFZSR2VYdFg1QzlUT3AzTnM2aUNJeDVsM05Pa0dkS1g?oc=5"
+  },
+  {
+    "id": "rss_c677a1d62e9c1f72",
+    "title": "AI Automation Executive at Kyari — Indore, Madhya Pradesh, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T20:02:18.603764+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1g0NDRtV21ac2lMeTcwWVdobERuN0MxblhNTERQd3E1aDFCSDRDR3EyS05zZjYzT3hzeXRmcDdMUTlCdEFwUDIyZ19zbnF3b3Bfa3R5Z012NWlOOEJ0eVRzUDlYMHhRVE9YOXBiYjdCZzN6dnpaQTBmNHlWQmJqbEpKYw?oc=5"
+  },
+  {
+    "id": "js_indeed_46f8889bfc332b7c",
+    "title": "Data Engineer-2",
+    "company": "Copeland",
+    "location": "PB, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T20:02:17.633399+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=02c4b41016ee06b7"
+  },
+  {
     "id": "js_indeed_775943b970d0179c",
     "title": "Backend Developer (Python, FastAPI)",
     "company": "AmarSons Trading Private Limited",
