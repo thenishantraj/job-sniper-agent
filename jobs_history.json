@@ -1,5 +1,60 @@
 [
   {
+    "id": "tg_17f3c66cee150d14",
+    "title": "🚀",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@placementdriveofficial)",
+    "match_score": 54,
+    "posted_at": "2026-12-16T12:37:32+00:00",
+    "discovered_at": "2026-12-16T13:02:29.110189+00:00",
+    "apply_url": "https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fplacementdrive.in%2Fjob%2Febay-data-science-job-alerts-dec-2026&title=eBay%20Data%20Science%20Job%20Alerts%202026%20%26%238211%3B%20WFH%20(Hybrid)"
+  },
+  {
+    "id": "js_indeed_f9f843b828a3dc51",
+    "title": "AI PLATFORM ENGINEER L1",
+    "company": "Wipro",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T13:02:28.354933+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=d53f29e50e05b2e3"
+  },
+  {
+    "id": "js_indeed_d65d33eea5ced51e",
+    "title": "Data Engineer I - Third Party Data Integration",
+    "company": "FactSet",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T13:02:27.333733+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=285c0de778e65fb4"
+  },
+  {
+    "id": "js_indeed_8cf606a190d4e2b3",
+    "title": "Python Full Stack Developer",
+    "company": "Facts Pvt. Ltd.",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 78,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T13:02:26.451486+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=bbc39ac193e1fac7"
+  },
+  {
+    "id": "js_indeed_69f634904bdd4cba",
+    "title": "Full Stack Developer",
+    "company": "No Names India Social Media",
+    "location": "DL, India",
+    "source": "Indeed",
+    "match_score": 83,
+    "posted_at": "",
+    "discovered_at": "2026-12-16T13:02:25.497450+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=c5cd93a8365d9e95"
+  },
+  {
     "id": "tg_caf2b748f6a6d8f6",
     "title": "System Development Engineer I",
     "company": "Amazon",
