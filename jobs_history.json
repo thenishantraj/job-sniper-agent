@@ -1,5 +1,104 @@
 [
   {
+    "id": "tg_95e5de3e6e8bede9",
+    "title": "Software Engineer",
+    "company": "Microsoft",
+    "location": "India",
+    "source": "Telegram (@fresher_offcampus_drives)",
+    "match_score": 70,
+    "posted_at": "2026-12-17T17:10:41+00:00",
+    "discovered_at": "2026-12-17T22:42:17.131704+00:00",
+    "apply_url": "https://offcampusjobdrives.com/microsoft-off-campus-hiring-for-software-engineer/"
+  },
+  {
+    "id": "tg_da701d0366a49802",
+    "title": "Software Engineer",
+    "company": "NOV DIGITAL HIRING FRESHERS | SOFTWARE ENGINEER",
+    "location": "India",
+    "source": "Telegram (@way2freshers)",
+    "match_score": 87,
+    "posted_at": "2026-12-17T17:35:01+00:00",
+    "discovered_at": "2026-12-17T22:42:14.988861+00:00",
+    "apply_url": "https://www.way2fresher.com/jobs/nov-hiring-fresher-software-engineer/"
+  },
+  {
+    "id": "tg_321a634776480431",
+    "title": "Software Engineer",
+    "company": "NOV DIGITAL HIRING FRESHERS | SOFTWARE ENGINEER",
+    "location": "India",
+    "source": "Telegram (@way2freshers)",
+    "match_score": 77,
+    "posted_at": "2026-12-17T17:35:01+00:00",
+    "discovered_at": "2026-12-17T18:02:38.425167+00:00",
+    "apply_url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45301?utm_source=way2fresher.com"
+  },
+  {
+    "id": "tg_316d07a4730e0f55",
+    "title": "Software Engineer",
+    "company": "Microsoft",
+    "location": "India",
+    "source": "Telegram (@fresher_offcampus_drives)",
+    "match_score": 91,
+    "posted_at": "2026-12-17T17:10:41+00:00",
+    "discovered_at": "2026-12-17T18:02:37.505714+00:00",
+    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393556978214"
+  },
+  {
+    "id": "rss_e55f904267c2ebac",
+    "title": "Custom Software Engineer at Accenture in India — Bengaluru, Karnataka, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 58,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T18:02:36.573557+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFNzbmp3R054VC1VdmJHQVBNcWdFTWZ2bzBjUl81YXVpOWZEWFAxQ1BCRUdGNGhLTk9WOXlUQmJDaHNVRW9sU3dJNTA5R2kwZE1UQXc5MGY1cDBaSjNIak0tUW9qeWlCdURNWW1zbEJyXzlZRHlucUR5aWV5eUFWQ0cwTThBVUhQMV9kRjR6NTdxc0xpaFE?oc=5"
+  },
+  {
+    "id": "js_indeed_61efe082ac29b513",
+    "title": "Analyst Programmer",
+    "company": "Fidelity International",
+    "location": "HR, India",
+    "source": "Indeed",
+    "match_score": 69,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T18:02:35.691417+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=251091738f228080"
+  },
+  {
+    "id": "js_indeed_290e622d481e0909",
+    "title": "Software Developer Intern",
+    "company": "You Heard It Right Solutions & Yes We Connect Dots",
+    "location": "DL, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T18:02:34.659671+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=f7b7629ccb55abfe"
+  },
+  {
+    "id": "rss_67e0d4f8a7e635b8",
+    "title": "Junior Service Desk Engineer",
+    "company": "guidehouse.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T17:02:35.175800+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaXdkZTdVa1lWVTBXbDBzYzhBcE01Z1hSSzVZb2p2RWt3Q1l6Q0JGaUlJeVZiS2Q5X2wzRGh1cXlMV29uUWk3WURFRVd5RTNuUXdqWl9xNV85bXFJTFN0RFRNbVV0N2NUSERrUlN4Y25ZMmsyeE5iLS1RWUJwWWp6WlltWTkwY0tWanp2MkV2X2xjTU0tSVlkaVpn?oc=5"
+  },
+  {
+    "id": "js_indeed_eb844a8fa8c3a299",
+    "title": "Java Assoicate Software Engineer",
+    "company": "Corpay",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T17:02:34.131524+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=e2310d91aaf515d5"
+  },
+  {
     "id": "tg_b6e0ad6a9a68eed3",
     "title": "HCLTech Freshers Walkin | Process Associate @ Hyderabad",
     "company": "Off-Campus / Telegram",
