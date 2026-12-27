@@ -1,5 +1,49 @@
 [
   {
+    "id": "tg_2a5fa1de02491d46",
+    "title": "🚀",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@placementdriveofficial)",
+    "match_score": 47,
+    "posted_at": "2026-12-17T06:01:23+00:00",
+    "discovered_at": "2026-12-17T06:54:55.772015+00:00",
+    "apply_url": "https://www.jobs.global.fujitsu.com/job/PhD-Research-Intern/16445-en_US"
+  },
+  {
+    "id": "js_indeed_ee9e5b58f340478b",
+    "title": "MS SQL Developer",
+    "company": "Jobbycart technologies private limited",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T06:02:19.955803+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=f02ab11a86a1fc7e"
+  },
+  {
+    "id": "js_indeed_818690e4a670e7b4",
+    "title": "Mobile App Developer iOS",
+    "company": "ABITECH SOUTION",
+    "location": "PY, India",
+    "source": "Indeed",
+    "match_score": 59,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T06:02:18.890511+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=d33bf3b8795fed69"
+  },
+  {
+    "id": "js_indeed_020b52494cc81f10",
+    "title": "Software Engineer Trainee",
+    "company": "Edunext Technologies Pvt. Ltd.",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T06:02:17.798220+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=9ca7fb79490ed858"
+  },
+  {
     "id": "rss_cd72fc4c514a79da",
     "title": "AI/ML Engineer – Generative AI",
     "company": "accenture.wd103.myworkdayjobs.com",
