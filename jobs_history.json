@@ -1,5 +1,60 @@
 [
   {
+    "id": "js_indeed_d3d151755c855c73",
+    "title": "Software Engineer, Fullstack",
+    "company": "PayPal",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 66,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T22:02:17.047310+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=d835168c17053ef3"
+  },
+  {
+    "id": "js_indeed_8ecf9bc1be51f83e",
+    "title": "Junior Full Stack Developer",
+    "company": "Jais Brandworks",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 85,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T22:02:16.009930+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=f7cd321fb3d170b1"
+  },
+  {
+    "id": "js_indeed_00af5fc5daae0f12",
+    "title": "Python AI/ML Engineer",
+    "company": "ExxonMobil",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 73,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T21:02:23.358402+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=5580a4a085ca1672"
+  },
+  {
+    "id": "js_indeed_a0ea6cb278aa8810",
+    "title": "Development Engineer - Java / Spring Boot / Microservices",
+    "company": "Avature",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 45,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T21:02:22.489436+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=8cda5c17e10c7d44"
+  },
+  {
+    "id": "js_indeed_30940d7ed4687024",
+    "title": "Graduate Trainee Engineer",
+    "company": "The Language Bureau",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T21:02:21.544897+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=d18d690e1ed15431"
+  },
+  {
     "id": "rss_0b6ea1020aa9a7d7",
     "title": "KBS Process Associate – Payments",
     "company": "kone.wd3.myworkdayjobs.com",
