@@ -1,5 +1,148 @@
 [
   {
+    "id": "tg_24dfe407d8901fa9",
+    "title": "Associate Analyst",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@job4softwaree)",
+    "match_score": 65,
+    "posted_at": "2026-12-17T12:46:09+00:00",
+    "discovered_at": "2026-12-17T13:02:34.653250+00:00",
+    "apply_url": "https://careers.wipro.com/job/Associate-Analyst/225088-en_US"
+  },
+  {
+    "id": "rss_ad8138d38b8adabc",
+    "title": "About Get Help | Microsoft Support",
+    "company": "India Tech Hiring",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T13:02:33.502735+00:00",
+    "apply_url": "https://support.microsoft.com/en-us/support/get-help/about-get-help"
+  },
+  {
+    "id": "js_indeed_b82d05413274b711",
+    "title": "Associate Software Engineer",
+    "company": "Global Payments",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T13:02:32.400785+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=ae89a07bc463303d"
+  },
+  {
+    "id": "js_indeed_c5680a58bfd21393",
+    "title": "NATS Trainee - B. Tech Fresher",
+    "company": "Greysim Learning Foundation",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T13:02:31.323643+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=9ebd8f9f29f0088b"
+  },
+  {
+    "id": "js_indeed_6803893e1ebdda90",
+    "title": "QA Intern",
+    "company": "App Knit",
+    "location": "PB, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T13:02:30.153495+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=e5837ee35104e9fe"
+  },
+  {
+    "id": "rss_7b910746feede3af",
+    "title": "Apprentice - Associate Software Engineer",
+    "company": "redhat.wd5.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T12:02:39.440353+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTmw5elN0eEhfM1hBMTNkdXg3eHBzMVItWHFRdTFYbHAyZkdyR1FKZ3VGVm9GNWUxa1JfT3pnaThURll3Q3VuTzd1UldPc3NWTy13N2FWX1dEWUdHWG5yZXNzZXh1YzFnQlBobUpYalFBd2k5VHlsYlduQmxLN3VHbWFHSWx6ckhGam1lWXZDejRLeVNHdDBEMWZCM1ZwaHVHTlc4?oc=5"
+  },
+  {
+    "id": "rss_eba7a29e6deca39c",
+    "title": "Python Developer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T12:02:38.350287+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFYxa2RxVHFNdVR5V0lpSHpHdmlFbU8tdWxVcDJYTzZ5VWlrNFZSQUZ2a2tJWTRrcTAxTWdnV2lCTElXajBtZ2dmZ3dlSER4dUhhY21hbERFdGN4UEROS1kwSDc5dW0tZmZvdVctYWNvMk92eHh2cV9XTnQwbWpOdnlvb0F6Q1FLUmhxWWd1MzA3cWpyakVNQlpVTlVqaWxPWThGY0xHNkVNelc3dXp1UlR3?oc=5"
+  },
+  {
+    "id": "js_indeed_d9bedb4788c45e25",
+    "title": "Analyst-voice process",
+    "company": "Eclerx Chandigarh",
+    "location": "CH, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T12:02:37.141548+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=b2e232c9e5ccd942"
+  },
+  {
+    "id": "js_indeed_757ea419cc3220a4",
+    "title": "MIS Reporting Analyst / Junior Data Analyst",
+    "company": "Sanglob Business Services",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T12:02:36.041238+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=486026d24192ad6d"
+  },
+  {
+    "id": "js_indeed_2a784aaf690d5d6f",
+    "title": "AI/ML Engineer",
+    "company": "AR Tech Solutions",
+    "location": "AP, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T12:02:34.942711+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=f5fe8f77375a91bc"
+  },
+  {
+    "id": "js_indeed_305cef4f34563d86",
+    "title": "Associate IT Developer - LLM Engineer",
+    "company": "Medtronic",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T12:02:33.849871+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=ab3c30cc1573349c"
+  },
+  {
+    "id": "js_indeed_cba44dbb7e3e2ff4",
+    "title": "Jr. Java Developer",
+    "company": "Hare & Turtle AI Solutions",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 90,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T12:02:32.778333+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=5bd28530f7246668"
+  },
+  {
+    "id": "js_indeed_fe5cc408bfb14125",
+    "title": "Website Developer",
+    "company": "beverly hills sales pvt ltd",
+    "location": "DL, India",
+    "source": "Indeed",
+    "match_score": 52,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T12:02:31.714527+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=bf6d202d189214b1"
+  },
+  {
     "id": "tg_140e77c8e6079c62",
     "title": "Global Payments Recruitment 2026: Associate Software Engineer",
     "company": "Off-Campus / Telegram",
