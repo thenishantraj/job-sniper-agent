@@ -1,5 +1,27 @@
 [
   {
+    "id": "js_indeed_491cf2ae16bad06b",
+    "title": "Software Engineer - AI",
+    "company": "Barclays",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T18:56:55.201491+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=89490a46a9e877bc"
+  },
+  {
+    "id": "js_indeed_5ff39eb4acb5ce86",
+    "title": "Engineer Data",
+    "company": "Empower",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 67,
+    "posted_at": "",
+    "discovered_at": "2026-12-17T18:56:54.295472+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=1ff3852c8d7208ab"
+  },
+  {
     "id": "tg_95e5de3e6e8bede9",
     "title": "Software Engineer",
     "company": "Microsoft",
