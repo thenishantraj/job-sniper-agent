@@ -1,5 +1,115 @@
 [
   {
+    "id": "tg_1683c484c4ce8115",
+    "title": "Graduate Trainee",
+    "company": "HCLTech",
+    "location": "India",
+    "source": "Telegram (@freshershunt)",
+    "match_score": 80,
+    "posted_at": "2026-12-18T16:36:21+00:00",
+    "discovered_at": "2026-12-18T17:02:27.693399+00:00",
+    "apply_url": "https://lnkd.in/gJfCBWTG"
+  },
+  {
+    "id": "gh_rubrik_8166537",
+    "title": "Software Engineer (CPD) - Winter Intern",
+    "company": "Rubrik",
+    "location": "Bangalore",
+    "source": "Greenhouse",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T17:02:26.767915+00:00",
+    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537"
+  },
+  {
+    "id": "rss_dbf7f4ca5cf8c1ee",
+    "title": "Software Engineer",
+    "company": "paypal.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T17:02:25.849322+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFMzVlk1cnBRSlVkandHMUl4c2ZBQk5sNlpyNUlqN3htVVYyTEpwS0lFaGJxcm1rSF92SFF2dWhHQlF1d2gzVVBpeTFMQmo4VjdBd096Q2czNmN0UUFPLXJ3emhDMDNIMGprQjltYWJ6T1NycERIaG9hUlB0bEN2MFg1U0NPWHU3VlNCbXY4YTc3d1d3a3o0dXloemhrblk?oc=5"
+  },
+  {
+    "id": "rss_fe965ecda57bc690",
+    "title": "Associate Specialist, AI Engineer Agentic Products-FDE",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T17:02:24.921333+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1o1NTZOOHA0b1dycnljUVJiRWhiR3BzdnB1S3BacWY0R1RjQXNwemd5SGtmRTRJemZTTGQ1cDFONDg4SHIxbUZkSzh6R3AyZE1jbGFBWGdZSjVkSlZ0YWRCNVFCRlhNeHE1NEttb29taV9HNjFhT094SmhLVnhyamh3MllSWVl4VmVySk9SWktJSmN0RWNHQ25saGQ2Q1V0aXplS09SQXg?oc=5"
+  },
+  {
+    "id": "rss_9e9d2079b7f45d3b",
+    "title": "Embedded Software Engineer at Synopsys Inc — Bengaluru, Karnataka, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 58,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T17:02:23.998295+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmNVNFZHUmU2aTVpTjdWVWlyalJvYjktaXplMzUzbzNuYXFhazZaa1BtSG4zYV9RRllYWU1aNThBSzUtb1NaWWJrVTRvTTVnMDZ3a1gweTZUX2s0UjFkZDdaamYxMnFyNUtSWTRGQWJiTjVtNEY5X1E3SnZESGhlSHRMSzN5QXR5Nmg2M2VZSU4?oc=5"
+  },
+  {
+    "id": "rss_ad49a5b52569a0cb",
+    "title": "PHP Laravel Backend Developer at UNVII Ltd — Noida, Uttar Pradesh, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T17:02:23.066164+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlJXSFhVOG1xeG9DVmtMTkhEM3FvYzRMWG5JVWhGQWtmSk1PSW9KQng2RlJCWDc3M3lYbG54ZUxHV040cVdUM1l3MDhrWFpKRTNTMEdZeERvaUZfU25Oa3NxYXRiVGs1UXNBT0F2MmJucG5fWkZqdTlRbGNGWWFOTUJKaDAxRW4tWkNyTXRfbF8?oc=5"
+  },
+  {
+    "id": "rss_b721a7e440274901",
+    "title": "AEP Technical Support Engineer at Teamware Solutions — Noida, Uttar Pradesh, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T17:02:21.732437+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZUJDU19iSnBIZ1dFam15ZElqdjZzYk5VMDVhejZaNDJoOFhUZVZfOGZHLXhZeG5VYWo5S2lVTXZuWDRwVnltaUlTX3pzWkl1YnluX2xEdTl0NFc4WHdKNF9UTElRQ3MtM1lLSUpzay1mVGg4YjdTbUpTQ2NYZWhKdDV0VnhKcERpc2hpeVBCdy1HZ0IxbFVDeVZsTGpHQQ?oc=5"
+  },
+  {
+    "id": "rss_8c442e2a316aaf15",
+    "title": "Custom Software Engineer at Accenture in India — Bengaluru, Karnataka, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 58,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T17:02:20.825103+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1VOMVNiNzZLdXd5aEg0RV9oZ05FV0JSV3V0UV9PS0h1X2YyeU1yeldpbWFoQ0U2d3B2Q3ZQaU5zc2dTUlktTHZNOC1EOE1UNFhhOWVTU0R2bE5CQld6eEg1V2tBaUtVZFlTZ1czWnZVRnllWUw2aGEtLWhBbWtkSjNDWDJCb19GUDI5bzlXbkptWTZSOEE?oc=5"
+  },
+  {
+    "id": "js_indeed_f4febd600ac20ea5",
+    "title": "Data QA Engineer / Data Validation Engineer",
+    "company": "Future Vision 360",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T17:02:19.884391+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=42f5d71a79d5a4e9"
+  },
+  {
+    "id": "js_indeed_ed10d749914c8fe3",
+    "title": "Trainee Electrical Engineer",
+    "company": "ENSEMBLE ELECTRIC",
+    "location": "KL, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T17:02:18.867729+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=ca11aab9c23e9252"
+  },
+  {
     "id": "rss_f56217a11de94de1",
     "title": "Associate Specialist - AI Engineer, Agentic Products-FDE",
     "company": "msd.wd5.myworkdayjobs.com",
