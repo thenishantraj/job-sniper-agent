@@ -1,5 +1,104 @@
 [
   {
+    "id": "js_indeed_d12a16a7b5c77785",
+    "title": "Junior PHP Laravel Developer",
+    "company": "Miracuves",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 72,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T08:03:01.286887+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=e0ad443c6f918298"
+  },
+  {
+    "id": "tg_75accadfcd78a457",
+    "title": "Design Quality Engineer/ Data Analytics",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@merademy)",
+    "match_score": 45,
+    "posted_at": "2026-12-18T07:51:15+00:00",
+    "discovered_at": "2026-12-18T07:57:53.099706+00:00",
+    "apply_url": "https://merademyjobs.com/index.php/2026/12/17/philips-is-hiring-for-design-quality-engineer-data-analytics-apply-now/"
+  },
+  {
+    "id": "rss_2e0af5173f101300",
+    "title": "Graduate Engineer Trainee job in Bengaluru, KA, India",
+    "company": "Wabtec Corporation",
+    "location": "India",
+    "source": "Career Portal",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T07:57:50.100945+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQXJXeE0zOWxRM3lGdGppU3l5YkRvVmVLVS0yRmVfNThjMkxmSXdjTXM0TmJUR0puUThpNnA0LXZCcnJDNVdpMmRPUTBtV1pibTc4cUpIWmhWaG5CWWhJaFhId0ViRUhMTDAtNmc5dGJLTGh3MGNTZFdPVGVSX3B2TUZkUGJKNGxaMDE3U1ZkN1o?oc=5"
+  },
+  {
+    "id": "rss_9a72ea15f238095b",
+    "title": "Software Engineer-Java Full stack",
+    "company": "ntst.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T07:57:49.105714+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGlYay1uVE9vVE9LUnlybDhpSzVDOEdCTUNuWWd4bU81ejVkNVBGcGgzemNEWjIwUzlrMmg0elRJWnQxa1ZWWXNNX3QySGJCdFVxSzQ0TWRkTTRhaTQ5TV9XMmhhc3FnTFd3T0VWTGJVY0tubl9JMkZEQVFXX2QzMnp3aGo?oc=5"
+  },
+  {
+    "id": "rss_1e1c58a38c24531c",
+    "title": "Software Engineer - Python",
+    "company": "ptc.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T07:57:48.127501+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSmFmSDdnWUU3ZDl5cFpDV0hHdldBUG5TX05NclpVeG9oSE5YUDBaZzBsUWJZdEpWWXpuZy02d0pLdFp1SjROUkF5THU5Q3QxTTdKZTF0SGhXTUpyaWxwdmtQenNzeC05RWNwM2c2TTc5RlRWQ09YRjZkNHQ0MmMyY25zSHpkaHNUUVRUendSY05xUQ?oc=5"
+  },
+  {
+    "id": "js_indeed_cc2c8ef36ac0e64d",
+    "title": "JavaScript Developer Intern",
+    "company": "Miracuves",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 47,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T07:57:47.115878+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=e258e5d76f5de0b8"
+  },
+  {
+    "id": "js_indeed_3f675babfc025bbe",
+    "title": "PHP Laravel Developer - Intern",
+    "company": "Miracuves",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 73,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T07:57:46.116341+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3738c7f3af3394bf"
+  },
+  {
+    "id": "js_indeed_7b494688ad2d1ef2",
+    "title": "QA Manual Tester (Payments Domain)",
+    "company": "Expleo Group",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T07:57:45.090393+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=407ce58e9f6bdd64"
+  },
+  {
+    "id": "js_indeed_6065f7d9dd49eeac",
+    "title": "Full Stack Developer Intern",
+    "company": "LPO Fragrance",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 58,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T07:57:44.036607+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=e343cb93131a3474"
+  },
+  {
     "id": "tg_f8e90702adb8bfa0",
     "title": "Junior Technical Data Engineer",
     "company": "Mouser Electronics",
