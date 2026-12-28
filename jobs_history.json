@@ -1,5 +1,38 @@
 [
   {
+    "id": "js_indeed_e4d03dbf2a0906cb",
+    "title": "Software Engineer",
+    "company": "Cisco",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 94,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T23:02:19.434187+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=168a42bb36f527d4"
+  },
+  {
+    "id": "js_indeed_9ab2d8560448964a",
+    "title": "Python Developer (Devops)",
+    "company": "UST",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 79,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T23:02:18.484086+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=ebbee11cba5739ba"
+  },
+  {
+    "id": "arbeitnow_remote-junior-software-data-engineer-288655",
+    "title": "Junior Software/Data Engineer",
+    "company": "CoW DAO",
+    "location": "Remote",
+    "source": "Arbeitnow",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T23:02:17.504083+00:00",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655"
+  },
+  {
     "id": "gh_gitlab_8867649002",
     "title": "Threat Research Engineer",
     "company": "GitLab",
