@@ -1,5 +1,49 @@
 [
   {
+    "id": "gh_gitlab_8867649002",
+    "title": "Threat Research Engineer",
+    "company": "GitLab",
+    "location": "Bangalore, India",
+    "source": "Greenhouse",
+    "match_score": 62,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T22:02:11.417117+00:00",
+    "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002"
+  },
+  {
+    "id": "js_indeed_422ad005d01d8909",
+    "title": "Intern (Software Engineer)",
+    "company": "Curriculum Associates",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T22:02:10.462001+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=6055a4b803225546"
+  },
+  {
+    "id": "js_indeed_17af8c818a0d2225",
+    "title": "Front End Developer Intern",
+    "company": "BARIFLO CYBERNETICS PRIVATE LIMITED",
+    "location": "OR, India",
+    "source": "Indeed",
+    "match_score": 76,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T22:02:09.576259+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=0262887d2a88f9e0"
+  },
+  {
+    "id": "js_indeed_7fde4aa347f777ae",
+    "title": "Software INTERN : Backend Development – Node.js Developer",
+    "company": "SIEME TECHNOLOGY",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 83,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T22:02:08.547036+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=83937520fb19fddc"
+  },
+  {
     "id": "rss_4795c6dc78f8b5cb",
     "title": "Data Engineer- 6months - 2 yrs exp",
     "company": "visa.wd5.myworkdayjobs.com",
