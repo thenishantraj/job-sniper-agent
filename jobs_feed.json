@@ -1,5 +1,77 @@
 [
   {
+    "id": "rss_9877de5fc8bac831",
+    "title": "Insurance Operations Associate",
+    "company": "accenture.wd103.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 65,
+    "posted_at": "",
+    "discovered_at": "2026-12-28T19:02:23.453490+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZE1NNTc1Ymk3VWZZWkVrclJFdDRiMGlLMzhoNy1fd1VTUUJkdGlTV01KR29mLVJLaFUzeU1nZXpsY1ctUVdYRUhwRGN2SUFNbFhNb3BwVDhZdXFlOFhIVkkwN3RGdU9jSHFFOHpRcV9odXZRVHBLS08yT0NlYnI3a3lZYlB5TVFqYWxiOUFzdW9nbm1odnJtLU56UExvbzZ2UkpmeC05bjloaTRqcUkyTkQ0UFpxWHc?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOZE1NNTc1Ymk3VWZZWkVrclJFdDRiMGlLMzhoNy1fd1VTUUJkdGlTV01KR29mLVJLaFUzeU1nZXpsY1ctUVdYRUhwRGN2SUFNbFhNb3BwVDhZdXFlOFhIVkkwN3RGdU9jSHFFOHpRcV9odXZRVHBLS08yT0NlYnI3a3lZYlB5TVFqYWxiOUFzdW9nbm1odnJtLU56UExvbzZ2UkpmeC05bjloaTRqcUkyTkQ0UFpxWHc?oc=5\" target=\"_blank\">Insurance Operations Associate</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">accenture.wd103.myworkdayjobs.com</font>"
+  },
+  {
+    "id": "rss_ec7dd0e475a3248f",
+    "title": "Application Support Engineer",
+    "company": "accenture.wd103.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-28T19:02:22.554364+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDVVR1ZYdUM3bE9pMGp5bkxaMkJUbkFvNlJNa3JNM0JOQ2FJQ2ZjZmZxTFNjQkVIa1V1Mml3WklfQ1Eyc2R1N0R6SXFTOEc0c3VoRUgzRl9fS2lRcnlSTHowcHdET3ppWnRiaWRlZm0tTjM0TV93SEhMdUcyaUxodHJ2aXhHRnk1V2VwOXZWM3k1SXJUa00ycmFvVDBoVEtnaHdjdHRVMGhKQ0JiaEZlb1UyVTJsSU5jMEswNEdR?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDVVR1ZYdUM3bE9pMGp5bkxaMkJUbkFvNlJNa3JNM0JOQ2FJQ2ZjZmZxTFNjQkVIa1V1Mml3WklfQ1Eyc2R1N0R6SXFTOEc0c3VoRUgzRl9fS2lRcnlSTHowcHdET3ppWnRiaWRlZm0tTjM0TV93SEhMdUcyaUxodHJ2aXhHRnk1V2VwOXZWM3k1SXJUa00ycmFvVDBoVEtnaHdjdHRVMGhKQ0JiaEZlb1UyVTJsSU5jMEswNEdR?oc=5\" target=\"_blank\">Application Support Engineer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">accenture.wd103.myworkdayjobs.com</font>"
+  },
+  {
+    "id": "js_indeed_83086d321260746d",
+    "title": "AI Cloud Platform Engineer | GCP, Terraform & DevOps - VOIS",
+    "company": "Vodafone",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 63,
+    "posted_at": "",
+    "discovered_at": "2026-12-28T19:02:21.581127+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=7867307674dbcc71",
+    "description": "**Who we are**\n--------------\n\nVOIS (Vodafone Intelligent Solutions) is a strategic arm of Vodafone Group Plc, creating value for customers by delivering intelligent solutions through Talent, Technology & Transformation.\n  \nAs the largest shared services organisation in the global telco industry with 30,000 FTE, our portfolio of next-generation solutions and services are designed in partnership with customers across Vodafone Group, local markets, and partner markets to simplify and drive growth. With our strategic partner Accenture, we work alongside our Vodafone customers, other Telco and tech companies to drive transformation, meet the challenges of our industry and ensure we stay relevant and resilient. This partnership is a unique, industry-first model which brings together the best of in-house and 3rd party capability.\n  \nWe work with customers across 28 countries from 10 VOIS locations: Albania, Egypt, Hungary, India, Romania, Spain, Turkey, UK, Germany, Ireland, and with a network of teams in Czech Republic, Italy, Greece, and Portugal.\n  \n#VOIS #BeUnrivalled #CreateTheFuture\n\n**About this Role**\n-------------------\n\n**About this Role**\n-------------------\n\nWe are seeking an experienced **AI Cloud Platform Engineer** with expertise in **Google Cloud Platform (GCP), Terraform, DevOps and cloud infrastructure automation** to design, develop and maintain secure, scalable and highly available cloud platforms supporting Artificial Intelligence (AI), Machine Learning (ML) and Generative AI solutions.\n\nThis role will contribute to Vodafone's strategic priorities of Customer, Simplicity and Growth by enabling advanced AI capabilities, improving operational efficiency and supporting data-driven decision-making.\n\nYou will be responsible for building enterprise-grade cloud infrastructure, developing reusable Terraform modules, implementing CI/CD pipelines and strengthening cloud security and reliability.\n\nWorking closely with AI/ML engineers, platform teams and cross-functional stakeholders, you will support the integration and deployment of AI/ML workloads across cloud environments.\n\n**The ideal candidate will bring:**\n\n* Strong practical experience in cloud platform engineering, preferably with Google Cloud Platform.\n* Hands-on expertise in **Terraform and Infrastructure as Code (IaC)**.\n* Experience in DevOps engineering, CI/CD automation and cloud infrastructure management.\n* Understanding of cloud networking, security, containerisation and monitoring.\n* Knowledge of AI/ML frameworks and cloud-based data services.\n* Preferably **7+ years of relevant experience** in platform engineering, DevOps or related disciplines.\n\n**What you’ll do**\n------------------\n\n**What you will do**\n--------------------\n\n### **Cloud Infrastructure Engineering**\n\n* Design, build and maintain scalable, secure and highly available infrastructure on Google Cloud Platform.\n* Develop enterprise-grade cloud infrastructure solutions supporting AI, ML and data workloads.\n* Conf"
+  },
+  {
+    "id": "js_indeed_9e96e3f1e0c40bb0",
+    "title": "Software Engineer III - Java FSD",
+    "company": "JPMorganChase",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 76,
+    "posted_at": "",
+    "discovered_at": "2026-12-28T19:02:20.453452+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=d97efb041135bad1",
+    "description": "**JOB DESCRIPTION**  \n  \n  \n\nJoin JPMorganChase to grow your software engineering career while building systems that support critical business operations. You'll collaborate globally, strengthen your technical breadth, and deliver meaningful impact.\n\n**Job summary**\n\nAs an Software Engineer at JPMorgan Chase within Consumer and Community Banking in our Mumbai, you will build and enhance business-critical applications as part of our Global Application Development team with close partnership across North America. You will work with us in an agile environment where secure design, strong engineering standards, and operational stability are essential. You will help shape how we design, review, and deliver solutions that can adapt quickly to changing business needs.\n\n**Job responsibilities**\n\n* Design and develop applications with a global team, contributing to end-to-end build activities and participating in peer design and code reviews.\n* Embed security requirements, data/information flow considerations, and corporate architecture standards into solution designs while following project lifecycle methods and IT control policies.\n* Translate business requirements and high-level designs into detailed technical designs and implementations, documenting specifications, platforms, components, and dependencies.\n* Integrate solutions consistently with existing (legacy) systems to ensure reliable end-to-end functionality across environments.\n* Diagnose and resolve application and system performance issues by identifying root causes and providing clear remediation recommendations.\n* Own and improve business-critical applications, driving cross-functional agile delivery while proposing technical, process, and innovation enhancements.\n* Execute and operate with strong engineering rigor (PMD, JUnit, performance testing, memory management) and disciplined production support (monitoring/alerting, third-party coordination, documentation, continuous learning, SDLC quality practices, estimation), including working 12:30 PM–9:30 PM IST overlap; leverage enterprise-authorized AI coding assist and SDLC automation tools to improve quality and speed while validating outputs through peer review, automated tests, and secure coding standards.\n\n**Required qualifications, capabilities, and skills**\n\n* Formal training or certification in software engineering concepts with 5+ years of applied experience.\n* Hands-on enterprise development experience with Java (Java EE/J2EE), Spring, Spring Boot, and React, including debugging and maintaining production-grade code.\n* Practical experience across system design, SDLC, testing, and operational stability, with a strong focus on secure delivery expectations.\n* Strong fundamentals in RDBMS concepts, PL/SQL, ORM, and basic Linux/UNIX usage.\n* Proficiency with modern engineering tools and workflows including IntelliJ IDEA, Maven, Bitbucket/Git, test automation, and Jira.\n* Experience with web services (WSDL/WADL) and broad awareness of autom"
+  },
+  {
+    "id": "js_indeed_ec31a7d67097e699",
+    "title": "Developer IT - Java Full Stack",
+    "company": "Medline Industries",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 68,
+    "posted_at": "",
+    "discovered_at": "2026-12-28T19:02:19.470022+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=c9b6209513265786",
+    "description": "**About Medline**\n\nMedline is the largest provider of medical-surgical products and supply chain solutions serving all points of care. Through its broad product portfolio, resilient supply chain and leading clinical solutions, Medline helps healthcare providers improve their clinical, financial and operational outcomes. Headquartered in Northfield, Ill., the company employs more than 45,000 people worldwide and operates in more than 100 countries. To learn more about how Medline makes healthcare run better, visit www.medline.com.\n\n**Medline India**\n\nMedline India was established in 2010 in Pune as Global Capability Center to support Medline, headquartered in Illinois, USA. Over the years, it has grown into a 1,800+ strong team of technology, finance, and business support professionals who contribute to Medline’s global mission: to make healthcare run better. Medline India offers a dynamic and collaborative work environment with ample opportunities to learn, innovate, and grow. With a highly engaged and empowered team, Medline India plays a vital role in driving business excellence and supporting healthcare systems across the globe.\n\n**Job Summary**\n\nMedline India is seeking a Full Stack Java Developer with strong hands-on expertise in Java, Spring Boot, React, TypeScript, SQL, and Microsoft Azure. The ideal candidate will build scalable enterprise applications using microservices, REST APIs, modern frontend technologies, and cloud-native practices. Strong OOP, SOLID, design-pattern, secure-coding, and communication skills are essential.\n\n**Job Description**\n\n**Job Description**\n-------------------\n\nMedline India is seeking a Full Stack Java Developer with strong hands-on expertise in Java, Spring Boot, React, TypeScript, SQL, and Microsoft Azure. The ideal candidate will build scalable enterprise applications using microservices, REST APIs, modern frontend technologies, and cloud-native practices. Strong OOP, SOLID, design-pattern, secure-coding, and communication skills are essential.\n\n  \n\n**Responsibilities**\n--------------------\n\n* Develop and maintain enterprise applications using Java, Spring Boot, React, TypeScript, and JavaScript.\n\n* Build REST APIs and microservices using OOP, SOLID principles, design patterns, and clean coding practices.\n\n* Develop NestJS-based Backend-for-Frontend (BFF) services and integrate them securely with Spring Boot domain services.\n\n* Implement synchronous and asynchronous inter-service communication, including integrations with Azure Service Bus, Event Hubs, and Azure Functions.\n\n* Develop and optimize SQL queries and database components using SQL Server and Azure SQL.\n\n* Build Docker containers and support deployment using Azure Kubernetes Service (AKS), Azure Container Registry (ACR), and Azure Storage.\n\n* Apply secure coding practices, authentication, authorization, API security, and OWASP guidance across frontend, BFF, and domain layers.\n\n* Write unit and integration tests using JUnit, Mockito, Jest, React "
+  },
+  {
+    "id": "js_indeed_d9aac3d18c8faa87",
+    "title": "Dot Net Developer-Fresher",
+    "company": "Aarya Consulting",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 44,
+    "posted_at": "",
+    "discovered_at": "2026-12-28T19:02:18.462127+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=6068ab76eefd754b",
+    "description": "**Required Experience:** 0 to 1 Years  \n**Work Timings:** 9:30 AM to 7:30 PM  \n**Working Conditions:** Work from Office\n\n**Main Responsibilities and Duties**\n\n* Participate in requirements analysis\n* Selecting and using the most appropriate and efficient technologies for a particular\n\napplication\n\n* Collaborate with internal teams to produce software design and architecture, followed\n\nby Designing and building application layers\n\n* Write clean, scalable code using MVC .NET programming languages\n* Writing test-backed server-side code, Test and deploy applications and systems\n* Supporting and fixing existing functionality\n* Revise, update, refactor and debug code\n* Delivering a high-quality application with required level of performance\n* Improve existing software\n* Serve as an expert on applications and provide technical support\n\n**Qualifications and Skills**\n\n* Familiarity with the ASP.NET framework, Microsoft SQL Server and design/architectural\n\npatterns - Model-View-Controller (MVC)\n\n* Knowledge of .NET language - C#, with a good knowledge of its ecosystem and HTML5,\n\nCSS3, JavaScript, JQuery\n\n* Proficient knowledge in MSSQL, ADO.NET and Entity Framework\n* Knowledge about Database design and development including indexes and data\n\nintegrity, RDBMS, Stored Procedures\n\n* Familiarity with architecture styles/APIs (REST, RPC), Web Services, WCF and Service\n\nOriented Architecture\n\n* Strong understanding of object-oriented programming\n* Skill for writing reusable libraries\n* Understanding of Agile methodologies\n\nPay: ₹150,000.00 - ₹200,000.00 per year\n\nWork Location: In person"
+  },
+  {
     "id": "rss_de4b4ed336bebaa0",
     "title": "Get Started – SafePal Help Center",
     "company": "India Tech Hiring",
