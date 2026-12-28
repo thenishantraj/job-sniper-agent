@@ -1,5 +1,27 @@
 [
   {
+    "id": "js_indeed_fa47f950d8cdfe91",
+    "title": "GCP AI / Backend Engineer",
+    "company": "Newvision Softcom & Consultancy Pvt. Ltd",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 72,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T03:02:18.279609+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3693cbe0055508f7"
+  },
+  {
+    "id": "js_indeed_75488e0f07dd71e5",
+    "title": "PHP Developer",
+    "company": "OMR India Outsources Pvt Ltd",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 51,
+    "posted_at": "",
+    "discovered_at": "2026-12-18T03:02:16.718090+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=f7b4d17b353cdc43"
+  },
+  {
     "id": "rss_364b34fcb847bc5b",
     "title": "Apprentice – Associate Data Scientist (AI & Data)",
     "company": "redhat.wd5.myworkdayjobs.com",
