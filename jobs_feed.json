@@ -1,5 +1,41 @@
 [
   {
+    "id": "rss_9b1ea72907a0e1cc",
+    "title": "Custom Software Engineer",
+    "company": "accenture.wd103.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 58,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T03:02:21.235691+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnNubG14LXZFb1ZZN2RzMEdvSFhfVjZ5QW1mcnU3Ukt2dUhTSHJWeTNHNFBQODFZS0dOQ3R3VG5fU1pHLVdpRHNHYUY0aHl1YW1ZQ0lPYUNrcHJRc1dwNDdqbU5IQV9CZm8zTkdmLWFrQUEzQ1hMblRMSGdPUmwtMEQ0RkR4OXZzRkxvWXhSQXc3OHdpQU5UNnlIeXp6NnVZb0hicDBjYkRiQjRDbjAyMmlwNTI1M0Q0?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnNubG14LXZFb1ZZN2RzMEdvSFhfVjZ5QW1mcnU3Ukt2dUhTSHJWeTNHNFBQODFZS0dOQ3R3VG5fU1pHLVdpRHNHYUY0aHl1YW1ZQ0lPYUNrcHJRc1dwNDdqbU5IQV9CZm8zTkdmLWFrQUEzQ1hMblRMSGdPUmwtMEQ0RkR4OXZzRkxvWXhSQXc3OHdpQU5UNnlIeXp6NnVZb0hicDBjYkRiQjRDbjAyMmlwNTI1M0Q0?oc=5\" target=\"_blank\">Custom Software Engineer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">accenture.wd103.myworkdayjobs.com</font>"
+  },
+  {
+    "id": "js_indeed_26ca3a111e1e26cd",
+    "title": "Software developer (Android/Kotlin Multiplatform)",
+    "company": "Thales",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 56,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T03:02:20.294520+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=6a4aba7d93346de8",
+    "description": "Location: Bangalore, India\n\nThales is a global technology leader trusted by governments, institutions, and enterprises to tackle their most demanding challenges. From quantum applications and artificial intelligence to cybersecurity and 6G innovation, our solutions empower critical decisions rooted in human intelligence. Operating at the forefront of aerospace and space, cybersecurity and digital identity, we’re driven by a mission to build a future we can all trust.\n\nPresent in India since 1953, Thales is headquartered in Noida and has other operational offices and sites spread across Delhi, Gurugram, Bengaluru and Mumbai, among others. Over 2200 employees are working with Thales and its joint ventures in India. Since the beginning, Thales has been playing an essential role in India’s growth story by sharing its technologies and expertise in Defence, Aerospace and Cyber & Digital sectors. Thales has two engineering competence centres in India - one in Noida focused on Cyber & Digital business, while the one in Bengaluru focuses on hardware, software and systems engineering capabilities for both the civil and defence sectors, serving global needs. The Group has also established an MRO (Maintenance, Repair & Overhaul) facility in Gurugram to provide comprehensive avionics maintenance and repair services to Indian airlines and support the growth of the local aviation industry.\n\n**Job Description: Senior Software developer (Android/Kotlin Multiplatform)**\n\n**Role Overview:**\n\nWe are seeking an experienced Senior Software developer responsible for designing, developing and maintaining scalable and high-performance mobile applications, with a strong focus on Kotlin, Android and Kotlin Multiplatform (KMM).\n\n**Job Responsibilities:**\n\n* Develop and maintain Android applications using Kotlin and Jetpack Compose.\n* Develop shared components using Kotlin Multiplatform (KMM).\n* Implement map-based and location-driven features.\n* Apply Clean Architecture, MVVM and reactive programming principles.\n* Integrate REST APIs, third-party SDKs and backend services.\n* Ensure application performance, quality, security and maintainability.\n* Participate in technical design, code reviews and troubleshooting.\n* Collaborate with Product, Backend, QA and other engineering teams.\n\n**Qualification & Work Experience**\n\n  \n\n* 4+ years of experience in Android/mobile development.\n* Strong professional experience with Kotlin.\n* Proven experience with Jetpack Compose and modern Android architecture.\n* Experience with Kotlin Coroutines and Flow.\n* Experience developing map-based applications using Mapbox, Google Maps or similar.\n* Experience with REST APIs and third-party SDKs.\n* Practical experience with KMM is highly desirable.\n* Bachelor's or Master's degree in Computer Science, Software Engineering or related field.\n* Strong software engineering fundamentals.\n* Good understanding of mobile architecture, testing and version control\n\n**Preferred Skills**\n\n* Kotlin Multiplatform "
+  },
+  {
+    "id": "js_indeed_b8d517fcfbddd03e",
+    "title": "Full Stack Developer",
+    "company": "Thales",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 52,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T03:02:19.300167+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=eac72d6dd6fc0a01",
+    "description": "Location: Bangalore, India\n\nThales is a global technology leader trusted by governments, institutions, and enterprises to tackle their most demanding challenges. From quantum applications and artificial intelligence to cybersecurity and 6G innovation, our solutions empower critical decisions rooted in human intelligence. Operating at the forefront of aerospace and space, cybersecurity and digital identity, we’re driven by a mission to build a future we can all trust.\n\nPresent in India since 1953, Thales is headquartered in Noida and has other operational offices and sites spread across Delhi, Gurugram, Bengaluru and Mumbai, among others. Over 2200 employees are working with Thales and its joint ventures in India. Since the beginning, Thales has been playing an essential role in India’s growth story by sharing its technologies and expertise in Defence, Aerospace and Cyber & Digital sectors. Thales has two engineering competence centres in India - one in Noida focused on Cyber & Digital business, while the one in Bengaluru focuses on hardware, software and systems engineering capabilities for both the civil and defence sectors, serving global needs. The Group has also established an MRO (Maintenance, Repair & Overhaul) facility in Gurugram to provide comprehensive avionics maintenance and repair services to Indian airlines and support the growth of the local aviation industry.\n\n**Job Description: Senior Full Stack Engineer**\n\n**Role Overview:**\n\nWe are seeking an experienced Senior Full stack Software Engineer, responsible for designing, developing and evolving scalable, secure and high-performance software solutions. The role is primarily focused on C#/.NET backend development, combined with strong full-stack capabilities and an interest in modern cloud-native, reactive and event-driven architectures. The position requires a high degree of technical autonomy, with the ability to contribute to technical design decisions, assess technical alternatives and ensure that solutions are robust, scalable, maintainable and fit for purpose.\n\n**Job Responsibilities:**\n\n* Design, develop and maintain full-stack applications, with a strong focus on backend development.\n* Develop scalable and maintainable services using C# and .NET / .NET Core.\n* Develop and integrate modern web front-end components using JavaScript / TypeScript and modern frameworks.\n* Design and implement REST APIs and microservices.\n* Contribute to reactive and event-driven architectures and asynchronous processing.\n* Implement Publish/Subscribe mechanisms, particularly using NATS.\n* Develop solutions designed for horizontal scalability in cloud environments.\n* Deploy and operate containerized applications using Docker and Kubernetes.\n* Contribute to technical design and architecture discussions and challenge technical solutions when appropriate.\n* Ensure appropriate data access and persistence strategies, with a strong understanding of ORM principles.\n* Participate in code reviews and promot"
+  },
+  {
     "id": "rss_375bd50ce777d646",
     "title": "Pet Insurance for Dogs & Cats: Get a Quote | GEICO",
     "company": "India Tech Hiring",
