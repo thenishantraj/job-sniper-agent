@@ -1,5 +1,82 @@
 [
   {
+    "id": "tg_7e9e3e11a7201078",
+    "title": "🚨",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@freshershunt)",
+    "match_score": 40,
+    "posted_at": "2026-12-19T16:34:41+00:00",
+    "discovered_at": "2026-12-19T17:02:21.791867+00:00",
+    "apply_url": "https://www.linkedin.com/jobs/view/4503992882/"
+  },
+  {
+    "id": "tg_2159cc596eda02aa",
+    "title": "🚨",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@kickcharm)",
+    "match_score": 40,
+    "posted_at": "2026-12-19T16:48:45+00:00",
+    "discovered_at": "2026-12-19T17:02:20.734567+00:00",
+    "apply_url": "https://southasiacareers.deloitte.com/search/?createNewAlert=false&q=Intern+Talent&locationsearch=&optionsFacetsDD_city=&optionsFacetsDD_customfield2="
+  },
+  {
+    "id": "rss_cc3e03647d6f75fc",
+    "title": "- curriculumassociates.wd5.myworkdayjobs.com",
+    "company": "India Tech Hiring",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T17:02:19.667205+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM1NnRUVEQko1Ykt3cFJhTVhLd1duSFpGWjNTWVJJSkVpSVJicjRZMXkzeWpYbngtYXVJQ2FjQmg3VEhXdmdZTHNYRUVWcGZnVXpQOWo5MlROMzh4NVNQbnlja21Ydm5ZODdqaDNJVEk3RjlNcWgweWFET2phU1lEUE5YZzg4d1hOMjBUYm5JdkNUV1ZVRE56V1Y1V3pFM2RsT014bFhNMUViWUE5U3hQczBPSmpGOWM?oc=5"
+  },
+  {
+    "id": "rss_9917df2c1df422ec",
+    "title": "Application Developer at Zuku Software Pvt. Ltd. — Morbi, Gujarat, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T17:02:18.575704+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVUU4MW5yRFR4Z2xDRWtLSUticnFvck1GQjk3d0c5SEtEYmJYWFNDVlRQQ3VOai0tQWM2anQ2WnpxTDNIYmhYVm1jUjdBZFZGR2pwUmNNcFQ4NEhxMGhhUkNadjZWcFhaQXNncWRsYmxtVndSUlR1UmF5c2w2VEtycEVhM3ZpNjh3MlA3R3FqTjBqM3dvcXc?oc=5"
+  },
+  {
+    "id": "js_indeed_9321d90268c392ae",
+    "title": "Node.js Developer",
+    "company": "Rezifi",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 40,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T17:02:17.175150+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=4e8fc605d8085c3f"
+  },
+  {
+    "id": "js_indeed_6ff6c136a5ef8f99",
+    "title": "Fresher Back End Developer",
+    "company": "Rezifi",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 59,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T17:02:16.110981+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=1259403a52d7512d"
+  },
+  {
+    "id": "js_indeed_e6a4d98472bd61fd",
+    "title": "Fresher AI Developer",
+    "company": "Rezifi",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 74,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T17:02:15.065595+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=1087e836a063edaf"
+  },
+  {
     "id": "tg_9d325d1b4eae08e8",
     "title": "Java Full Stack Developer",
     "company": "Citi",
