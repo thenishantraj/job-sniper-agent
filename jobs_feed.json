@@ -1,5 +1,77 @@
 [
   {
+    "id": "rss_df1021209d2d1b59",
+    "title": "Data Science Intern | Python | Machine Learning | Data Analytics",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 45,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T21:02:46.706049+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGI2SkRXZkMxWjNlTXZpZmxUY1NweUdJOFpacWd1bUFocWdkZnZNRS0yODQxdVJjRTRhTDU0cVU0NW0xZmVIVVBvd3cyV29qcERsV3NnNTBzVEdjR3BDLXZzMzJ5WWdNZ2VpT1RwTGdjYlg0Z1M3M2R0dUR1blFIdDM1UE5pWmp5RjVhTzVUOGVuVF83TmIzYUluZ2V5RTYtNE10ck8zajNVQk9hS25LTWU1ZjgzaDMtVzBfcDVB?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGI2SkRXZkMxWjNlTXZpZmxUY1NweUdJOFpacWd1bUFocWdkZnZNRS0yODQxdVJjRTRhTDU0cVU0NW0xZmVIVVBvd3cyV29qcERsV3NnNTBzVEdjR3BDLXZzMzJ5WWdNZ2VpT1RwTGdjYlg0Z1M3M2R0dUR1blFIdDM1UE5pWmp5RjVhTzVUOGVuVF83TmIzYUluZ2V5RTYtNE10ck8zajNVQk9hS25LTWU1ZjgzaDMtVzBfcDVB?oc=5\" target=\"_blank\">Data Science Intern | Python | Machine Learning | Data Analytics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
+  },
+  {
+    "id": "js_indeed_f9797d0ceda7ac6a",
+    "title": "Test Engineer",
+    "company": "Shifastar Technologies",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 44,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T21:02:45.779182+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3d3fb3b87ae7dc92",
+    "description": "We have a requirement for **Test Engineer (Embedded/ Hardware system/ Automation testing)** position having its own in-house Product Development Centre into design, develop, engineer, and manufacture indigenous unmanned aerial vehicles (UAVs) **LOOKING FOR CANDIDATES WITH IMMEDIATE TO 30 DAYS JOINING**\n\n**JOB DESCRIPTION**\n\nResponsible for testing **embedded products** and **software applications** for mission/safety-critical robotic and drone mapping systems.\n\nPerform requirement analysis, test planning, test case design, execution, debugging, system integration, and field validation activities.\n\nValidate drone mapping workflows including mission planning, waypoint navigation, geotagging, RTK/PPK, telemetry, payload integration, image processing, orthomosaic generation, and analytics outputs.\n\nExecute functional, non-functional, black-box, white-box, smoke, regression, integration, performance, stress, automation, and field-testing activities.\n\nDevelop and maintain automation scripts/frameworks using Python, Java, C/C++, Selenium, WebDriver, Jenkins, or similar tools.\n\nPerform testing of control systems, communication modules, imaging analytics, AI/ML applications, enterprise platforms, and Android/iOS applications.\n\nAnalyze logs, sensor data, and defects; perform root-cause analysis and support issue resolution with development teams.\n\nMaintain test artefacts, traceability, defect reports, and validation documentation as per V&V, QA, and compliance standards.\n\nCollaborate with cross-functional teams to support release validation, customer issues, audit readiness, and continuous quality improvement.\n\nParticipate in real-world flight-testing activities and ensure reliability, safety, and performance of UAV systems.\n\n**Skills & Qualification**\n\nDegree in Electronics & Communication, Instrumentation, or equivalent.\n\nMinimum 5 to 10 years of experience in software, embedded system, or automation testing.\n\nHands-on experience in automation tools/frameworks such as Python, Selenium, Java, WebDriver, Jenkins, SVN/Git, or similar technologies.\n\nExperience in drone/UAV systems, mapping workflows, payload testing, GIS/photogrammetry tools, or field validation is preferred.\n\nGood understanding of SDLC, STLC, V&V processes, defect lifecycle, and quality assurance practices.\n\nStrong analytical, debugging, communication, and documentation skills with ability to work in collaborative environments.\n\nAbility to effectively communicate testing status, issues, risks, and deliver quality outputs within timelines.\n\n**Job Location:** Mumbai\n\n**Education:** Degree in Electronics & Communication Instrumentation\n\n**Experience:** 5 to 10 yrs"
+  },
+  {
+    "id": "js_indeed_6486b32c6c482c8e",
+    "title": "AI/ML & Generative AI Engineer",
+    "company": "Skill demand energy",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T21:02:44.859893+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3c39ca1161683f86",
+    "description": "**Job Summary:**\n\nWe are seeking a highly skilled and motivated **AI/ML & Generative AI Engineer** to join our growing team. This role requires deep expertise in artificial intelligence and machine learning with a particular focus on **Generative AI, LLMs, NLP**, and **Recommendation & Predictive Modelling**. The ideal candidate will have experience developing innovative AI solutions using modern frameworks and cloud-based tools, working across cross-functional teams, and delivering high-impact AI/ML applications for diverse industries.\n\n**Key Responsibilities:**\n\n* Develop, and implement **AI/ML and Generative AI solutions** across various domains, including prediction systems, recommendation engines, text analytics, computer vision, chatbots, and content intelligence platforms.\n* Build and deploy advanced **ML models** using frameworks such as **TensorFlow, PyTorch, Keras, Spacy**, and **scikit-learn**.\n* Apply deep knowledge of **statistics, machine learning, NLP, and generative models** including **GANs** and **transformers**.\n* Work with **RAG (Retrieval-Augmented Generation)** techniques and tools including **Langchain**, **LlamaIndex**, and vector databases like **FAISS** and **Milvus**.\n* Integrate and manage **LLM APIs and registries** (e.g., Hugging Face, OpenAI, Google Vertex AI, AWS Bedrock).\n* Build scalable APIs using Python frameworks such as **Flask, Django, Django Rest Framework**, or **FastAPI**.\n* Collaborate with cross-functional teams to design and implement end-to-end AI pipelines, from data ingestion to model deployment and monitoring.\n* Support the development of **GenAI use cases, prototypes, and POCs** tailored to specific industry requirements.\n* Maintain and enhance data infrastructure for collecting, cleaning, and analysing large-scale datasets.\n* Communicate technical concepts clearly and effectively with both technical and non-technical stakeholders.\n* Engage with clients to understand business needs and deliver customized AI/ML solutions that drive value.\n* Demonstrate innovation in **Private AI** and **Smart Agent Solutions**, ensuring data privacy and intelligent automation.\n* Stay current with trends and advancements in AI, GenAI, LLMs, and related fields.\n* Contribute to the development of frameworks, capabilities, and features for NTT DATA’s global GenAI platform and TechHub.\n\n**Minimum Qualifications:**\n\n* **3+ years of experience using Python** and relevant packages for ML and data science.\n* **2+ years** of experience in delivering impactful **GenAI solutions**, preferably in **Private AI** and **Smart Agentic Systems**.\n* **5+ years** of experience in one or more of the following areas:\n* Predictive Analytics\n* Machine Learning and Deep Learning\n* Generative AI\n* Data Design\n* ML Ops / AI Infrastructure\n* Strong understanding of **LLM technologies**, **embedding models**, **cloud-based AI services**, and **AI/ML operations**.\n* Hands-on experience with **cloud-based AI platforms**, including **Azure OpenAI"
+  },
+  {
+    "id": "js_indeed_5d1ecbf9dc489d45",
+    "title": "AI Engineer – Agentic Systems",
+    "company": "Xcelpros LLC",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 79,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T21:02:43.929424+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=1a31b9165b809be9",
+    "description": "Open role\n\nRemote\n\nAI Engineer · Agentic Systems\n\nPosted Dec 29, 2026\n\n**About the role**\n------------------\n\nWe are building an enterprise AI platform that runs inside our customers’ own cloud. Business users describe what they need in plain language. Agents then query systems of record, carry out multi-step work, and build automations and applications, with human approval before anything sensitive changes.\n\nYou will own the agent runtime: how agents plan, use tools, recover from failure, stay safe, and prove they work. You will also build the backend services underneath it: the APIs, data layer, integrations, and event-driven jobs the agents depend on. This is a hands-on product engineering role focused on building reliable systems on top of hosted LLMs, not on training models.\n\n**Responsibilities**\n--------------------\n\n### **Agent runtime**\n\n* Design and ship the core agent loop, including planning, tool calling, self-correction, and limits on loops and drift.\n* Build long-running and background agent tasks as durable Temporal workflows that survive restarts and report progress to users.\n* Build sandboxed execution so agents can run code safely, with per-session isolation, controlled network access, and fast session startup and resume.\n\n### **Backend services and APIs**\n\n* Design, build, and maintain scalable backend services and typed APIs in Python (FastAPI) that the agent runtime and product surfaces depend on.\n* Design PostgreSQL schemas, triggers, and row-level security for multi-tenant data.\n* Build event-driven backend components for automation workflows, user events, and notifications, using Temporal workflows, webhooks, message queues, serverless functions, and scheduled jobs.\n* Work with frontend engineers so data flows cleanly across the stack.\n* Write clean, maintainable code with thorough documentation and unit and integration tests, and take part in code reviews.\n\n### **Connectors and context**\n\n* Build connectors, MCP servers, and skill packs that let agents work with enterprise systems such as Dynamics 365.\n* Build secure integrations with other external systems, such as Salesforce, cloud storage, and messaging platforms, including OAuth and token-based auth flows.\n* Build live schema discovery so agents work from each customer’s actual data model, not what the model remembers from training.\n* Design context and memory across turns and sessions, including metadata retrieval where it is useful.\n* Keep credentials out of model context by using brokered access.\n\n### **Safety and governance**\n\n* Build human approval gates for write actions, and make sure a write can never pass as a read.\n* Defend against prompt injection and unsafe tool use, and redact PII and secrets.\n* Enforce tenant isolation across authentication, access control, and data, and keep a complete audit trail of agent actions.\n\n### **Evaluation and reliability**\n\n* Build eval suites for tasks with no single correct answer, using golden sets, custom judges, and regr"
+  },
+  {
+    "id": "js_indeed_b2c4b0758afa604b",
+    "title": "Full Stack Developer – Product Engineering",
+    "company": "Blyft",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 72,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T21:02:43.031063+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=0038c11286caf571",
+    "description": "About Blyft\n\nBlyft is an early-stage fashion-tech startup on a mission to make Indian fashion more visible, accessible, recognised and organised through technology.\n\nWe are looking for a passionate developer who can contribute to building, maintaining and scaling our technology ecosystem. This is a full-time, fully on-site position at our LB Nagar office in Hyderabad. Compensation: ₹20,000 per month.\n\nRoles & Responsibilities\n\n* Develop and maintain web applications, backend services and APIs.\n\n* Work on existing customer, vendor and internal platforms.\n\n* Debug issues, improve application performance and implement new features.\n\n* Assist with database management, third-party integrations and cloud deployments.\n\n* Collaborate directly with the Founder and technology team.\n\n* Explore AI-powered development tools and automation opportunities.\n\n* Take ownership of assigned features from development to deployment.\n\nRequired Skills\n\n* JavaScript or TypeScript\n\n* React.js, Next.js or Node.js\n\n* MongoDB or PostgreSQL\n\n* REST APIs and Git\n\n* Basic understanding of cloud infrastructure and deployments.\n\nPreferred Skills\n\n* Mobile application development.\n\n* Google Cloud, AWS or Cloudflare.\n\n* Experience using AI-assisted development tools.\n\n* Previously developed and deployed personal or professional projects.\n\nFreshers with strong practical skills are welcome. We value technical ability, ownership and execution over years of experience.\n\nGrowth Opportunities\n\nWork directly with the founding team, contribute to a live product and potentially grow into a core engineering team member as Blyft scales.\n\nApplication note: Share links to any applications you have personally built or deployed (GitHub, demo or portfolio), and explain your specific contribution.\n\nPay: ₹20,000.00 per month\n\nApplication Question(s):\n\n* Which locality are you currently based in, and can you work full-time on-site at our LB Nagar office in Hyderabad?\n* Share links to 1–2 web or mobile applications you have personally built or deployed (GitHub, live demo or portfolio). What was your specific contribution?\n* What frontend, backend, database and deployment technologies have you used? Briefly describe a technical issue you solved or a feature you independently developed.\n* What is your earliest joining date, and are you comfortable with the fixed compensation of ₹20,000 per month?\n\nWork Location: In person"
+  },
+  {
+    "id": "js_indeed_2a111d64aafe79bb",
+    "title": "Website Designer and Developer",
+    "company": "Digital Artic Pvt Ltd",
+    "location": "DL, India",
+    "source": "Indeed",
+    "match_score": 66,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T21:02:41.890770+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=35a7605c084a05a2",
+    "description": "We are looking for enthusiastic and motivated freshers or interns who are interested in website designing and development. Candidates should have basic knowledge of PHP, Laravel, HTML, CSS, and JavaScript and be willing to learn and work on live projects.\n\nRoles & Responsibilities\n\n* Design and develop responsive websites.\n* Work on frontend and backend website development.\n* Develop website functionality using PHP and Laravel.\n* Create and manage website pages, forms, and layouts.\n* Work with MySQL databases.\n* Assist in developing dynamic websites and admin panels.\n* Fix bugs and troubleshoot website issues.\n* Integrate APIs and third-party services.\n* Ensure websites are mobile-friendly and user-friendly.\n* Learn and implement new technologies under team guidance.\n\nRequired Skills\n\n* Basic knowledge of Core PHP and Laravel.\n* HTML5, CSS3, and JavaScript.\n* Basic knowledge of Bootstrap and jQuery.\n* Understanding of MySQL databases.\n* Basic knowledge of responsive web design.\n* Familiarity with WordPress is an added advantage.\n* Knowledge of Git/GitHub is a plus.\n\nPay: ₹5,000.00 - ₹10,000.00 per month\n\nWork Location: In person"
+  },
+  {
     "id": "rss_e5433168055d1df8",
     "title": "Advisory Software Engineer at Pitney Bowes — Sadar, Uttar Pradesh, India | LinkedIn Jobs",
     "company": "LinkedIn India",
@@ -17074,17 +17146,5 @@
     "discovered_at": "2026-12-19T22:02:04.316720+00:00",
     "apply_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0Q4NDFra1JCcUJ5cV91cWw2NkdVMC1ORjFVb3ZNbFlubzlnMDM1RVE2ZHVJT28yU3lDTjByZWkzOHF4QmNGdU1wanZtWng4a2VSeEFBWGRBSmh1QUhvWXpJMUctM2dDSkVXTjJzZ1phTTJ6S3YxOFl4MDFfZkpPcGVTNkl4cGNsMTA2N0twQUpFVkZZcS13OEhSQWVBelFFakF2NlhJZzZWeVdCRkFhbQ?oc=5",
     "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0Q4NDFra1JCcUJ5cV91cWw2NkdVMC1ORjFVb3ZNbFlubzlnMDM1RVE2ZHVJT28yU3lDTjByZWkzOHF4QmNGdU1wanZtWng4a2VSeEFBWGRBSmh1QUhvWXpJMUctM2dDSkVXTjJzZ1phTTJ6S3YxOFl4MDFfZkpPcGVTNkl4cGNsMTA2N0twQUpFVkZZcS13OEhSQWVBelFFakF2NlhJZzZWeVdCRkFhbQ?oc=5\" target=\"_blank\">Software Engineer III - Java , AWS, Automation Testing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
-  },
-  {
-    "id": "rss_eb42f163958f4f3b",
-    "title": "Artificial Intelligence Engineer at India's Future Investors - Money Entertainment Reality Show — India | LinkedIn Jobs",
-    "company": "LinkedIn India",
-    "location": "India",
-    "source": "LinkedIn (Public)",
-    "match_score": 41,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T21:02:08.333135+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUzJieWUyWE5EX2RqQlB2andYMk9WWU9ldVZaREpuMVBYVzktcllhMW5SREJSaFpJTDlUZ3p5bGlmUXg5dFBxUS1YQ1BQYUhFQXNsSjl3eTNTWDRzMURPVks3Y2Jyby1qbTkyRVpxS2l4ZmlNMlF2Z0VQdnk2NEZpWjYxWmoxeEl5NDBwa25fOGQ4TEtId3JmQWJHMjRZQjgyWDJZNklxb3kxWFo2TDhjMmIxeXh3bjlVRVZBY09sanR4VjljR19FMThDQWdQQ0pfNWd2aQ?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUzJieWUyWE5EX2RqQlB2andYMk9WWU9ldVZaREpuMVBYVzktcllhMW5SREJSaFpJTDlUZ3p5bGlmUXg5dFBxUS1YQ1BQYUhFQXNsSjl3eTNTWDRzMURPVks3Y2Jyby1qbTkyRVpxS2l4ZmlNMlF2Z0VQdnk2NEZpWjYxWmoxeEl5NDBwa25fOGQ4TEtId3JmQWJHMjRZQjgyWDJZNklxb3kxWFo2TDhjMmIxeXh3bjlVRVZBY09sanR4VjljR19FMThDQWdQQ0pfNWd2aQ?oc=5\" target=\"_blank\">Artificial Intelligence Engineer at India's Future Investors - Money Entertainment Reality Show — India | LinkedIn Jobs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
   }
 ]
