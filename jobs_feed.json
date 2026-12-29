@@ -1,5 +1,101 @@
 [
   {
+    "id": "tg_e15ed255061551dd",
+    "title": "Intern",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@freshersvoice)",
+    "match_score": 68,
+    "posted_at": "2026-12-29T09:34:46+00:00",
+    "discovered_at": "2026-12-29T10:03:44.383616+00:00",
+    "apply_url": "https://rollsroyce.wd3.myworkdayjobs.com/rrpowersystemsearlycareer/job/Pune/Intern---Product-Cost-Work_JR6164908",
+    "description": "Rolls-Royce Internship 2027: Intern – Product Cost Work December 29, 2026 by Safrin Thoufeek Rolls-Royce Internship 2027: Rolls-Royce is scheduled to hire an Intern – Product Cost Work role for B.E/B.Tech/M.E/M.Tech/PhD qualifications. Candidates looking for jobs in Pune can utilise this opportunity. Interested and eligible candidates can apply online on or before 30 December 2026 . The detailed eligibility and application process are given below. Interested candidates can also try the IBM Careers Rolls-Royce Internship 2026 – Details: Job Role Intern – Product Cost Work Job Type Internship Qualification B.E/B.Tech/M.E/M.Tech/PhD Experience Freshers Stipend Best in Industry Job Location Pune Last Date 30 December 2026 Detailed Eligibility: Intern – Product Cost Work: Who we’re looking for: Pursuing PhD in Data Science engineering (with focus in ML/AI techniques). Graduation or master’s in mechanical / production / industrial engineering. Good understanding about SQL, Python and ETL principles Experience with scikit-learn, XGBoost, light GBM and hyperparameter tuning to create reliable estimation model with acceptable error definition (MAPE) Knowledge about Neural networks (benefits and limitations) Knowledge of CAD tools, Manufacturing processes, basics of internal combustion engines Good knowledge of English, both written and spoken Understanding of Internal Combustion Engines. What you’ll be doing: Create clean analytical tables from supplier quotations, internal ERP/SAP data, internal excel based database and should-cost benchmarks which will be used to run deterministic and AI cost estimation models Develop machine learning / advanced statistical models to estimate cost of components using techniques like supervised regression, feature engineering, time series concepts during final / course projects In the first step, create bottom-up process / parametric models and as a second layer build an AI model which takes input from base calculations Work with both structured and un-structured data – good knowledge of manufacturing processes to make reliable assumptions in case process steps are missing for a supplier part. Neural networks to explore possibility of cost estimation using CAD geometry or 2D drawing Support to analyze designs, materials, and manufacturing processes to suggest alternatives. What we offer: A dynamic and challenging office environment A company committed to developing you personally and professionally Responsibility from day one in a fast growing and global company Position summary: This internship provides exposure to Product cost work by supporting daily administrative, operational & project-based tasks at Rolls-Royce. You’ll also collaborate with cross-functional teams and develop practical skills in HR operations while work"
+  },
+  {
+    "id": "js_indeed_0f3c2f2e62f4d97f",
+    "title": "Data Analyst",
+    "company": "Sounce Retail Pvt Ltd",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 65,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T10:03:43.263342+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=715f89fa5e8f70af",
+    "description": "Job Description: Excel Data Analyst\n\nLocation - Lower Parel\n\nJob timing & Working days - 10 to 6:30 ( Monday to Saturday Alternate Saturday off )\n\nJob Overview\n\nWe are looking for a detail-oriented candidate with good MS Excel skills to manage business data, prepare MIS reports, and maintain accurate records related to import, inventory, and e-commerce operations.\n\nKey Responsibilities\n\nManage and update large volumes of data in MS Excel.\n\nPrepare daily, weekly, and monthly MIS reports.\n\nWork with Excel formulas such as VLOOKUP, XLOOKUP, IF, SUMIF, and COUNTIF.\n\nCreate and maintain Pivot Tables, trackers, and reports.\n\nPerform data cleaning, sorting, filtering, and validation.\n\nMaintain shipment, inventory, product, and vendor records.\n\nVerify data accuracy and correct discrepancies.\n\nMaintain digital files and import-related documentation.\n\nRequired Skills\n\nGood knowledge of MS Excel and formulas.\n\nKnowledge of VLOOKUP/XLOOKUP and Pivot Tables.\n\nGood typing speed and accuracy.\n\nStrong attention to detail and organizational skills.\n\nBasic knowledge of import and e-commerce operations is an advantage.\n\nFreshers with good Excel knowledge can also apply.\n\nPay: ₹14,000.00 - ₹15,000.00 per month\n\nBenefits:\n\n* Flexible schedule\n\nWork Location: In person"
+  },
+  {
+    "id": "js_indeed_134f9e1f591504da",
+    "title": "Associate Engineer – Level 2 (Mobile & Integrations)",
+    "company": "Irish Taylor & Co",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T10:03:42.177326+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=c45014c2516d7a5a",
+    "description": "Associate Engineer – Level 2 (Mobile & Integrations)\n\nAbout Irish Taylor & Co\n\nIrish Taylor & Co is a global technology and business consulting firm working across AI, software development, cybersecurity, digital marketing, and business operations. We partner with organizations across industries including technology, education (K–12 & EdTech), real estate, and enterprise services to drive growth, efficiency, and scalable systems.\n\nWith a presence in Australia, India, UK, and the USA, we support startups, SMBs, and enterprise clients through both strategy and execution—acting as a long-term Growth Partner in their journey.\n\nLearn more:   \nhttps://www.irishtaylor.com/   \nhttps://www.linkedin.com/company/irish-taylor-co/   \nhttps://www.instagram.com/irishtaylor.co/\n\nJob Summary\n\nWe are looking for an Associate Engineer – Level 2 (Mobile & Integrations) with hands-on experience in mobile application development and system integrations. The candidate should be comfortable working with existing React Native applications, backend services, APIs, and databases, and should be able to use AI-assisted development tools effectively while independently reviewing, testing, and validating the resulting code.\n\nKey Responsibilities\n\n* Develop, modify, and maintain web and mobile applications using React Native, JavaScript, and TypeScript.\n* Work with existing iOS and Android applications, including native modules and platform-specific APIs.\n* Develop and integrate REST APIs using Node.js and Express.js, and work with MongoDB and SQL databases.\n* Use Git/GitHub for commits, branches, pull requests, code reviews, merge-conflict resolution, and rollback.\n* Work with macOS, Xcode, and Android Studio to build, debug, test, and modify mobile applications.\n* Prepare UAT builds and support app signing, testing, and publishing through TestFlight, App Store Connect, and Google Play Console.\n* Integrate third-party APIs, libraries, SDKs, and services, and troubleshoot integration-related issues.\n* Use AI-assisted development tools effectively to accelerate development while independently verifying code quality, functionality, and security.\n* Test and optimise application performance, resolve technical issues, and document development changes and releases.\n* Coordinate with internal teams to resolve technical decisions. Support client UAT and obtain functionality validation and sign-off.\n* Follow established development and release procedures. Obtain approval before making security-related or production changes.\n\nRequired Technical Skills\n\n* Version Control: Practical experience with Git/GitHub, including commits, branches, pull requests, merge conflicts, and rollback.\n* Mobile Development: Hands-on experience with React Native and the ability to modify existing iOS and Android applications.\n* Programming: Proficiency in JavaScript/TypeScript, Node.js, and Express.\n* APIs and Integrations: Experience with REST APIs, third-party integrations, and troubleshooting.\n* Databases:"
+  },
+  {
+    "id": "js_indeed_1fad7244374af4cd",
+    "title": "java backend developer",
+    "company": "Clann Staffing",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 69,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T10:03:41.067685+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=fcb8fc04cf4a9bf1",
+    "description": "**Mandatory Skills for Java Backend Developer:**\n\n* Java 17\n* Spring Boot\n* Apache Kafka\n* Redis\n* Relational Database (SQL)\n* Microservices"
+  },
+  {
+    "id": "js_indeed_fafee7282708e251",
+    "title": "PHP / Java Developer",
+    "company": "Ai India Innovations",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 59,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T10:03:39.983766+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=f5197f91ef1c7370",
+    "description": "**Job Description :**\n\nWe are looking for a PHP / Java Developer responsible for managing back-end services and the interchange of data between the server and the users.\n\nYour primary focus will be the development of all server-side logic, definition and maintenance of the central database,\n\nand ensuring high performance and responsiveness to requests from the front-end.\n\n**Skills :**\n\nPrevious working experience as a PHP / Java Developer for 2+ year(s)\n\nProficient in PHP / Java, HTML5, JavaScript, JQuery Expert\n\nEnsure HTML, CSS, and shared JavaScript is valid and consistent across applications\n\nExcellent relational database skills with MySQL / MS SQL and their declarative query languages\n\nExperience with building restful JSON web services\n\nUser authentication and authorization between multiple systems, servers, and environments\n\nKnowledge of API's\n\nUnderstanding of responsive design frameworks such as bootstrap etc.\n\nTroubleshoot and resolve issues with existing application\n\nPay: ₹40,000.00 - ₹53,000.00 per month\n\nWork Location: In person"
+  },
+  {
+    "id": "js_indeed_5f42d793bb4b07a8",
+    "title": "AI Engineer cum Developer",
+    "company": "Corp Marvel Infotech",
+    "location": "HR, India",
+    "source": "Indeed",
+    "match_score": 84,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T10:03:38.887266+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=569d5452c7704cc6",
+    "description": "We are seeking **2 AI Engineers** to join our dynamic team. Fresh graduates with strong fundamentals are welcome.\n\n**Responsibilities:**\n\n* Work on building and deploying **AI models**.\n* Integrate and manage **APIs** across different platforms.\n* Contribute to **DevOps workflows** for deployment and scaling.\n* Collaborate on diverse projects involving multiple technologies.\n\n**Requirements:**\n\n* Proficiency in **Python programming**.\n* Basic understanding of **AI/ML concepts**.\n* Familiarity with **DevOps tools** (CI/CD, Docker, Kubernetes preferred).\n* Willingness to learn and adapt to **different platforms**.\n* Strong problem‑solving and teamwork skills.\n\n**Location:** Flexible (can be discussed during interview).  \n**Experience:** Freshers or up to 1 year of relevant experience.\n\n**Why Join Us:**\n\n* Opportunity to work on cutting‑edge AI projects.\n* Exposure to real‑world deployment and integration challenges.\n* Growth‑oriented environment with mentorship and learning support.\n\nPay: From ₹600,000.00 per year\n\nBenefits:\n\n* Flexible schedule\n* Internet reimbursement\n* Leave encashment\n* Life insurance\n* Paid sick time\n* Work from home\n\nWork Location: Hybrid remote in Sonipat Tehsil, Haryana (131028)"
+  },
+  {
+    "id": "js_indeed_fcb322dfdd503157",
+    "title": "GET (Graduate Engineer Trainee)",
+    "company": "Samarthhrconsultant",
+    "location": "GJ, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T10:03:37.802962+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=2720205468b6d7b4",
+    "description": "Position:- Gradute Engineer Trainee)\n\nQualification:- B.tech/BE Electrical engg\n\nExperience:- 0 to 1\n\nLocation:- Waghodia Vadodara (Bus facilities and Canteen Facilities)\n\nPay: From ₹25,000.00 per month\n\nWork Location: In person"
+  },
+  {
+    "id": "js_indeed_b6cc37127e949775",
+    "title": "Graduate Engineer Trainee (GET)",
+    "company": "Eastern Tides Private Limited (ETPL)",
+    "location": "GJ, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T10:03:36.655086+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=b67c5911d43f7416",
+    "description": "Graduate Engineer Trainee (GET) – 3 Positions  \nQualification: B.E. / M.E. in Civil, Mechanical, or Environmental Engineering  \nExperience: Freshers / recent graduates ready to build hands-on industry experience\n\nWhat We’re Looking For:  \nStrong foundational knowledge in core engineering concepts  \nGood problem-solving skills and a willingness to learn on the job  \nAbility to work collaboratively in a fast-paced project environment\n\nWhy Join Us?  \nPractical exposure to live consultancy projects and industry standards  \nMentorship from experienced engineers  \nOpportunities for skill development and long-term career growth\n\nPay: ₹20,000.00 - ₹30,000.00 per month\n\nWork Location: In person"
+  },
+  {
     "id": "tg_b3d574716b91f61c",
     "title": "Fidelity Investments Freshers Recruitment | Apprentice (Engineering Graduates) @ Bangalore, Chennai",
     "company": "Off-Campus / Telegram",
@@ -16512,18 +16608,6 @@
     "description": "Gartner Off Campus Hiring Fresher For Associate Forward Deployed Data Scientist | Gurgaon December 19, 2026 Join Our Offical Fresheroffcampus Telegram Channel Join Our Offical Fresheroffcampus WhatsApp Channel Gartner Off Campus Drive : Gartner Off Campus hiring fresher for Associate Forward Deployed Data Scientist Role for Bachelor’s / Master’s Degree graduate and any batch graduates are eligible. The detailed company eligibility and application details are given below. About Gartner : Gartner delivers actionable, objective insight to executives and their teams. Our expert guidance and tools enable faster, smarter decisions and stronger performance on an organization’s most critical priorities. We’ve grown exponentially since our founding in 1979 and we’re proud to have nearly 16,000 associates globally that support our 14,000+ clients in more than 100 countries. Job Description : Gartner’s Data Science team is building a forward-deployed capability. The team embeds with internal business units, learns how their work really gets done, and puts working GenAI and agentic prototypes in front of users within weeks. As an Associate Forward Deployed Data Scientist on this team, you build and test those prototypes alongside a Lead Forward Deployed Data Scientist. You work hands-on with unstructured data, LLMs, and classical ML, and you learn to evaluate your work rigorously from the start. You join working sessions with business partners, see how your work is used, and take on more ownership as you grow. The role suits someone who enjoys digging into messy data and picks up new AI techniques quickly. The remit is focused: the team builds prototypes and proves their value, and Gartner’s technology team takes them into production. Job Title : Associate Forward Deployed Data Scientist Job Type : Full Time Location : Gurgaon Experience : Fresher – 2 Years Role and Responsibility : Build working GenAI and agentic prototypes with the team: retrieval, tool use, prompt design, and multi-step workflows. Prepare, clean, and explore large volumes of structured and unstructured data, especially text, to find what a use case needs. Apply text analytics, NLP, and classical ML where they solve the problem better than an LLM. Run evaluations to the team’s standards: build test sets, compute the right metrics, compare against baselines, and analyze errors. Support working sessions with business units: prepare analysis and demos, capture feedback, and turn it into the next iteration. Maintain prompts, evaluation sets, and output-quality checks so prototypes stay trustworthy in use. Present findings clearly, with simple visualizations and demos that non-technical users can act on. Document code, data, and evaluation evidence so proven prototypes can be handed to the technolo"
   },
   {
-    "id": "tg_364270be42356a8c",
-    "title": "👨‍💻",
-    "company": "Off-Campus / Telegram",
-    "location": "India",
-    "source": "Telegram (@fresheroffcampus)",
-    "match_score": 40,
-    "posted_at": "2026-12-19T09:32:18+00:00",
-    "discovered_at": "2026-12-19T13:02:28.481133+00:00",
-    "apply_url": "https://careers.unitedhealthgroup.com/job/-/-/34088/104278361616",
-    "description": "Optum Hiring Fresher For Associate Claims Representative Associate | Gurgaon December 19, 2026 1 Comment Join Our Offical Fresheroffcampus Telegram Channel Join Our Offical Fresheroffcampus WhatsApp Channel Optum off campus Drive : Optum hiring fresher for Claims Representative Associate role for any Graduation but BTECH/BE/MCA/MBA/ B pharm/ M pharm are not eligible to apply and any batch graduates are eligible. The detailed company eligibility and application details are given below. About Optum : Optum is a health services and innovation company on a mission to help people live healthier lives and to help make the health system work better for everyone. Optum, part of the UnitedHealth Group family of businesses, is powering modern health care by connecting and serving the whole health system across 150 countries. We combine cutting-edge technology, the world’s largest health care database and vast expertise to improve health care delivery, quality and efficiency. We are revolutionizing health care that serves more than 100,000 physicians, practices and other health care facilities, as well as 127 million individual consumers. Job Description : Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. Here, you will find a culture guided by inclusion, talented peers, comprehensive benefits and career development opportunities. Come make an impact on the communities we serve as you help us advance health optimization on a global scale. Join us to start Caring. Connecting. Growing together. Job Title : Claims Representative Associate Job Type : Full Time Location : Gurgaon Experience : Fresher Role and Responsibilities : Interpret and/or verify contract language, information, and intent to load pricing information into systems properly Load/Audit provider contract or implement updates and amendments Interpret existing contracts to identify potential problems or issues needing correction Provide input/suggestions on projects related to business rules and procedures Identify and/or implement potential long-term, permanent solutions to resolve recurring issues and problems (e.g., training, process changes) Comply with all applicable Company policies, procedures, and business directives, changes including those relating to work location, team assignments, work schedules, and flexible work arrangements. Education and Skills : Fresher Graduation BTECH/BE/MCA/MBA/ B pharm/ M pharm are not eligible to apply Proven good communication skills written and verbal Proven ability to multi-task, this includes ability to understand multip"
-  },
-  {
     "id": "tg_375a00c4543b43f8",
     "title": "Cognizant Off Campus Drive 2026 — Service Desk",
     "company": "Off-Campus / Telegram",
@@ -16752,18 +16836,6 @@
     "description": "Deloitte Recruitment Program 2026 | Hiring Specialist – Research and Reporting December 19, 2026 Experienced Jobs Featured Fresher Jobs Hybrid / Remote Hyderabad IT Off Campus Drives Off Campus Jobs Deloitte Recruitment Program 2026 :- Deloitte is hiring candidates for the role of Specialist_ DRS- Research and Reporting for the Hyderabad, Telangana, India locations. The complete details about Deloitte Recruitment Program 2026 are as follows. 𝐏𝐚𝐲 𝐀𝐟𝐭𝐞𝐫 𝐏𝐥𝐚𝐜𝐞𝐦𝐞𝐧𝐭 𝐓𝐫𝐚𝐢𝐧𝐢𝐧𝐠 𝐏𝐫𝐨𝐠𝐫𝐚𝐦- 𝐆𝐞𝐭 𝐏𝐥𝐚𝐜𝐞𝐝 𝐈𝐧 𝐓𝐨𝐩 𝐌𝐍𝐂'𝐬 Company Name:- Deloitte Required Education: Bachelor’s degree Required Skills: Microsoft Office applications, including Excel, Power BI, and Word Conducting business, financial, market, or industry research and analysis Job Function Research and Reporting Job ID 354174 Learn DataAnalytics,Data Science & AI From Top Data Experts - Unlock Opportunities with 500+ Elite Hiring Partners 😍 Job Position: Specialist_ DRS- Research and Reporting Job Location: Hyderabad, Telangana, India Salary Package: As per Company Standards Full/Part Time: Full Time Req ID: 354174 Education Level: Graduation Qualifications Required: Any Graduate / MBA. Background in Finance, Marketing and/or Business desirable 2-4 years of experience in account management, project management, marketing, business development, or market research Experience supporting key account management or account enablement activities Experience using Microsoft Office applications, including Excel, Power BI, and Word Experience conducting business, financial, market, or industry research and analysis Experience preparing reports, insights, or recommendations for stakeholders Experience supporting projects across multiple stakeholders or geographies Preferred: Experience supporting one or more industries Experience proposing research approaches or methodologies based on project scope Experience developing forward-looking insights or hypothesis-based analysis Experience creating visualizations or structured presentations of information Experience validating and triangulating sources for accuracy and relevance Experience reviewing work produced by junior team members Work you’ll do As a Services Specialist, Account Enablement on the team, you will be responsible for: Serve as a point of contact for account teams and support account operations, project coordination, and account excellence activities across priority accounts. Conduct research and analysis to support strategic priorities, issue-based requests, go-to-market planning, and industry- or region-specific account needs. Manage project activities end to end, including work allocation, stakeholder communication, quality reviews, prioritization, and delivery tracking. Coordinate with Deloitte stakeholders across geographies to clarify project scope, refin"
   },
   {
-    "id": "tg_c0b4b2090010557b",
-    "title": "🚀",
-    "company": "Off-Campus / Telegram",
-    "location": "India",
-    "source": "Telegram (@kickcharm)",
-    "match_score": 40,
-    "posted_at": "2026-12-19T09:18:00+00:00",
-    "discovered_at": "2026-12-19T11:02:41.953053+00:00",
-    "apply_url": "https://www.naukri.com/startek-aegis-customer-support-services-pvt-ltd-jobs-careers-486913?src=jddesktop&experience=0&wfhType=2",
-    "description": "Startek Work From Home Hiring Freshers for Support Associate December 13, 2026 December 13, 2026 Join Our Official Kickcharm Telegram Channel Startek Work From Home Hiring Freshers for Blended Process. Startek is conducting an off campus recruitment drive. Very Good Job opportunity for freshers looking to start their career in BPO (Business Process Outsourcing) field . Startek is looking for freshers to join their team in the Multiple locations as a Service Executive. As a leading India Information technology and Consulting Business Service Company . I t offers competitive perks, employment benefits, and many other opportunities. So, below here are the Tech Mahindra Job description, Eligibility, and details. Company Name: Startek Job Role: Support Associate Location: Work From Home Experience: Freshers Education: Any Graduate Batch: Not Mentioned Last Date: ASAP Join Telegram Channel: Join Now Startek Work From Home Job Description As a Customer Care Executive, you’ll handle customer queries and resolve issues via phone, chat, and email, ensuring high customer satisfaction and efficient order resolution. Candidate will be responsible for Calling and E mail. Candidate Should have Wi fi with Minimum Speed of 40 MBPS Graduates & Undergraduate Candidate will be Responsible to close the Customer Queries. Whatsapp Group Telegram Group Eligibility Candidate should have excellent communication skills. Candidate should have Laptop with 8GB RAM Full work from home (WFH) 9 Hours Shift In which 8 hours Production & 1 hour Break in 24*7 Also Apply TCS iON Offers 15 Day Free Digital Certification Program Join Our Whatsapp Group: Click Here How To Apply for Startek Work From Home? Eligible candidates apply for this Drive online by following the below link. All Interview details will be shared via email. More Details Startek Work From Home Important Note While Applying For Jobs: Please read the job instructions and requirements carefully before applying. If your CV is shortlisted, you will receive all communications from the organization via your registered email address. Keep checking your inbox for details about the next round once your CV has been shortlisted. Selection Process at Startek The interview process at Startek typically involves three stages: a preliminary screening, a technical assessment, and a final HR interview (for applicable roles). 1. Screen and interview: After submitting your application, a recruiter will review your profile to evaluate your qualifications. If shortlisted, you’ll be invited for a phone, video, or in-person interview—depending on the role and location. The recruiter will also provide detailed instructions for the next steps in the hiring process. 2. Technical / Functional Interview: This stage primarily assesses your troublesho"
-  },
-  {
     "id": "rss_a55cb2da0d357e31",
     "title": "SW Engineer SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java, Angular / React and GenAI)",
     "company": "visa.wd5.myworkdayjobs.com",
@@ -16822,113 +16894,5 @@
     "discovered_at": "2026-12-19T10:29:19.765562+00:00",
     "apply_url": "https://in.indeed.com/viewjob?jk=3e0086886f800847",
     "description": "Job Description\n\nWe are looking for an experienced React & .NET Full Stack Developer to join our IT & Software Development team in Kolkata. The candidate will be responsible for designing, developing, and maintaining responsive web applications, including frontend interfaces, backend services, APIs, and database integration.\n\nThe ideal candidate should have strong technical knowledge, the ability to handle development modules independently, and experience in guiding junior developers and reviewing code.\n\nKey Responsibilities\n\n* Develop and maintain responsive web applications using React, JavaScript, TypeScript, HTML5, and CSS3.\n* Build and maintain backend services using C#, .NET, and ASP.NET Core Web API.\n* Design, develop, and optimize SQL Server databases, queries, and stored procedures.\n* Integrate REST APIs and manage frontend-backend communication.\n* Convert business requirements and UI designs into functional applications.\n* Debug, test, and resolve technical issues to improve application performance.\n* Follow coding standards, perform code reviews, and use Git for version control.\n* Handle assigned modules independently and guide junior developers.\n* Provide regular project updates and ensure timely delivery.\n\nRequired Skills\n\n* Strong experience in React and JavaScript / TypeScript.\n* Good knowledge of HTML5 and CSS3.\n* Hands-on experience with C#, .NET / .NET Core, and ASP.NET Core Web API.\n* Experience with Entity Framework and REST API integration.\n* Good knowledge of SQL Server or relational databases.\n* Familiarity with Redux / Context and Git.\n* Strong problem-solving skills and ability to work independently.\n\nEligibility Criteria\n\n* 4–5 years of relevant development experience.\n* Graduate in Computer Science, IT, BCA, MCA, or equivalent qualification preferred.\n* Ability to manage development modules independently and review junior developers' code.\n* Immediate joiners preferred.\n* Must be willing to work on-site at the Kolkata office.\n\nInterview Process\n\n* HR Screening Call\n* Technical Round\n* Manager Round\n\nJob Type: Full-time\n\nPay: ₹30,000.00 - ₹46,000.00 per month\n\nWork Location: In person"
-  },
-  {
-    "id": "tg_87904c855c09542e",
-    "title": "Process Associate",
-    "company": "Off-Campus / Telegram",
-    "location": "India",
-    "source": "Telegram (@freshersvoice)",
-    "match_score": 65,
-    "posted_at": "2026-12-19T09:32:20+00:00",
-    "discovered_at": "2026-12-19T10:02:24.115305+00:00",
-    "apply_url": "https://www.freshersvoice.com/hcltech-walk-in-drivee",
-    "description": "HCLTech Virtual Drive 2026 – Details:\nJob Role:  Process Associate\nQualification:  Non-Technical degree\nExperience:  Freshers\nWalk-In Date:  22 December 2026\nApply @\nhttps://www.freshersvoice.com/hcltech-walk-in-drivee"
-  },
-  {
-    "id": "rss_1bb092269a972353",
-    "title": "Software Engineer",
-    "company": "zeissgroup.wd3.myworkdayjobs.com",
-    "location": "India",
-    "source": "Workday",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T10:02:23.169608+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGZ4NEFaRm1qOXRTY20yR2pTemRBMFdNbjFZcS0zaXFQZUQzRGxzQUg2cVpwemNieVpxbVJ1cnNHWDMxZUhYRW9FV2YtdlJWTElMaTVlOHNhNXZCTTR0aVpFSVFlTUp6R290SjgwRXBENmtUNFlvRDF0dmxNLTItblRLLVAzMDhuMVZDV09aTG0zMUlTZFRZ?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGZ4NEFaRm1qOXRTY20yR2pTemRBMFdNbjFZcS0zaXFQZUQzRGxzQUg2cVpwemNieVpxbVJ1cnNHWDMxZUhYRW9FV2YtdlJWTElMaTVlOHNhNXZCTTR0aVpFSVFlTUp6R290SjgwRXBENmtUNFlvRDF0dmxNLTItblRLLVAzMDhuMVZDV09aTG0zMUlTZFRZ?oc=5\" target=\"_blank\">Software Engineer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">zeissgroup.wd3.myworkdayjobs.com</font>"
-  },
-  {
-    "id": "rss_eaaa0d761d2ce098",
-    "title": "Technical Support Engineer 2 at RSA Security — Bengaluru, Karnataka, India | LinkedIn Jobs",
-    "company": "LinkedIn India",
-    "location": "India",
-    "source": "LinkedIn (Public)",
-    "match_score": 58,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T10:02:22.225625+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmV6VFNmUmhfLTdfaVpGY3JjTWMyTkNSWGlMRUp3WnhHTWl1Y1h5cERfMEt3ZVRrSUlUbFhjU254a0Y5YW4xR0p0aEtiQmlEY1FGTmNvUWxRWDR3Z2hqaXlFSVlWWVQ2UW5qMmFFeVd5dFhyZzY5NF9ZRFd2MUFvWWttVTV3VWl6TFJwdkJKMW9DMUk?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmV6VFNmUmhfLTdfaVpGY3JjTWMyTkNSWGlMRUp3WnhHTWl1Y1h5cERfMEt3ZVRrSUlUbFhjU254a0Y5YW4xR0p0aEtiQmlEY1FGTmNvUWxRWDR3Z2hqaXlFSVlWWVQ2UW5qMmFFeVd5dFhyZzY5NF9ZRFd2MUFvWWttVTV3VWl6TFJwdkJKMW9DMUk?oc=5\" target=\"_blank\">Technical Support Engineer 2 at RSA Security — Bengaluru, Karnataka, India | LinkedIn Jobs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
-  },
-  {
-    "id": "js_indeed_3cee5c40f67e0601",
-    "title": "AI Engineer",
-    "company": "Viraya Skai Pvt Ltd",
-    "location": "WB, India",
-    "source": "Indeed",
-    "match_score": 100,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T10:02:21.244515+00:00",
-    "apply_url": "https://in.indeed.com/viewjob?jk=5b9353a8925290cb",
-    "description": "**About the Role**\n\nWe are looking for enthusiastic and technically inclined fresh graduates to develop AI-powered video intelligence solutions using Large Language Models (LLMs), computer vision frameworks, and AI-assisted development tools.\n\nThe selected candidates will work on real-world industrial and commercial applications, converting CCTV and recorded video footage into actionable business insights.\n\nWe are particularly interested in candidates who can leverage tools such as ChatGPT, Claude Code, OpenAI Codex, Cursor, and other AI development platforms to build, test, and deploy solutions quickly.\n\n**Key Responsibilities**\n\n* Develop AI-based video analytics applications using existing open-source and pretrained computer vision models.\n\n* Build solutions to analyse CCTV footage for applications such as:\n\n– Machine running time, idle time, and productivity monitoring.\n\n– Workforce counting, activity monitoring, and idle time detection.\n\n– Vehicle loading and unloading time analysis.\n\n– Workplace safety monitoring, including PPE and helmet compliance.\n\n– Object detection, tracking, and automated event identification.\n\n* Use LLMs and AI coding assistants to accelerate application development, debugging, and testing.\n\n* Integrate computer vision models such as YOLO with Python-based applications.\n\n* Experiment with vision-language models (VLMs) and multimodal AI to extract insights from images and videos.\n\n* Build dashboards and reports to present video analytics results.\n\n* Test and improve model accuracy using real-world video datasets.\n\n* Research and evaluate new open-source AI models, tools, and frameworks.\n\n**Required Skills**\n\n* Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, IT, Electronics, or related fields.\n\n* Basic knowledge of Python programming.\n\n* Familiarity with AI/ML concepts and computer vision fundamentals.\n\n* Practical experience using LLMs and AI coding assistants to build applications or complete projects.\n\n* Ability to understand existing GitHub repositories, adapt open-source code, and integrate APIs.\n\n* Strong analytical, logical thinking, and problem-solving skills.\n\n* Willingness to learn new frameworks and independently experiment with AI technologies.\n\n**Good-to-Have Skills**\n\n* Exposure to OpenCV, YOLO, PyTorch, TensorFlow, or similar frameworks.\n\n* Experience with object detection, tracking, video processing, or image classification.\n\n* Familiarity with Git, FastAPI, Streamlit, or other application development frameworks.\n\n* Understanding of prompt engineering, LLM APIs, or vision-language models.\n\n* Experience working on AI projects, hackathons, or personal GitHub projects.\n\n**Who Should Apply?**\n\nWe encourage applications from fresh graduates who:\n\n* Enjoy building practical AI applications rather than focusing only on theoretical concepts.\n\n* Have used LLMs to develop working software, prototypes, or automation tools.\n\n* Can independently research technical problems and experimen"
-  },
-  {
-    "id": "js_indeed_3a3c2ca911512d70",
-    "title": "GET (Graduate Engineer Trainee) Mechanical Trainee for Manufacturing",
-    "company": "Metalex steel strips pvt ltd, Bangalore",
-    "location": "KA, India",
-    "source": "Indeed",
-    "match_score": 70,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T10:02:20.247006+00:00",
-    "apply_url": "https://in.indeed.com/viewjob?jk=8be383d786bceac0",
-    "description": "Graduate Engineer Trainee (GET) – Mechanical\n\n**Industry:** Steel & Metal Manufacturing  \n**Location:** Bommasandra Industrial Area, Bengaluru – Near Jigani  \n**Position:** GET – Mechanical  \n**Programme:** 1-Year Paid Trainee Programme | Permanent Career Opportunity  \n**Salary:** ₹18,000–₹25,000/month\n\nEligibility\n\n* Diploma / B.E. / B.Tech – **Mechanical Engineering only**\n* **Freshers only**\n* Preferred pass-out: **2025 or 2026 preferred**\n* Candidates genuinely interested in **manufacturing and shop-floor operations experince need to apply**\n\nRole\n\n* Hands-on training in steel & metal manufacturing.\n* Exposure to **production, machine operations, quality and maintenance**.\n* Support day-to-day shop-floor and manufacturing activities.\n* Learn industrial safety, SOPs, 5S and process improvement.\n* Opportunity for **permanent employment based on performance**.\n\n**Important:** Only serious candidates looking to build a career in manufacturing should apply.\n\nApply\n\n**Email:** hrmetalex123@gmail.com  \n**WhatsApp only no calls : wats up Resume:** +91 9035672940\n\n**Email Subject:** *Applied for GET – Mechanical Position*\n\n**Join us to gain practical manufacturing experience and build your engineering career.**\n\nPay: ₹16,000.00 - ₹20,000.00 per month\n\nBenefits:\n\n* Food provided\n* Provident Fund\n\nWork Location: In person"
-  },
-  {
-    "id": "rss_ebdcca78a413ad58",
-    "title": "Junior AI Engineer-1",
-    "company": "abcfinancial.wd5.myworkdayjobs.com",
-    "location": "India",
-    "source": "Workday",
-    "match_score": 55,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T09:02:54.849458+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1VqNEFYMDRKS00tSFBqQm5QYTVUVFI5cnpmaXp2UjUxbExtTTJrclNzbkFsTVJSQ0NZT1ZvanNPc0ZaMTZlVm1pQWZ2S0h5ZTE0QjhCU0h1LWRnWi1iU243dGtaZlBkTkVWckdmZk10OXVMam1laDBYY2dMcXc2NzNKU21Pay1KUGFZaEJTY1JQTkZ6ZWJ2am85RFRYRk8yaFJOejhR?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1VqNEFYMDRKS00tSFBqQm5QYTVUVFI5cnpmaXp2UjUxbExtTTJrclNzbkFsTVJSQ0NZT1ZvanNPc0ZaMTZlVm1pQWZ2S0h5ZTE0QjhCU0h1LWRnWi1iU243dGtaZlBkTkVWckdmZk10OXVMam1laDBYY2dMcXc2NzNKU21Pay1KUGFZaEJTY1JQTkZ6ZWJ2am85RFRYRk8yaFJOejhR?oc=5\" target=\"_blank\">Junior AI Engineer-1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">abcfinancial.wd5.myworkdayjobs.com</font>"
-  },
-  {
-    "id": "js_indeed_351b2a27912cb3a5",
-    "title": "IT Support Technician",
-    "company": "The Job Factory",
-    "location": "GJ, India",
-    "source": "Indeed",
-    "match_score": 80,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T09:02:53.977688+00:00",
-    "apply_url": "https://in.indeed.com/viewjob?jk=07f24be15545422b",
-    "description": "**Job Opportunity**: IT Desktop Support Engineer\n\n**Locations**: Bharuch (Gujarat)\n\n**Experience**: 1–2 Years\n\n**Salary**: Up to ₹2 LPA\n\n**Industry**: IT Support / Hardware & Networking\n\n**Job Description:**\n\nWe are looking for an IT Desktop Support Engineer with basic knowledge of computer hardware, networking, and technical troubleshooting. The candidate will be responsible for maintaining system functionality and ensuring smooth operations across assigned stations.\n\n**Key Responsibilities:**\n\n- Troubleshoot desktop, computer hardware, and network-related issues.\n\n- Provide technical support through telephone and remote assistance.\n\n- Maintain at least 90% uptime across assigned stations.\n\n- Monitor station uptime and sound levels.\n\n- Perform regular station visits and preventive maintenance.\n\n- Prepare daily reports and monthly station visit/feedback reports.\n\n- Ensure timely collection and submission of required documents.\n\n- Support hardware maintenance and network connectivity.\n\n**Required Skills:**\n\n- Desktop Support & IT Hardware Troubleshooting\n\n- Networking, LAN & WAN\n\n- Hardware Installation and Maintenance\n\n- Network Connectivity Troubleshooting\n\n- Remote & Telephone Support\n\n- Preventive Maintenance\n\n- System Maintenance and Uptime Management\n\n**Candidate Requirements:**\n\n- Freshers and candidates with up to 2 years of experience can apply.\n\n- Basic hardware and networking knowledge is essential.\n\n- Must be willing to travel as per job requirements.\n\nPay: ₹14,000.00 - ₹16,000.00 per month\n\nWork Location: Hybrid remote in Bharuch, Gujarat"
-  },
-  {
-    "id": "js_indeed_51dd96beaef35a1f",
-    "title": "Python Developer",
-    "company": "Solitaire Infosystems",
-    "location": "PB, India",
-    "source": "Indeed",
-    "match_score": 100,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T09:02:53.151968+00:00",
-    "apply_url": "https://in.indeed.com/viewjob?jk=9c8185ed9323ea77",
-    "description": "WE ARE HIRING!\n\nPython / AI / ML Developer\n\nCompany: Solitaire Infosystems  \nLocation: Mohali, Punjab  \nExperience: 0–1 Year (Freshers Welcome)  \nJob Type: Full-Time | On-site  \nWorking Days: 6 Days a Week\n\nAbout the Role\n\nWe are looking for a passionate Python / AI / ML Developer to join our growing tech team. The candidate will work on real-world AI/ML projects, develop Python-based applications, and conduct technical training sessions for interns.\n\nKey Responsibilities\n\n- Develop and maintain applications using Python.\n\n- Work on AI/ML models and real-world projects.\n\n- Perform data cleaning, analysis and visualization.\n\n- Work with Python libraries and SQL databases.\n\n- Test and implement AI/ML solutions.\n\n- Conduct training sessions and mentor interns.\n\n- Guide interns through practical assignments and projects.\n\nRequired Skills\n\n- Strong knowledge of Python programming.\n\n- Understanding of AI and Machine Learning concepts.\n\n- Familiarity with NumPy, Pandas, Matplotlib and Scikit-learn.\n\n- Basic knowledge of SQL and databases.\n\n- Hands-on experience with Jupyter Notebook or Google Colab.\n\n- Good communication and problem-solving skills.\n\n- Interest in teaching and mentoring interns.\n\nEligibility\n\n- Bachelor's degree in Computer Science, IT, AI/ML or a related field.\n\n- Freshers and candidates with 0–1 year of experience can apply.\n\n- Academic projects and internships will be an added advantage.\n\nWhy Join Us?\n\n- Opportunity to work on real-world AI/ML projects.\n\n- Learn and explore emerging technologies.\n\n- Professional and collaborative work environment.\n\n- Career growth and continuous learning opportunities.\n\nInterested? Share your updated resume with our HR Team and be a part of Solitaire Infosystems!\n\nhr@solitaireinfosystems.com | +91 8288007422\n\nPay: ₹15,000.00 - ₹25,000.00 per month\n\nWork Location: In person"
-  },
-  {
-    "id": "js_indeed_45ed4f715e469b59",
-    "title": "Electrical Engineer Trainee",
-    "company": "BRMSCO GARMENTS",
-    "location": "KL, India",
-    "source": "Indeed",
-    "match_score": 60,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T09:02:52.315203+00:00",
-    "apply_url": "https://in.indeed.com/viewjob?jk=d16c2a703f475710",
-    "description": "**Job Summary**  \nJUNIOR ENGINEER /TRAINEE\n\nFOOD AND ACCOMMODATION WILL BE PROVIDE  \n**Required Experience and Qualifications**  \nB.TECH EEE FRESH GRADUATES AND EXPERIENCE CAN APPLY\n\nPay: ₹15,000.00 - ₹25,000.00 per month\n\nWork Location: In person"
   }
 ]

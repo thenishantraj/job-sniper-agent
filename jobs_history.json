@@ -1,5 +1,126 @@
 [
   {
+    "id": "tg_364270be42356a8c",
+    "title": "👨‍💻",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@fresheroffcampus)",
+    "match_score": 40,
+    "posted_at": "2026-12-19T09:32:18+00:00",
+    "discovered_at": "2026-12-19T13:02:28.481133+00:00",
+    "apply_url": "https://careers.unitedhealthgroup.com/job/-/-/34088/104278361616"
+  },
+  {
+    "id": "tg_c0b4b2090010557b",
+    "title": "🚀",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@kickcharm)",
+    "match_score": 40,
+    "posted_at": "2026-12-19T09:18:00+00:00",
+    "discovered_at": "2026-12-19T11:02:41.953053+00:00",
+    "apply_url": "https://www.naukri.com/startek-aegis-customer-support-services-pvt-ltd-jobs-careers-486913?src=jddesktop&experience=0&wfhType=2"
+  },
+  {
+    "id": "tg_87904c855c09542e",
+    "title": "Process Associate",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@freshersvoice)",
+    "match_score": 65,
+    "posted_at": "2026-12-19T09:32:20+00:00",
+    "discovered_at": "2026-12-19T10:02:24.115305+00:00",
+    "apply_url": "https://www.freshersvoice.com/hcltech-walk-in-drivee"
+  },
+  {
+    "id": "rss_1bb092269a972353",
+    "title": "Software Engineer",
+    "company": "zeissgroup.wd3.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T10:02:23.169608+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGZ4NEFaRm1qOXRTY20yR2pTemRBMFdNbjFZcS0zaXFQZUQzRGxzQUg2cVpwemNieVpxbVJ1cnNHWDMxZUhYRW9FV2YtdlJWTElMaTVlOHNhNXZCTTR0aVpFSVFlTUp6R290SjgwRXBENmtUNFlvRDF0dmxNLTItblRLLVAzMDhuMVZDV09aTG0zMUlTZFRZ?oc=5"
+  },
+  {
+    "id": "rss_eaaa0d761d2ce098",
+    "title": "Technical Support Engineer 2 at RSA Security — Bengaluru, Karnataka, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 58,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T10:02:22.225625+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmV6VFNmUmhfLTdfaVpGY3JjTWMyTkNSWGlMRUp3WnhHTWl1Y1h5cERfMEt3ZVRrSUlUbFhjU254a0Y5YW4xR0p0aEtiQmlEY1FGTmNvUWxRWDR3Z2hqaXlFSVlWWVQ2UW5qMmFFeVd5dFhyZzY5NF9ZRFd2MUFvWWttVTV3VWl6TFJwdkJKMW9DMUk?oc=5"
+  },
+  {
+    "id": "js_indeed_3cee5c40f67e0601",
+    "title": "AI Engineer",
+    "company": "Viraya Skai Pvt Ltd",
+    "location": "WB, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T10:02:21.244515+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=5b9353a8925290cb"
+  },
+  {
+    "id": "js_indeed_3a3c2ca911512d70",
+    "title": "GET (Graduate Engineer Trainee) Mechanical Trainee for Manufacturing",
+    "company": "Metalex steel strips pvt ltd, Bangalore",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T10:02:20.247006+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=8be383d786bceac0"
+  },
+  {
+    "id": "rss_ebdcca78a413ad58",
+    "title": "Junior AI Engineer-1",
+    "company": "abcfinancial.wd5.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T09:02:54.849458+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1VqNEFYMDRKS00tSFBqQm5QYTVUVFI5cnpmaXp2UjUxbExtTTJrclNzbkFsTVJSQ0NZT1ZvanNPc0ZaMTZlVm1pQWZ2S0h5ZTE0QjhCU0h1LWRnWi1iU243dGtaZlBkTkVWckdmZk10OXVMam1laDBYY2dMcXc2NzNKU21Pay1KUGFZaEJTY1JQTkZ6ZWJ2am85RFRYRk8yaFJOejhR?oc=5"
+  },
+  {
+    "id": "js_indeed_351b2a27912cb3a5",
+    "title": "IT Support Technician",
+    "company": "The Job Factory",
+    "location": "GJ, India",
+    "source": "Indeed",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T09:02:53.977688+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=07f24be15545422b"
+  },
+  {
+    "id": "js_indeed_51dd96beaef35a1f",
+    "title": "Python Developer",
+    "company": "Solitaire Infosystems",
+    "location": "PB, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T09:02:53.151968+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=9c8185ed9323ea77"
+  },
+  {
+    "id": "js_indeed_45ed4f715e469b59",
+    "title": "Electrical Engineer Trainee",
+    "company": "BRMSCO GARMENTS",
+    "location": "KL, India",
+    "source": "Indeed",
+    "match_score": 60,
+    "posted_at": "",
+    "discovered_at": "2026-12-19T09:02:52.315203+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=d16c2a703f475710"
+  },
+  {
     "id": "tg_238e15852a165610",
     "title": "Cognizant Freshers Recruitment | Process Executive @ Hyderabad, Chennai",
     "company": "Off-Campus / Telegram",
