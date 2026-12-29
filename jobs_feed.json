@@ -1,5 +1,17 @@
 [
   {
+    "id": "rss_c12b0cb9cebc13dc",
+    "title": "Associate - F&A - I2C 5A",
+    "company": "genpact.wd108.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T22:02:10.065740+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMzBPeXd0cjFxMllGb0FWSm1JUXdiTmlFNl9ua3ZkSFA0Wk05VTh6dV9sa0FadWZ4S2JWdXRRVERUaUt6SWZaYTlpUWhITGM5WWNFQU5NY0trbmhjUjMtNVU3WGNtYkpYajNjQnpEbW5Hc1RMYXd2WWE2elROWWZpSW1ROThnYUJVdk9KRHFkb3M3YWViSThURGV6YlhTZlJKZWZ3cQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNMzBPeXd0cjFxMllGb0FWSm1JUXdiTmlFNl9ua3ZkSFA0Wk05VTh6dV9sa0FadWZ4S2JWdXRRVERUaUt6SWZaYTlpUWhITGM5WWNFQU5NY0trbmhjUjMtNVU3WGNtYkpYajNjQnpEbW5Hc1RMYXd2WWE2elROWWZpSW1ROThnYUJVdk9KRHFkb3M3YWViSThURGV6YlhTZlJKZWZ3cQ?oc=5\" target=\"_blank\">Associate - F&amp;A - I2C 5A</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">genpact.wd108.myworkdayjobs.com</font>"
+  },
+  {
     "id": "rss_df1021209d2d1b59",
     "title": "Data Science Intern | Python | Machine Learning | Data Analytics",
     "company": "LinkedIn India",
@@ -17122,29 +17134,5 @@
     "discovered_at": "2026-12-19T22:49:54.961950+00:00",
     "apply_url": "https://in.indeed.com/viewjob?jk=46ee2b0d18e9f197",
     "description": "Job Description\n\n**About Persistent**\n\n  \n\nWe are an AI-led, platform-driven Digital Engineering and Enterprise Modernization partner, combining deep technical expertise and industry experience to help our clients anticipate what’s next. Our offerings and proven solutions create a unique competitive advantage for our clients by giving them the power to see beyond and rise above. We work with many industry-leading organizations across the world, including 18 of the Fortune 50 companies, 7 of the 10 top US banks, 9 of the 10 technology companies, and numerous innovators across the healthcare ecosystem.\n\n  \n\nOur disruptor’s mindset, commitment to client success, and agility to thrive in the dynamic environment have enabled us to sustain our growth momentum. Persistent has been recognized across top industry platforms for innovation, leadership, and inclusion. We have delivered 26 sequential quarters of growth with $487.6M in Q2 FY27 revenue, up 7.8% Q-o-Q and 20.0% Y-o-Y. Our 29,500+ global team members, located in 21 countries, have been instrumental in helping the market leaders transform their industries. We received five awards at the ISG (Information Services Group) Provider Lens™ Awards 2026 and, for the second year in a row, were awarded the Growth Honor of the Year at the Everest Group Elevate 2026.\n\n  \n\n**About Position:**\n\n  \n\nWe are looking for a Data Scientist specializing in LLM Fine-Tuning and Clinical NLP to lead the model-science side of LoRA adaptation for a healthcare-focused solution. The role will focus on preparing and curating clinical datasets, fine-tuning LLMs using LoRA/PEFT, designing evaluation frameworks, and measuring model quality against clinical standards. The person will work closely with ML Engineers and clinical/domain experts to ensure the adapted model produces accurate, safe, and clinically relevant outputs.\n\n  \n\n* **Role: Data Scientist**\n* **Location: Pune**\n* **Experience: 7 to 12 Years**\n* **Job Type: Full-Time Employment**\n  \n\n**What You'll Do:**\n\n  \n\n* Design, develop, and optimize machine learning and deep learning models using Python and PyTorch.\n* Train, fine-tune, and evaluate Large Language Models (LLMs) for various business applications.\n* Utilize Hugging Face libraries and ecosystems for model development, fine-tuning, and deployment.\n* Implement parameter-efficient fine-tuning techniques such as LoRA to optimize model performance and resource utilization.\n* Conduct model experimentation, benchmarking, and performance analysis to improve accuracy and efficiency.\n* Manage model training workflows, experiment tracking, and reproducibility using MLflow or Weights & Biases.\n* Collaborate with data scientists, engineers, and product teams to integrate machine learning solutions into production systems.\n* Develop and maintain data preprocessing, feature engineering, and model validation pipelines.\n* Monitor model performance and recommend improvements through continuous experimentation and evaluation.\n* C"
-  },
-  {
-    "id": "rss_3bd003d4b19b5439",
-    "title": "Software Network Engineer - TAC Support",
-    "company": "hpe.wd5.myworkdayjobs.com",
-    "location": "India",
-    "source": "Workday",
-    "match_score": 43,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T22:02:05.228423+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlBQQzJwRnhteDQzMUx2dk5WdDFkRFVzOE0zX0xlV2U3a1JBSlZpVUh6dDFlUlo1aXViazlDTHFXaFVUTzY5UUdnLUVOUHZUcU1KY3puQjZkcHdreWRsaFZ1cVdvMVZLUVUyWHNuZ2ZVNHpQZWI1SGxaclRTcEhfeGduY205Z0VDZ1NtUkxwcFpXUlM1aEwwalpTNkFpMmVySHJj?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlBQQzJwRnhteDQzMUx2dk5WdDFkRFVzOE0zX0xlV2U3a1JBSlZpVUh6dDFlUlo1aXViazlDTHFXaFVUTzY5UUdnLUVOUHZUcU1KY3puQjZkcHdreWRsaFZ1cVdvMVZLUVUyWHNuZ2ZVNHpQZWI1SGxaclRTcEhfeGduY205Z0VDZ1NtUkxwcFpXUlM1aEwwalpTNkFpMmVySHJj?oc=5\" target=\"_blank\">Software Network Engineer - TAC Support</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">hpe.wd5.myworkdayjobs.com</font>"
-  },
-  {
-    "id": "rss_62a8477982c2c22d",
-    "title": "Software Engineer III - Java , AWS, Automation Testing",
-    "company": "LinkedIn India",
-    "location": "India",
-    "source": "LinkedIn (Public)",
-    "match_score": 62,
-    "posted_at": "",
-    "discovered_at": "2026-12-19T22:02:04.316720+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0Q4NDFra1JCcUJ5cV91cWw2NkdVMC1ORjFVb3ZNbFlubzlnMDM1RVE2ZHVJT28yU3lDTjByZWkzOHF4QmNGdU1wanZtWng4a2VSeEFBWGRBSmh1QUhvWXpJMUctM2dDSkVXTjJzZ1phTTJ6S3YxOFl4MDFfZkpPcGVTNkl4cGNsMTA2N0twQUpFVkZZcS13OEhSQWVBelFFakF2NlhJZzZWeVdCRkFhbQ?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0Q4NDFra1JCcUJ5cV91cWw2NkdVMC1ORjFVb3ZNbFlubzlnMDM1RVE2ZHVJT28yU3lDTjByZWkzOHF4QmNGdU1wanZtWng4a2VSeEFBWGRBSmh1QUhvWXpJMUctM2dDSkVXTjJzZ1phTTJ6S3YxOFl4MDFfZkpPcGVTNkl4cGNsMTA2N0twQUpFVkZZcS13OEhSQWVBelFFakF2NlhJZzZWeVdCRkFhbQ?oc=5\" target=\"_blank\">Software Engineer III - Java , AWS, Automation Testing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
   }
 ]
