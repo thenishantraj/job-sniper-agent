@@ -1,5 +1,29 @@
 [
   {
+    "id": "rss_4b8397bc2d726cbd",
+    "title": "Application Support Engineer",
+    "company": "accenture.wd103.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T00:02:23.260477+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQckN4N1VycGtGOEo3ZFhrU183STVySTR4T1VraDJrdkstZ21aME02amtDb0VwOXZESV9ZQlBYaXg5TU1ZbDZvWDZkMFNxdWstNEpTY1VTaE1GaUdBUU95akpwVW9zYlRDSFQzSlJUZFZhVHBwcTE5OEUxZHB0M195TUlHNXpmR0gwcElnSllrQ3o0eTRpYy1rRDhYV2tiZWxHX21WVVNaTTVFdko1UV93TkJJRElEN0ZsNDBRZ2xR?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQckN4N1VycGtGOEo3ZFhrU183STVySTR4T1VraDJrdkstZ21aME02amtDb0VwOXZESV9ZQlBYaXg5TU1ZbDZvWDZkMFNxdWstNEpTY1VTaE1GaUdBUU95akpwVW9zYlRDSFQzSlJUZFZhVHBwcTE5OEUxZHB0M195TUlHNXpmR0gwcElnSllrQ3o0eTRpYy1rRDhYV2tiZWxHX21WVVNaTTVFdko1UV93TkJJRElEN0ZsNDBRZ2xR?oc=5\" target=\"_blank\">Application Support Engineer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">accenture.wd103.myworkdayjobs.com</font>"
+  },
+  {
+    "id": "rss_e7f72021f5c0a0df",
+    "title": "Associate Software Engineer",
+    "company": "genmills.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 65,
+    "posted_at": "",
+    "discovered_at": "2026-12-29T00:02:22.126562+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0V2YkJ4RXQ0T2lpM3hRRE9GZTJkTkJNLVpYbEZpTGZGeUZINlQxLTFiMjRWSnNMYXZqR2ZDeTNuNk5PUFBfWDFlWDdVX2Q5OGRRd093ZVdWQWViUFlndy1nLW92WWRvZnRjbkNNQjhERGh6dENIbmhkWGNrZnc0bEt5ck1rcDVhcnN1VVozalRnTzBCU3d0YlluQ1g3Ymd6d3lJWTBR?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0V2YkJ4RXQ0T2lpM3hRRE9GZTJkTkJNLVpYbEZpTGZGeUZINlQxLTFiMjRWSnNMYXZqR2ZDeTNuNk5PUFBfWDFlWDdVX2Q5OGRRd093ZVdWQWViUFlndy1nLW92WWRvZnRjbkNNQjhERGh6dENIbmhkWGNrZnc0bEt5ck1rcDVhcnN1VVozalRnTzBCU3d0YlluQ1g3Ymd6d3lJWTBR?oc=5\" target=\"_blank\">Associate Software Engineer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">genmills.wd1.myworkdayjobs.com</font>"
+  },
+  {
     "id": "rss_23e0d0a5870500a3",
     "title": "Pharmacovigilance Services Associate",
     "company": "accenture.wd103.myworkdayjobs.com",
@@ -16678,41 +16702,5 @@
     "discovered_at": "2026-12-19T01:02:14.300222+00:00",
     "apply_url": "https://in.indeed.com/viewjob?jk=6ef2749d11ceb419",
     "description": "**Job Summary:**\n\nTrellint is seeking a Java developer leader with Relational database backend experience, and a forward-thinking approach to AI-augmented development. Your primary responsibility will be to design and develop complex transportation applications on different layers of the infrastructure to build scalable solutions with modern AI tooling integrated into every phase of the development lifecycle. A commitment to collaborative problem solving, sophisticated design, and product quality is essential.\n\n**Job Description:**\n\n**Job Description:**\n\n* Responsible for the functional software design and development of major complex system software components, using AI tools (e.g., GitHub Copilot, Claude, Cursor) to augment code completion, generate unit tests, and accelerate delivery.\n* Responsible for delivering production-quality code for presentation, middle-tier, and data-tier layers, with AI assistance for code completion, refactoring suggestions, and identifying potential bugs.\n* Responsible for evaluating AI-generated code contributions for correctness, security, and adherence to standards.\n* Partners with product and technical leads to review and finalize requirements; use AI summarization tools to rapidly synthesize documentation and user stories.\n* Responsible for effectively and responsibly integrating AI coding assistants into their workflows.\n* Own developer testing for assigned projects; use AI-powered test generation tools to achieve high coverage while reducing manual test-writing effort.\n* Resolve technical issues in new and existing code through systematic debugging; apply AI-assisted root cause analysis to accelerate issue resolution.\n* Develop and maintain documentation for development procedures, standards, and design using AI writing assistants to improve consistency and clarity.\n* When required, analyze, diagnose, and resolve complex production issues from client environments.\n* Database: Oracle 19c and MS SQL.\n* Git is our current source code repository, and we are utilizing Apache Maven as our build tool and Jenkins for Continuous Integration.\n\n**Skills:**\n\n* Proven experience developing enterprise Java applications; proficiency with JDKs 1.6+, JEE6, JDBC, and SQL.\n* Experience with Java Web Services, JUnit, and version control (Git/Subversion).\n* Hands-on experience with IBM WebSphere and MQ Manager.\n* Solid Linux knowledge; Red Hat Enterprise Server experience desirable.\n* Strong grounding in Object-Oriented Analysis and Design (OOAD), Entity Relationship Diagrams (ERD), UML, and Agile Software Development.\n* Ability to critically evaluate AI-generated code for accuracy, security vulnerabilities, and alignment with business requirements.\n* Excellent interpersonal and communication skills.\n\n**Worker Type:**\n\nRegular\n\n**Number of Openings Available:**\n\n1"
-  },
-  {
-    "id": "rss_598a7f1323c83a02",
-    "title": "Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai",
-    "company": "LinkedIn India",
-    "location": "India",
-    "source": "LinkedIn (Public)",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-18T23:23:33.141137+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTV9JTFhRSWctNWxXSnZROUgtU1EwbU41S25hLXFITXpmeWFMNHpRd2s2WFV6a05XLVZZblN3OTRZamlOT3FXTm1hRnJrNVROTzFPb2RqZDlRa00yU0xVUWlFWkdyVVJlS2FITmpiQkxvdUdwTjdZMTBoOWs2WHE3eWdJTXlOdjNYbjZ3a1NhajBDNDA2N21GVnhWcFN1aTZTNUtpVGRsZlM3VEVBVjJ4dVhkZmkzcmxVUHk2UEt3N1NWcUlHSG0tOQ?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTV9JTFhRSWctNWxXSnZROUgtU1EwbU41S25hLXFITXpmeWFMNHpRd2s2WFV6a05XLVZZblN3OTRZamlOT3FXTm1hRnJrNVROTzFPb2RqZDlRa00yU0xVUWlFWkdyVVJlS2FITmpiQkxvdUdwTjdZMTBoOWs2WHE3eWdJTXlOdjNYbjZ3a1NhajBDNDA2N21GVnhWcFN1aTZTNUtpVGRsZlM3VEVBVjJ4dVhkZmkzcmxVUHk2UEt3N1NWcUlHSG0tOQ?oc=5\" target=\"_blank\">Data Analyst - Cloud (Development Engineering)- Husky (India),Chennai</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
-  },
-  {
-    "id": "rss_8633d845b7637e29",
-    "title": "IN - Backend Test Automation Software Engineer (PHP)",
-    "company": "LinkedIn India",
-    "location": "India",
-    "source": "LinkedIn (Public)",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-18T23:23:32.276543+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcEtzVjE0aW9Tblg2MWladmRWaUxkWGRRTkJ1ZmNsRGlZWTY1aEpRMHlIQ2NBMnVWa2l2R1dkU253WTlCVWNucjhLNkRjZ1FkTmNjUFhXLVVWVDZNSTNjdXBpZk1GSWlid0VGTXBiVmJjUzRVVmFySmFTSjVFbWVNV0Zsay15cDBCT0lyN1pzMzMtZ0VhUEs5X2VtUjhoUkVmLW9Ga1NRckZvdFY4bEE?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNcEtzVjE0aW9Tblg2MWladmRWaUxkWGRRTkJ1ZmNsRGlZWTY1aEpRMHlIQ2NBMnVWa2l2R1dkU253WTlCVWNucjhLNkRjZ1FkTmNjUFhXLVVWVDZNSTNjdXBpZk1GSWlid0VGTXBiVmJjUzRVVmFySmFTSjVFbWVNV0Zsay15cDBCT0lyN1pzMzMtZ0VhUEs5X2VtUjhoUkVmLW9Ga1NRckZvdFY4bEE?oc=5\" target=\"_blank\">IN - Backend Test Automation Software Engineer (PHP)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
-  },
-  {
-    "id": "js_indeed_28eade105c08ae9a",
-    "title": "Software QA Engineer (Backend Automation)",
-    "company": "Autodesk",
-    "location": "MH, India",
-    "source": "Indeed",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-18T23:23:31.390789+00:00",
-    "apply_url": "https://in.indeed.com/viewjob?jk=0c1191e72e76d4fb",
-    "description": "Job ID\n\n26WD102724\n\n**Job Requisition ID #**\n\n  \n  \n26WD102724\n\n**Position Overview**\n\n  \n\nAt Autodesk, we are transforming how people design, make, and collaborate by connecting desktop applications with powerful cloud-based services. Autodesk Desktop Connector enables seamless access to cloud-hosted data from the Windows desktop, helping customers across industries efficiently access, manage, and synchronize their files.\n  \n  \nWe are looking for a motivated QA System Test Automation Engineerto join our Desktop Connector team in Pune. In this role, you will focus on developing and maintaining automated system-level tests, enhancing automation frameworks, and validating end-to-end workflows involving desktop applications, file systems, and cloud services.\n  \n  \nYou will collaborate with QA engineers, software developers, and cross-functional teams to improve automation coverage, identify system-level defects, and ensure product reliability. The ideal candidate will bring hands-on experience in software testing, C#/.NET, system test automation, and AI-assisted quality engineering practices.\n\n  \n\n**Responsibilities**\n\n  \n\n* Develop, execute, and maintain automated system-level tests using C#, .NET, and relevant test automation frameworks\n* Contribute to the enhancement of existing automation frameworks by developing reusable components, utilities, and test infrastructure\n* Identify and automate functional, integration, regression, and end-to-end test scenarios to improve test coverage and accelerate release cycles\n* Validate interactions between desktop application components, Windows file systems, background services, and cloud services\n* Automate complex workflows involving file operations, synchronization, data integrity, error handling, and recovery mechanisms\n* Integrate and execute automated tests within CI/CD pipelines, continuously improving test reliability, execution efficiency, and maintainability\n* Analyze test failures, investigate system-level defects using logs and diagnostic tools, and collaborate with developers to ensure timely resolution\n* Collaborate with QA engineers, developers, and product teams to understand requirements, identify quality risks, and define comprehensive test scenarios\n* Participate in defect triage, bug bashes, and automation code reviews while following quality engineering and coding best practices\n* Leverage AI-assisted development tools such as Cursor, Claude, or equivalent tools to accelerate automation development, test planning, debugging, and failure analysis\n* Effectively communicate testing progress, automation coverage, test results, and identified quality risks to relevant stakeholders\n  \n\n  \n\n**Minimum Qualifications**\n\n  \n  \n\n* 3+ years of experience in software quality assurance, with hands-on experience in system or integration test automation\n* Proficiency in C# and .NET, with experience developing and maintaining automated tests\n* Hands-on experience with test automation frameworks such as N"
   }
 ]
