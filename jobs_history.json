@@ -1,5 +1,27 @@
 [
   {
+    "id": "rss_50903b79caee49c0",
+    "title": "Get Gmail features for your other email accounts",
+    "company": "Google Help",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-20T20:02:28.427277+00:00",
+    "apply_url": "https://support.google.com/mail/answer/6304825?hl=en&co=GENIE.Platform%3DDesktop"
+  },
+  {
+    "id": "js_indeed_0d42e02e063d0db5",
+    "title": "Associate AI Engineer",
+    "company": "Cornerstone OnDemand",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-20T20:02:27.334829+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=862c220bca9706ea"
+  },
+  {
     "id": "tg_4473d970fd3f9ea3",
     "title": "Firstsource Freshers Walkin | Customer Support Associate (Non Voice Support) @ Chennai",
     "company": "Off-Campus / Telegram",
