@@ -1,5 +1,29 @@
 [
   {
+    "id": "rss_b1076be36e78901a",
+    "title": "Software Engineer at Infor — Hyderabad, Telangana, India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-30T00:02:52.011512+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2LWthQlZnck4taDNvN20wQWRRUjlFWEp4eUxuYmc5SXZ4azNhVFlGSy0xYmF6S0h1cjVrcURTZjZERXpCdEx4RnpsT1QxZnVPeURYbEVJUVF3STd5Y0FVSXpZQ0JRUENlN1ZQNTRpbFJvSEw5cDl2XzMtRQ?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFB2LWthQlZnck4taDNvN20wQWRRUjlFWEp4eUxuYmc5SXZ4azNhVFlGSy0xYmF6S0h1cjVrcURTZjZERXpCdEx4RnpsT1QxZnVPeURYbEVJUVF3STd5Y0FVSXpZQ0JRUENlN1ZQNTRpbFJvSEw5cDl2XzMtRQ?oc=5\" target=\"_blank\">Software Engineer at Infor — Hyderabad, Telangana, India | LinkedIn Jobs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
+  },
+  {
+    "id": "js_indeed_538e5cedcb26624d",
+    "title": "Agentic AI Engineer",
+    "company": "Infosys",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-30T00:02:51.182101+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=207011a29f9b5d21",
+    "description": "**Job Description:**\n--------------------\n\n  \n\n* We are seeking an experienced Generative AI and Agentic AI Engineer to design develop and deploy enterprise scale AI solutions leveraging LLMs RAG architectures autonomous agents multi agent systems and cloud native AI platforms\n* The ideal candidate will have strong experience in AI ML NLP Python Azure OpenAI LangChain LangGraph and production grade AI solution development\n* Skills such as MCP agent orchestration observability guardrails and governance are highly desirable\n\n  \n\n**Key Responsibilities:**\n-------------------------\n\n  \n\n* Design and develop Generative AI applications using LLMs such as GPT Claude Llama and Gemini\n* Build Agentic AI solutions with autonomous agents multi agent workflows and tool integrations\n* Develop RAG pipelines using vector databases and enterprise knowledge sources\n* Implement AI orchestration frameworks such as LangChain LangGraph CrewAI AutoGen or equivalent\n* Build AI applications on Azure OpenAI and Azure AI services\n* Design agent communication protocols MCP integrations and enterprise tool connectivity\n* Implement guardrails observability monitoring validation and governance mechanisms for AI systems\n* Optimize prompts context engineering token utilization and model performance\n* Collaborate with stakeholders to translate business requirements into scalable AI solutions\n* Mentor junior engineers and drive AI best practices across delivery teams\n\n  \n\n**Technical Requirements:**\n---------------------------\n\n  \n\n* 6 years of hands on experience in Generative AI and LLM based application development along with ML experience\n* Strong programming skills in Python\n* Experience with\n* Azure OpenAI Service\n* LangChain LangGraph\n* RAG architectures\n* Vector Databases FAISS Pinecone ChromaDB Azure AI Search\n* Prompt Engineering\n* LLM Evaluation and Fine tuning\n* REST APIs and FastAPI\n* Agentic AI frameworks MCP A2A communication workflow orchestration and enterprise AI patterns\n\n  \n\n**Additional Responsibilities:**\n--------------------------------\n\n  \n\n* Preferred Skills\n* Azure AI Foundry Azure ML\n* Databricks for GenAI workloads\n* Multi agent collaboration frameworks\n* AI Security Responsible AI and Governance\n* Kubernetes Docker CI CD\n* Knowledge Graphs and Advanced RAG\n* Experience with observability tools and evaluation frameworks\n* Nice to Have Project Experience\n* Enterprise Copilot solutions\n* AI powered Customer Support Agents\n* Document Intelligence and Knowledge Assistants\n* Autonomous Workflow Agents\n* Multi Agent Decision Systems\n\n  \n\n**Preferred Skills:**\n---------------------\n\nTechnology->AI-Data science->AI-Data science,Technology->AI-Generative AI->Generative AI - Basic,Technology->Cloud Data Platforms->Azure Analytics Services->Azure Databricks"
+  },
+  {
     "id": "rss_8731a75c45ef9df0",
     "title": "Associate Software Engineer",
     "company": "genmills.wd1.myworkdayjobs.com",
@@ -17110,17 +17134,5 @@
     "discovered_at": "2026-12-20T01:02:42.241999+00:00",
     "apply_url": "https://in.indeed.com/viewjob?jk=015774c25e7b768c",
     "description": "**JOB DESCRIPTION**  \n  \n  \n\nWe have an exciting and rewarding opportunity for you to take your software engineering career to the next level.\n  \n  \nAs a Software Engineer III at JPMorganChase within the Employee Platforms, you serve as a seasoned member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. You are responsible for carrying out critical technology solutions across multiple technical areas within various business functions in support of the firm's business objectives.\n  \n  \n**Job responsibilities**\n\n* Executes software solutions, design, development, and technical troubleshooting with ability to think beyond routine or conventional approaches to build solutions or breakdown technical problems\n* Creates secure and high-quality production code and maintains algorithms that run synchronously with appropriate systems\n* Leverages enterprise-authorized AI coding assist tools within the work environment to improve code quality, delivery speed, and productivity across complex deliverables (e.g., code generation/refactoring, unit test creation, documentation), while validating outputs through peer review, automated testing, and secure coding standards; contributes learnings and reusable patterns to improve broader team effectiveness.\n* Applies knowledge of tools within the Software Development Life Cycle toolchain, including enterprise-authorized AI-assisted development and automation capabilities, to improve the value realized by automation.\n* Produces architecture and design artifacts for complex applications while being accountable for ensuring design constraints are met by software code development\n* Gathers, analyzes, synthesizes, and develops visualizations and reporting from large, diverse data sets in service of continuous improvement of software applications and systems\n* Proactively identifies hidden problems and patterns in data and uses these insights to drive improvements to coding hygiene and system architecture\n\n**Required qualifications, capabilities, and skills**\n\n* Formal training or certification on software engineering concepts and 3+ years applied experience\n* Hands-on practical experience in system design, application development, testing, and operational stability\n* Experience in developing, debugging, and maintaining code in a large corporate environment with one or more modern programming languages and database querying languages\n* Hands-on experience using enterprise-authorized AI-assisted software development tools within the work environment (e.g., for coding, test creation, troubleshooting, or documentation) with demonstrated ability to critically evaluate, validate, and refine AI-generated outputs for correctness, performance, and security.\n* Solid experience, Java, J2EE, AWS skills is required.\n* Understanding of responsible AI use in engineering workflows, including data sensitivity considerations, secure handling of inputs/outputs, and adhere"
-  },
-  {
-    "id": "rss_c61c968010a7cb52",
-    "title": "Forward Deployed Engineer at Recrew AI — Bengaluru, Karnataka, India | LinkedIn Jobs",
-    "company": "LinkedIn India",
-    "location": "India",
-    "source": "LinkedIn (Public)",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-20T00:02:17.460550+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMkExQmZ5eWQ0U1R1cjR1b1N3ZFJQQUNFYTIzdTE0RDZyNE5tbnluaWtXdUVoejEyeXAxbWVZTG56cWNWLUZlZnFZR0NVM3FVcXcxQllLY2FrcDRaMzU3ZDlfVmRJVTFUb2F0MTFvSXFSZjJMZTNQYngydDBRQXlQMHRGLU5XeFpmbGtr?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMkExQmZ5eWQ0U1R1cjR1b1N3ZFJQQUNFYTIzdTE0RDZyNE5tbnluaWtXdUVoejEyeXAxbWVZTG56cWNWLUZlZnFZR0NVM3FVcXcxQllLY2FrcDRaMzU3ZDlfVmRJVTFUb2F0MTFvSXFSZjJMZTNQYngydDBRQXlQMHRGLU5XeFpmbGtr?oc=5\" target=\"_blank\">Forward Deployed Engineer at Recrew AI — Bengaluru, Karnataka, India | LinkedIn Jobs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
   }
 ]
