@@ -1,5 +1,29 @@
 [
   {
+    "id": "js_indeed_31b49ca9b5a14208",
+    "title": "Software Engineer Intern",
+    "company": "Wayfair",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-30T20:02:21.791614+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=453e582d03516750",
+    "description": "**Who We Are:** Wayfair operates the largest custom e-commerce large parcel network in the\n  \n  \nUnited States, managing approximately 1.6 million square meters of logistics space. Operating\n  \n  \nthis network requires flexible, reliable, and resilient systems capable of solving large-scale\n  \n  \noperational and consumer challenges.\n  \n  \nWe are transforming how e-commerce operates by adopting an AI-First approach across our\n  \n  \nentire ecosystem. We develop applications, web services, and data systems that leverage\n  \n  \nGenerative AI and machine learning to redefine the customer experience—driving intelligent\n  \n  \ndiscovery, hyper-personalized shopping journeys, and seamless interactions for millions of daily\n  \n  \nvisitors. From AI-driven search and recommendations to embedding GenAI across the complete\n  \n  \nSoftware Development Life Cycle (SDLC), our engineering teams build scalable, future-ready\n  \n  \nsolutions that directly impact our business, suppliers, and global customer base.\n  \n  \nWe are looking for talented interns to join teams across Search & Recommendations Tech,\n  \n  \nStorefront Tech, Supply Chain Retail Tech, Marketing Technology, ML Platforms and\n  \n  \nInfrastructure, Global Supplier Tech as a Software Engineer - Intern.\n  \n  \n**Eligibility & Qualifications:**  \n\n* Currently enrolled in the 7th semester of a full-time B.E./B.Tech program in Computer\n\nScience and available for internship during their 8th semester.\n  \n  \n\n* Strong academic track record with a passion for emerging technologies, artificial\n\nintelligence, and software engineering.\n  \n  \n\n* Exposure to or experience with Object-Oriented Programming (OOP) concepts and\n\nlanguages (e.g., Python, Java, C++).\n  \n  \n\n* Familiarity with full-stack, mobile, or cloud development, as well as web technologies\n\n(SQL, JavaScript, HTML/CSS, Python).\n  \n  \n\n* Enthusiasm for leveraging GenAI tools i.e. building high-quality software by\n\nintegrating AI-assisted tools and GenAI workflows throughout the entire development\n  \n  \nlifecycle—from design and code generation to automated testing and deployment.\n  \n  \n\n* Strong autonomy, problem-solving ability, ownership mindset, and excellent\n\ncommunication skills."
+  },
+  {
+    "id": "js_indeed_a9e718c3687738e7",
+    "title": "Java Spring Boot Developer",
+    "company": "Gritsys Technologies",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 76,
+    "posted_at": "",
+    "discovered_at": "2026-12-30T20:02:20.819187+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=58bb8527b4d4247c",
+    "description": "**S.N**\n\n**Question**\n\nDescription\n\n1\n\nPosition Vacant\n\n**Team - Java Spring boot Developer**\n\n2\n\nOrganization Name\n\n**Gritsys Technologies Private Limited**\n\n3\n\nCompany Profile\n\nGritsys is a new generation information technology services & solutions firm driven to create business value for our customers through the innovative integration of advanced technologies. Clients worldwide benefit from our agile approach toward implementing and sustaining global technology solutions.\n\nThe company was founded by a team of enthusiastic IT and business specialists who wanted to overcome the routine and create a company that would act in the market not only for technology success but for the business value creation and value\n\naddition. Thus, the mission of the company was defined – to contribute to forward looking transformation of the society through software development.\n\n4\n\nJob Description/Responsibilities\n\n· Design, develop, and maintain backend applications using Java and Spring Boot.\n\n· Develop and integrate RESTful APIs.\n\n· Build and maintain microservices-based applications.\n\n· Write efficient queries, design schemas, and manage data persistence using Spring Data JPA/Hibernate\n\n· Write clean, reusable, and optimized code.\n\n· Collaborate with frontend developers, QA engineers, and other team members\n\n· Implement authentication/authorization (Spring Security, OAuth2, JWT) and optimize application performance, caching, and memory usage.\n\n· Participate in code reviews, troubleshoot production issues, and collaborate with DevOps teams on CI/CD pipelines, containerization (Docker), and cloud deployments\n\n5\n\nDesired Profile of the Candidate\n\nRequired Skills:\n\n· [3+] years of hands-on experience in backend development using **Java (17+)** and the **Spring Ecosystem** (Spring Boot, Spring MVC, Spring Data JPA, Spring Security).\n\n· Strong understanding of **RESTful API design**, microservices architecture, and OOP/SOLID principles.\n\n· Proficiency with SQL and experience working with relational databases such as PostgreSQL, MySQL, or Oracle.\n\n· Familiarity with build tools (**Maven** or **Gradle**) and version control (**Git**).\n\n· Experience writing automated tests with **JUnit** and **Mockito**.\n\n· Solid debugging, problem-solving, and communication skills.\n\n6\n\nMinimum exp:\n\nMaximum exp:\n\n2 – 4 Years\n\n8\n\nCompensation Offered\n\nBased on the experience and skills\n\n9\n\nLocation/s\n\nChennai\n\n10\n\nLevel of Job\n\nJava Spring boot Developer\n\n11\n\nUG Qualification\n\nAny\n\n12\n\nPG Qualification\n\nAny\n\n13\n\nIndustry Type\n\nSoftware product development and business consulting\n\n14\n\nContact information e-mail\n\ninfo@Gritsys.com\n\nPay: ₹25,000.00 - ₹60,000.00 per month\n\nWork Location: In person"
+  },
+  {
     "id": "tg_7e254bbe1322ec06",
     "title": "6 - 12 Lakhs is the entry salary for a fresher Data Scientist with AI & DS skills!",
     "company": "6",
@@ -17508,42 +17532,6 @@
     "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPUW9mdEY4Ym82a2ZtOWxQYW9TVzEzV3RTdGItT1pRekpMSnBlZEFTM1Z3RVFpVHVuZ2JVN1U4RHQ0Yzlvb3FHVW92YWNNNnBKeEY4dE1vRENXOC1KcVoxWWZwSnZCNGM4dU9oZmhlVjhTXzUtZTNGOG1mbTBWb1RxdTU5MHVLZw?oc=5\" target=\"_blank\">ML Ops Engineer (Core ML + MLOps)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">fractal.wd1.myworkdayjobs.com</font>"
   },
   {
-    "id": "tg_4473d970fd3f9ea3",
-    "title": "Firstsource Freshers Walkin | Customer Support Associate (Non Voice Support) @ Chennai",
-    "company": "Off-Campus / Telegram",
-    "location": "India",
-    "source": "Telegram (@freshersjobs24)",
-    "match_score": 87,
-    "posted_at": "2026-12-20T19:51:12+00:00",
-    "discovered_at": "2026-12-20T21:02:28.283903+00:00",
-    "apply_url": "https://www.naukri.com/job-listings-mega-walk-in-drive-freshers-non-voice-support-chennai-location-firstsource-chennai-0-to-0-years-181226014925",
-    "description": "Firstsource Freshers Walkin | Customer Support Associate (Non Voice Support) | Chennai freshersjobs24 December 20, 2026 Firstsource Freshers Walkin | Customer Support Associate (Non Voice Support) | Chennai 2026-12-20T19:48:16+00:00 BPO Jobs , Chennai , Freshers Jobs , Freshers Walkins , Jobs in Chennai , Walkins in Chennai Join Our WhatsApp Channel Latest Off Campus Drives Across India : December 2026 Company Location Position Apply Link Today Walkins Across India Multiple Positions Check Here Top MNCs Across India Internships Apply Here Cognizant Across India Service Desk - 2024/2025/2026 Batch Apply Here Amazon Across India Multiple Positions Apply Here Accenture Across India Multiple Positions Apply Here Wipro Across India Multiple Positions Apply Here Cognizant Across India Multiple Positions Apply Here Genpact Across India Multiple Positions Apply Here Firstsource Freshers Walkin Drive in Chennai For Customer Support Associate (Non Voice Support) On 21st to 29th December 2026. Graduates are eligible for this walkin drive. More details regarding Firstsource Chennai Freshers Walkin Drive is given below. Company Name: Firstsource Job Location: Chennai Job Type: Walkin Job Industry: ITES/BPO Job Position: Customer Support Associate (Non Voice Support) No.of Openings: 100 Experience: Freshers Salary: Rs. 2,00,000 – 2,50,000/- per annum Qualification: Graduation Job Description: Greetings from Firstsource! We are hiring candidates for the position of Customer Support Associate (CSA) for our International Non-Voice Process at Navalur, Chennai. Work Mode: Work From Office. Shift: Night/Rotational Shifts. Work Location: Navalur, Chennai. Eligibility Criteria: Any Graduates can Walkin Max 1 arrear can be considered Must be flexible to work in night/rotational shifts. Required Skills: Good communication skills. Good listening and comprehension skills. Good typing speed and accuracy. Important Note: Mention reference name “ Madhu ” at the top of your resume. Attend the interview directly during the walk-in timings. Feel free to refer your eligible friends. Walkin Date: 21st to 29th December 2026 (Monday to Saturday) Join Our Official Telegram Channel Walkin Time: 10.00 AM to 1.00 PM Walkin Venue & More Details: Check Here More Walkins: Check Here Non Voice Jobs: Check Here Chennai Jobs: Check Here Latest Freshers/Exp Jobs Across India : December 2026 Category Jobs Location Pan India - Ahmedabad - AndhraPradesh - Bangalore - Chennai - Coimbatore - Delhi - Gurgaon - Hyderabad - Kolkata - Mumbai - Noida - Pune Batch 2027 - 2026 - 2025 - 2024 - 2023 - 2022 - 2021 Education 12th - Diploma - Graduation - PG - BE - BTech - ME - MTech - BCA - MCA - BSc - MSc - BCom - MCom - BBA - BBM - MBA - BA - MA Job Type Walkins - IT Jobs - BPO Jobs - Internships - Java Jobs -"
-  },
-  {
-    "id": "tg_50c65a88e24720cd",
-    "title": "Hexaware Technologies Walkin | Non Voice Process Executive @ Chennai",
-    "company": "Off-Campus / Telegram",
-    "location": "India",
-    "source": "Telegram (@freshersjobs24)",
-    "match_score": 47,
-    "posted_at": "2026-12-20T19:33:35+00:00",
-    "discovered_at": "2026-12-20T21:02:27.422514+00:00",
-    "apply_url": "https://www.naukri.com/job-listings-non-voice-support-executive-hexaware-technologies-chennai-0-to-4-years-171226036620",
-    "description": "Hexaware Technologies Walkin | Non Voice Process Executive | Chennai freshersjobs24 December 20, 2026 Hexaware Technologies Walkin | Non Voice Process Executive | Chennai 2026-12-20T19:32:14+00:00 BPO Jobs , Chennai , Freshers Jobs , Freshers Walkins , Jobs in Chennai , Walkins in Chennai Join Our WhatsApp Channel Latest Off Campus Drives Across India : December 2026 Company Location Position Apply Link Today Walkins Across India Multiple Positions Check Here Top MNCs Across India Internships Apply Here Cognizant Across India Service Desk - 2024/2025/2026 Batch Apply Here Amazon Across India Multiple Positions Apply Here Accenture Across India Multiple Positions Apply Here Wipro Across India Multiple Positions Apply Here Cognizant Across India Multiple Positions Apply Here Genpact Across India Multiple Positions Apply Here Hexaware Technologies Frehsers and Experienced Walkin Drive in Chennai For Non Voice Process Executive On 21st to 24th December 2026. Any Graduates are eligible for this walkin drive. More details regarding Hexaware Technologies Chennai Walkin Drive is given below. Company Name: Hexaware Technologies Job Location: Chennai Job Type: Walkin Job Position: Non Voice Process Executive No.of Openings: 25 Experience: Freshers/0 to 4 years Qualification: Any Graduation Job Description: Hexaware Technologies Walkin Drive For Non Voice process Executive . Designation: Non voice process (Executive & Sr Executive). Work Mode: Work From Office. Notice Period: Immediate Joiners. Work Location: Chennai. Eligibility Criteria: Freshers to 4 years of Experience in Non-Voice Process. Candidate should be BPO Non Voice, Chat & Email Support. Languages Known: English ( Mandatory ). Only Immediate joiners. Should be able to communicate clearly, both written and in speech. Should be comfortable working for 6 days with 1 day rotational offs. Rounds of Interviews: HR round. Operations round. Technical Assessment. Client Interview. Note: Mention “ JACOB ” in top of your resume for reference. Walkin Date: 21st to 24th December 2026 Walkin Time: 10.30 AM to 1.30 PM Join Our Official Telegram Channel Walkin Venue & More Details: Check Here More Walkins: Check Here Non Voice Jobs: Check Here Chennai Jobs: Check Here Latest Freshers/Exp Jobs Across India : December 2026 Category Jobs Location Pan India - Ahmedabad - AndhraPradesh - Bangalore - Chennai - Coimbatore - Delhi - Gurgaon - Hyderabad - Kolkata - Mumbai - Noida - Pune Batch 2027 - 2026 - 2025 - 2024 - 2023 - 2022 - 2021 Education 12th - Diploma - Graduation - PG - BE - BTech - ME - MTech - BCA - MCA - BSc - MSc - BCom - MCom - BBA - BBM - MBA - BA - MA Job Type Walkins - IT Jobs - BPO Jobs - Internships - Java Jobs - Testing Jobs - Exp Jobs 2026 Passouts Jobs , Any Graduates Jobs , BPO Jobs in Chennai , "
-  },
-  {
-    "id": "tg_e1960df743eaf982",
-    "title": "Sagility Walkin | Customer Support Executive @ Bangalore",
-    "company": "Off-Campus / Telegram",
-    "location": "India",
-    "source": "Telegram (@freshersjobs24)",
-    "match_score": 55,
-    "posted_at": "2026-12-20T19:11:19+00:00",
-    "discovered_at": "2026-12-20T21:02:26.565191+00:00",
-    "apply_url": "https://www.naukri.com/job-listings-customer-support-executive-sagility-bengaluru-0-to-1-years-031226032493",
-    "description": "Sagility Walkin | Customer Support Executive (0-1 year) | Bangalore freshersjobs24 December 20, 2026 Sagility Walkin | Customer Support Executive (0-1 year) | Bangalore 2026-12-20T18:37:56+00:00 Bangalore , BPO Jobs , Freshers Jobs , Freshers Walkins , Jobs in Bangalore , Walkins in Bangalore Join Our WhatsApp Channel Latest Off Campus Drives Across India : December 2026 Company Location Position Apply Link Today Walkins Across India Multiple Positions Check Here Top MNCs Across India Internships Apply Here Cognizant Across India Service Desk - 2024/2025/2026 Batch Apply Here Amazon Across India Multiple Positions Apply Here Accenture Across India Multiple Positions Apply Here Wipro Across India Multiple Positions Apply Here Cognizant Across India Multiple Positions Apply Here Genpact Across India Multiple Positions Apply Here Sagility Walkin Drive in Bangalore For Customer Support Executive On 21st to 31st December 2026. 12th, Diploma, Graduates are eligible for this walkin drive. More details regarding Sagility Bangalore Walkin Drive is given below. Company Name: Sagility Job Location: Bangalore Job Type: Walkin Job Category: BPO Job Position: Customer Support Executive No.of Openings: 1000 Experience: 0 to 1 year Salary: Rs. 3,25,000 – 3,50,000/- per annum Qualification: 10+2, Diploma (10+3), Graduation Job Description: Sagility Walkin Drive For Customer Support Executive. Are you looking for a stable career in the healthcare insurance industry with excellent growth opportunities? We are hiring Customer Support Associates for a leading global organization. Work Location: Bangalore (Bommanahalli). Job Summary: As a Customer Support Associate, you will be responsible for handling insurance claims and supporting customers while ensuring high-quality service standards. Eligibility Criteria: 10+2, Diploma (10+3), or Any Graduate can apply. Comfortable working in US Night Shifts and Rotational Shifts. Maximum Age Limit: 27 Years. Engineering and Post graduates are not eligible . Key Responsibilities: Process insurance claims as per company guidelines. Handle customer calls professionally and efficiently. Review and investigate claim-related information. Follow established policies and procedures while making decisions. Meet productivity, quality, and service level targets. Work collaboratively with team members and supervisors. Maintain excellent attendance and punctuality. Continuously learn and develop process-related knowledge. Perks & Benefits: Two-Way Cab Facility 5-Day Work Week Saturday – Sunday Fixed Offs Attractive Incentives & Performance Rewards Night Shift Allowance Medical Insurance & Life Insurance Modern 5-Star Rated Infrastructure Excellent Learning & Career Growth Opportunities Why Join Us? Non-Sales Role. Professional Work Environment."
-  },
-  {
     "id": "rss_54963fca7842bf4a",
     "title": "Technology Analyst Trainee (Apprentice)",
     "company": "fiserv.wd5.myworkdayjobs.com",
@@ -17568,18 +17556,6 @@
     "description": "<a href=\"https://news.google.com/rss/articles/CBMipgJBVV95cUxPS1U1SGJlQU9ndnRZMDNiSDJTQnhFdjVBLUFMbGpmX0FBa0VsMnhjNjU2NmhXUmNEdncxWGYtUXduaFRyVUZQMWRhYjAxRXpLQU5BdEhTcnRPMHRhYTJtZUpKNWtaOU9QRW9GUm5QV1pUNjB3cmhWOU1VQnU3UTlZR1Q3SmZmSVFUbHNlQ1g0cm5Pd2RDQVNfZEhSOUdZQzNqTXIyMEtkUFBwMEhvcllmRzI1ejFOMGNZQzRSZzhpM3c3cGVPY3puTmVRRUM0SWtLTFprcC03ZnF0Z3AxT1dwb0RyajYyc180TWFJbHZPbVoyTDVRcFB4M2pLbk1PRm9SenJlOGduNG1hVnhlZUxGcTVlZUFzNlpDaHZUeG5XUnRZT2l0Q0E?oc=5\" target=\"_blank\">Associate, R&amp;D Lab Operations Equipment Management</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">amgen.wd1.myworkdayjobs.com</font>"
   },
   {
-    "id": "tg_40d27c3b5f9a033f",
-    "title": "Firstsource Freshers Walkin | Customer Support Associate (Non Voice Support) @ Chennai",
-    "company": "Off-Campus / Telegram",
-    "location": "India",
-    "source": "Telegram (@freshersjobs24)",
-    "match_score": 55,
-    "posted_at": "2026-12-20T19:51:12+00:00",
-    "discovered_at": "2026-12-20T20:02:32.782110+00:00",
-    "apply_url": "https://freshersjobs24.com/firstsource-freshers-walkin-customer-support-associate-non-voice-support-chennai/",
-    "description": "Firstsource Freshers Walkin | Customer Support Associate (Non Voice Support) @ Chennai\nQualification:\nGraduation\nWalkin Date:\n21st to 29th December 2026 (Monday to Saturday)\nWalkin Time:\n10.00 AM to 1.00 PM\nMore Details:\nhttps://tinyurl.com/3anfhkc9\n👈"
-  },
-  {
     "id": "rss_50903b79caee49c0",
     "title": "Get Gmail features for your other email accounts",
     "company": "Google Help",
@@ -17602,65 +17578,5 @@
     "discovered_at": "2026-12-20T20:02:27.334829+00:00",
     "apply_url": "https://in.indeed.com/viewjob?jk=862c220bca9706ea",
     "description": "**We're looking for a**\n\n**Associate AI Engineer**\n=========================\n\n**This role is** **Office Based, Hyderabad Office**\n\n**Associate AI Engineer**  \n**Cornerstone | WorkforceOS | Hyderabad, India**\n\n**About Cornerstone:**\n\nCornerstone is building the future of work through intelligent, AI-powered workforce solutions. Our vision is to transform traditional Human Capital Management (HCM) into an intelligent, connected platform that enables organizations to manage their workforce by intent rather than navigation.\n  \nWorkforceOS is our next-generation, AI-native HCM platform. It brings together workforce data, organizational intelligence, and autonomous AI agents to help leaders understand their workforce, identify opportunities, make better decisions, and take action.\n  \nWe are looking for exceptional engineering talent to build this platform.\n\n**In this role, you will...**\n\n* Build and test platform features – implement production-grade AI features leveraging LLMs, foundation models and emerging AI technologies.\n* Build agentic system features, multi-agent orchestration, contextual intelligence, and autonomous workflows.\n* Build autonomous AI agents capable of understanding business context, reasoning, planning and executing complex workforce-related tasks across domains such as Core HR, Talent Management, Recruiting, Compensation, and Workforce Planning.\n* Build integration of AI capabilities with WorkforceOS’s connected workforce data model and People Graph.\n* Build retrieval-augmented generation (RAG), semantic search, knowledge graphs, and contextual reasoning system features.\n* Write clean, modular, well-documented Java/Go/Node.js/React.js code.\n* Build reusable frameworks, SDKs, APIs and services for AI-powered product development.\n* Support and contribute to debugging and root cause investigations to maintain high bar on operational excellence.\n\n**You've got what it takes if you have…**\n\n* Bachelor’s degree in Computer Science, AI, Data Science, or a related field.\n* 0-2 years of software engineering experience using Java/Go/Node.js, React.js.\n* Strong problem-solving skills and attention to detail.\n* Basic understanding of REST/gRPC API and OOP design patterns.\n* Basic understanding and hands on experience using Generative AI, LLMs, prompt design (academic projects or internships count).\n* Strong communication skills and willingness to learn in a collaborative environment.\n\n#LI-Onsite\n\n**Our Culture:**\n\nSpark Greatness. Shatter Boundaries. Share Success. Are you ready? Because here, right now – is where the future of work is happening. Where curious disruptors and change innovators like you are helping communities and customers enable everyone – anywhere – to learn, grow and advance. To be better tomorrow than they are today.\n\n**Who We Are:**\n\nAt Cornerstone, we believe in AI that works in the service of people, amplifying their judgment to drive high-performing, future-ready organizations forward. Cornerstone Workforce AI™, the i"
-  },
-  {
-    "id": "rss_fe6f9a2742c4dfdf",
-    "title": "Associate, WFM Real Time Management",
-    "company": "cnx.wd1.myworkdayjobs.com",
-    "location": "India",
-    "source": "Workday",
-    "match_score": 55,
-    "posted_at": "",
-    "discovered_at": "2026-12-20T19:06:20.110550+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRjhOSG1sWXRFN1J6WVkzUG9qdGVKR1E3RkpBNXpmanVVeG93c0lNM3BOaFg2OFZoQ1NxSm1oa2JnWndxbXU1eW0wM2g2ajY0ekxzVEJ1SjJtbDBRdEVUWWg2MUlpejVDS1pDYmVHT1FqVkQ4SnJucTNELXhvS2xoQV8zX200LVkzbmtpUm1POE92U2ZBQ0E0V3dvaVpEVWJZMElv?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQRjhOSG1sWXRFN1J6WVkzUG9qdGVKR1E3RkpBNXpmanVVeG93c0lNM3BOaFg2OFZoQ1NxSm1oa2JnWndxbXU1eW0wM2g2ajY0ekxzVEJ1SjJtbDBRdEVUWWg2MUlpejVDS1pDYmVHT1FqVkQ4SnJucTNELXhvS2xoQV8zX200LVkzbmtpUm1POE92U2ZBQ0E0V3dvaVpEVWJZMElv?oc=5\" target=\"_blank\">Associate, WFM Real Time Management</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">cnx.wd1.myworkdayjobs.com</font>"
-  },
-  {
-    "id": "rss_213b35afc765ca0c",
-    "title": "Forward Deployed Engineer (FDE) – Google Cloud - Gemini AI",
-    "company": "LinkedIn India",
-    "location": "India",
-    "source": "LinkedIn (Public)",
-    "match_score": 45,
-    "posted_at": "",
-    "discovered_at": "2026-12-20T19:06:19.167892+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGM0WmtndGg5WVRoOGhJVVJtUjJxa2R4QWptVnF4TWItWmZFaFZnZEhITmFYNWRIS3ZnZjZmSlR3LWdsWkJWakVXM3gwU0xndlFUNUdjajJ6MzdiZUp2eHJCUWdxNXpjdS14eW4xbktaTG9rZ3RYaUZPaWpmVnZlZEZLMFUycDlYX3hXNjdMTTFiY3Qwak41c3Niel9janM2WTVnZkh1T215LUZMTjI4V0xiWk9XQzZ2YTRMeDJUVQ?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGM0WmtndGg5WVRoOGhJVVJtUjJxa2R4QWptVnF4TWItWmZFaFZnZEhITmFYNWRIS3ZnZjZmSlR3LWdsWkJWakVXM3gwU0xndlFUNUdjajJ6MzdiZUp2eHJCUWdxNXpjdS14eW4xbktaTG9rZ3RYaUZPaWpmVnZlZEZLMFUycDlYX3hXNjdMTTFiY3Qwak41c3Niel9janM2WTVnZkh1T215LUZMTjI4V0xiWk9XQzZ2YTRMeDJUVQ?oc=5\" target=\"_blank\">Forward Deployed Engineer (FDE) – Google Cloud - Gemini AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
-  },
-  {
-    "id": "rss_d528c47ffe88697b",
-    "title": "Data Analyst at MedTourEasy Surat — India | LinkedIn Jobs",
-    "company": "LinkedIn India",
-    "location": "India",
-    "source": "LinkedIn (Public)",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-20T19:06:18.217337+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmxuQ1pLRFF5YTNKTDdaREdPRHlvX0oxV3hGVmlycXdscW5uWFNMaXlXMUlQeUNJTUkwM3JaYWh6eUtqWXl5b2twdU1UeHY4SjA4eEIyaXlsX3dya2lpNllzaXRfbF9SbFVCWVZQYUFPSjQtbm9TQXpWanFjQWQ0NEpWaFU?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmxuQ1pLRFF5YTNKTDdaREdPRHlvX0oxV3hGVmlycXdscW5uWFNMaXlXMUlQeUNJTUkwM3JaYWh6eUtqWXl5b2twdU1UeHY4SjA4eEIyaXlsX3dya2lpNllzaXRfbF9SbFVCWVZQYUFPSjQtbm9TQXpWanFjQWQ0NEpWaFU?oc=5\" target=\"_blank\">Data Analyst at MedTourEasy Surat — India | LinkedIn Jobs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
-  },
-  {
-    "id": "rss_659367f33f2ecdfd",
-    "title": "Backend Developer Intern at Onified.ai — Gurugram, Haryana, India | LinkedIn Jobs",
-    "company": "LinkedIn India",
-    "location": "India",
-    "source": "LinkedIn (Public)",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-20T19:06:17.229784+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOazdVR00xRllCZmJzSEM5eFgyTDZ3bWdZQWJmczJCRV9FOENUa292ZHc0SmdCTURJWFJPeVNaOXVMLTR5YXZTUy1pS2lkTmR5Q2RpYjg2b1NvdnJRSW5WZkc4UHdEUW5vSXF5d2RuczBFc2JvR2V2RktSbmdNRkJwZTlUSG1SLTRMRFpF?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOazdVR00xRllCZmJzSEM5eFgyTDZ3bWdZQWJmczJCRV9FOENUa292ZHc0SmdCTURJWFJPeVNaOXVMLTR5YXZTUy1pS2lkTmR5Q2RpYjg2b1NvdnJRSW5WZkc4UHdEUW5vSXF5d2RuczBFc2JvR2V2RktSbmdNRkJwZTlUSG1SLTRMRFpF?oc=5\" target=\"_blank\">Backend Developer Intern at Onified.ai — Gurugram, Haryana, India | LinkedIn Jobs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
-  },
-  {
-    "id": "rss_2adf813ce8b726f9",
-    "title": "Data Engineer (1 - 2 years of experience in Java / Python / Go, Kafka, Flink, Hadoop)",
-    "company": "visa.wd5.myworkdayjobs.com",
-    "location": "India",
-    "source": "Workday",
-    "match_score": 62,
-    "posted_at": "",
-    "discovered_at": "2026-12-20T19:02:24.002926+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbXp5V25pNXdLQkpyMXU0dVBZb2hyZlZENFhTa1E1SDlITVBYTDdaU3ppTlpoSmNZX3J5dmNSOFBPYlhSbkFYV182bzlFYkozdEdiUEF2X3ptRXVvdDJVc1lEeHl0UGw5Z3A0SjVIWUpXRWdOMFNSM3g1MTVhd1htMGtEenl1aldKelBKZmN0THFqM0tQQ2JmZ1FtQmMxcmU5VFAtZTFvbHRFSmRUYm92TFFWTDd4QnJJSzJMY2NUUGp1MDZBcV91MjZXbFEwOGRDdUxpU2tIN2VTb1FnTmQ4?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbXp5V25pNXdLQkpyMXU0dVBZb2hyZlZENFhTa1E1SDlITVBYTDdaU3ppTlpoSmNZX3J5dmNSOFBPYlhSbkFYV182bzlFYkozdEdiUEF2X3ptRXVvdDJVc1lEeHl0UGw5Z3A0SjVIWUpXRWdOMFNSM3g1MTVhd1htMGtEenl1aldKelBKZmN0THFqM0tQQ2JmZ1FtQmMxcmU5VFAtZTFvbHRFSmRUYm92TFFWTDd4QnJJSzJMY2NUUGp1MDZBcV91MjZXbFEwOGRDdUxpU2tIN2VTb1FnTmQ4?oc=5\" target=\"_blank\">Data Engineer (1 - 2 years of experience in Java / Python / Go, Kafka, Flink, Hadoop)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">visa.wd5.myworkdayjobs.com</font>"
   }
 ]
