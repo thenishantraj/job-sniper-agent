@@ -1,5 +1,71 @@
 [
   {
+    "id": "tg_a8a9966cbfe21bde",
+    "title": "Associate System Engineer",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@merademy)",
+    "match_score": 65,
+    "posted_at": "2026-12-20T02:01:57+00:00",
+    "discovered_at": "2026-12-20T03:02:14.431296+00:00",
+    "apply_url": "https://merademyjobs.com/index.php/2026/12/19/ibm-is-hiring-for-associate-system-engineer-apply-now-16/"
+  },
+  {
+    "id": "arbeitnow_remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+    "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+    "company": "ElevenLabs",
+    "location": "Remote",
+    "source": "Arbeitnow",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-20T02:02:17.883559+00:00",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255"
+  },
+  {
+    "id": "arbeitnow_remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+    "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+    "company": "ElevenLabs",
+    "location": "Remote",
+    "source": "Arbeitnow",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-20T02:02:17.007871+00:00",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615"
+  },
+  {
+    "id": "tg_4f7d4773bb32b3cc",
+    "title": "📢",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@Jobs_UPSC_SSC_Bank_PSU_Railway)",
+    "match_score": 40,
+    "posted_at": "2026-12-20T01:38:19+00:00",
+    "discovered_at": "2026-12-20T01:42:49.578227+00:00",
+    "apply_url": "https://govtjobsalert.in/12th-pass-govt-jobs/"
+  },
+  {
+    "id": "rss_61de25ad78a604fa",
+    "title": "Software Engineer at Remote Pajama Jobs — India | LinkedIn Jobs",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-20T01:02:43.092358+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS0kzYm1xSGlSS0VIZTVuME1fRVMwZkw2bjZzaDJlc2NCQV9tUmluMmZGRWM1VnJwbFNvVHpoX0VKckxJVnNiOHFQNXZiZEFmbUJUN3JnZ0RNNGZ3ZjdlQXRseGVMNzE0b05aZk9OTVFMYy1selpYZTRSekQ3V19ROS1td1NJZHBtSVdmRA?oc=5"
+  },
+  {
+    "id": "js_indeed_1c96a14ff3ef7fa8",
+    "title": "Software Engineer III ( Java, AWS, SQL)",
+    "company": "JPMorganChase",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 79,
+    "posted_at": "",
+    "discovered_at": "2026-12-20T01:02:42.241999+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=015774c25e7b768c"
+  },
+  {
     "id": "rss_c61c968010a7cb52",
     "title": "Forward Deployed Engineer at Recrew AI — Bengaluru, Karnataka, India | LinkedIn Jobs",
     "company": "LinkedIn India",
