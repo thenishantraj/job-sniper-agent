@@ -1,5 +1,115 @@
 [
   {
+    "id": "js_indeed_14e16d95d4601abe",
+    "title": "AI Engineer",
+    "company": "IBS Software Services",
+    "location": "KL, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:32.799665+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=006383c27b0e46c9"
+  },
+  {
+    "id": "js_indeed_cae476176aa47a1e",
+    "title": "AI Engineer",
+    "company": "Mercedes-Benz Group",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 76,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:31.793043+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=861201418ebb7895"
+  },
+  {
+    "id": "js_indeed_f2775d935487908a",
+    "title": "Intern - Software Developer",
+    "company": "Philips",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 93,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:30.827300+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=42cee2763870ca41"
+  },
+  {
+    "id": "js_indeed_b8361a6fe54197e7",
+    "title": "Software Engineer (Backend) - WWE Champions",
+    "company": "Scopely",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 62,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:29.812318+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=7c99b60b4a4f56f3"
+  },
+  {
+    "id": "js_indeed_c0ccef5aa425a5ec",
+    "title": "Junior .Net Developer",
+    "company": "Phone and computer depot",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 75,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:28.848081+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=50f28128276a8f42"
+  },
+  {
+    "id": "js_indeed_bc1ca2d2e3b1d75a",
+    "title": "Python Developer Intern",
+    "company": "Satyukt Analytics",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:27.684978+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=23162632c1600c29"
+  },
+  {
+    "id": "js_indeed_a2e7529bf2e471aa",
+    "title": "GET (Graduate Engineer Trainee)",
+    "company": "S.A.C Engine components Pvt. Ltd",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:26.689547+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=76ee2638f2b530f7"
+  },
+  {
+    "id": "js_indeed_5fa715cd9bad9107",
+    "title": "Graduate Apprentice Trainee - Manufacturing",
+    "company": "Mahindra & Mahindra Ltd",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:25.667192+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=b4dd372136b761c0"
+  },
+  {
+    "id": "js_indeed_8476740637c1c598",
+    "title": "Jr. Design Engineer (Fresher)",
+    "company": "Cadsys (India) Ltd",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:24.660445+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=484487c39b66f8e4"
+  },
+  {
+    "id": "js_indeed_a8951cbe4cd4798e",
+    "title": "Trainee Software Engineer",
+    "company": "ARKMINDS INFOTECH PRIVATE LIMITED",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:23.670242+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=62ff34bf752cb42f"
+  },
+  {
     "id": "tg_ba8c28d95776acb0",
     "title": "Deloitte Recruitment 2026: Associate – Talent Development",
     "company": "Off-Campus / Telegram",
