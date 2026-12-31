@@ -1,5 +1,93 @@
 [
   {
+    "id": "tg_b42c2c13b97d08d4",
+    "title": "💼",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@fresheroffcampus)",
+    "match_score": 40,
+    "posted_at": "2026-12-21T11:35:45+00:00",
+    "discovered_at": "2026-12-21T12:40:08.482074+00:00",
+    "apply_url": "https://careers.abb/global/en/job/ABB1GLOBALJR00055968EXTERNALENGLOBAL/Associate-Technical-Support-Specialist"
+  },
+  {
+    "id": "tg_ee4e5b8e56d7aa53",
+    "title": "Citi Recruitment 2026: KYC Operations Analyst",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@jobscoupe)",
+    "match_score": 70,
+    "posted_at": "2026-12-21T11:39:34+00:00",
+    "discovered_at": "2026-12-21T12:40:06.430751+00:00",
+    "apply_url": "https://jobs.citi.com/job/-/-/287/103676755072?utm_source=jobscoupe.com"
+  },
+  {
+    "id": "tg_b9dad7d20a15ffdf",
+    "title": "Data Analyst, Risk Data Strategy",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@freshersvoice)",
+    "match_score": 87,
+    "posted_at": "2026-12-21T11:03:43+00:00",
+    "discovered_at": "2026-12-21T12:40:04.659864+00:00",
+    "apply_url": "https://jobs.standardchartered.com/job/Data-Analysis%2C-Specialist/64135-en_GB?&feedid=363857"
+  },
+  {
+    "id": "tg_56e93d888bd14176",
+    "title": "Citi Recruitment 2026: KYC Operations Analyst",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@jobscoupe)",
+    "match_score": 48,
+    "posted_at": "2026-12-21T11:39:34+00:00",
+    "discovered_at": "2026-12-21T12:03:15.968304+00:00",
+    "apply_url": "https://www.jobscoupe.com/citi-recruitment-2026-kyc-operations-analyst/"
+  },
+  {
+    "id": "tg_8d90264fea20b29f",
+    "title": "Data Analyst, Risk Data Strategy",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@freshersvoice)",
+    "match_score": 70,
+    "posted_at": "2026-12-21T11:03:43+00:00",
+    "discovered_at": "2026-12-21T12:03:11.627668+00:00",
+    "apply_url": "https://www.freshersvoice.com/standard-chartered-recruitment"
+  },
+  {
+    "id": "js_indeed_2eb0d6ea56a77be6",
+    "title": "AI Developer: Platform Games",
+    "company": "Atari",
+    "location": "DL, India",
+    "source": "Indeed",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:36.090821+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=f5644891c1152746"
+  },
+  {
+    "id": "js_indeed_81d4f12fa9b8b982",
+    "title": "ML Engineer II",
+    "company": "UST",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 59,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:34.772645+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=196e837f77f436ba"
+  },
+  {
+    "id": "js_indeed_367316802c528084",
+    "title": "Software Engineer - Data, AI/ML & Analytics",
+    "company": "SMC corporation india pvt ltd",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 93,
+    "posted_at": "",
+    "discovered_at": "2026-12-21T11:02:33.776119+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=56594451648bf11a"
+  },
+  {
     "id": "js_indeed_14e16d95d4601abe",
     "title": "AI Engineer",
     "company": "IBS Software Services",
