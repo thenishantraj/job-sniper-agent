@@ -1,5 +1,115 @@
 [
   {
+    "id": "tg_78e5c3e082c1a2e5",
+    "title": "NatWest Group is hiring Customer Service & Operations Credit Analyst",
+    "company": "NatWest Group",
+    "location": "India",
+    "source": "Telegram (@work4freshers)",
+    "match_score": 45,
+    "posted_at": "2026-12-22T11:52:01+00:00",
+    "discovered_at": "2026-12-22T12:02:28.242356+00:00",
+    "apply_url": "https://jobs.natwestgroup.com/jobs/18588315-customer-service-and-operations-credit-analyst"
+  },
+  {
+    "id": "rss_5cded222d6763de3",
+    "title": "Associate Software Analyst-3",
+    "company": "ptc.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T11:02:36.357862+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS1hmeWdNR0NLNmdEQ0NMXzZ3TWd4TDgtSWlZUnB6NkViamk2ZXRYS2VxdDJyOXdTUmNVVjkyT2pLT2RiSUd6MDRMT0x4NVhnbGxpLVBieXNjTmhFeUV2YjktVXhzeHZwaHcxQTNtOGgxRnV4M1JyemFvZF94Z1J3NUVuQ3NRb3RoQ3I5RlFPMHFUemp4TFFmNXFWZkM?oc=5"
+  },
+  {
+    "id": "js_indeed_7c3e24f31719b6ea",
+    "title": "Cybersecurity Operations Engineer L1",
+    "company": "Cetark Solutions Private Limited",
+    "location": "PB, India",
+    "source": "Indeed",
+    "match_score": 41,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T11:02:35.470221+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=2768c496a741fa58"
+  },
+  {
+    "id": "js_indeed_2d3e5b6132c5facb",
+    "title": "Agentic AI Engineer - Infrastructure Team",
+    "company": "Atlas Copco Group",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 66,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T11:02:34.580242+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=0fead955f059db18"
+  },
+  {
+    "id": "js_indeed_7749a063b5a82f52",
+    "title": "AI/ML Engineer Intern",
+    "company": "Mobius Bloom Ventures Private Limited",
+    "location": "CT, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T11:02:33.612985+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=f1b82b0af9b94090"
+  },
+  {
+    "id": "js_indeed_da1661b5664044f0",
+    "title": "Application Support Engineering Associate",
+    "company": "DTCC",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T11:02:32.687449+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=0cda3da3d919378e"
+  },
+  {
+    "id": "js_indeed_133b98900b1c5fb0",
+    "title": "ReactJS Developer",
+    "company": "App Innovation Technologies",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 51,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T11:02:31.805083+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=2f4f1b511df37b49"
+  },
+  {
+    "id": "js_indeed_416f1e8533724486",
+    "title": "Software Engineer",
+    "company": "Streamline Healthcare Solutions",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 72,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T11:02:30.916405+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3aacee79740cc074"
+  },
+  {
+    "id": "js_indeed_50e0999f0a6298fa",
+    "title": "Software Tester",
+    "company": "App Innovation Technologies",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 91,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T11:02:29.999723+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=ea614a33f2d832f7"
+  },
+  {
+    "id": "js_indeed_6136dbf3b831b860",
+    "title": "Junior AI Engineer",
+    "company": "TestRight Nanosystems Private Limited",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T11:02:28.871502+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=089a835fd2cab412"
+  },
+  {
     "id": "tg_237809e496228311",
     "title": "Genpact Recruitment 2026: Apprenticeship Program",
     "company": "Off-Campus / Telegram",
