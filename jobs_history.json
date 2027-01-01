@@ -1,5 +1,49 @@
 [
   {
+    "id": "js_indeed_e7215ae322a35d60",
+    "title": "Interlocking AI Engineer",
+    "company": "Siemens",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T16:02:26.935686+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3250080295de53c0"
+  },
+  {
+    "id": "js_indeed_a4ab8742aba9a4da",
+    "title": "Cyber Security Engineer – Intern",
+    "company": "PayPal",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 41,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T16:02:25.943472+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=cf1d66ba1a8aa4a9"
+  },
+  {
+    "id": "js_indeed_e72df6ec91ac7386",
+    "title": "Machine Learning, AI Intern",
+    "company": "PayPal",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 62,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T16:02:24.953161+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=04e741a6475e965c"
+  },
+  {
+    "id": "js_indeed_bd661f2efe46509b",
+    "title": "Full Stack Developer",
+    "company": "kestopur labs",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 86,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T16:02:23.764720+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=e2164610f56c08cc"
+  },
+  {
     "id": "tg_8f310b323eadc4a0",
     "title": "💼",
     "company": "Off-Campus / Telegram",
