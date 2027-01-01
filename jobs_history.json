@@ -1,5 +1,82 @@
 [
   {
+    "id": "tg_7d7406dbad0786d9",
+    "title": "Astrotalk is doing a quirky hiring campaign for Tech roles. Many vacancies available.",
+    "company": "Astrotalk is doing a quirky",
+    "location": "India",
+    "source": "Telegram (@jobs_and_internships_updates)",
+    "match_score": 40,
+    "posted_at": "2026-12-22T17:15:50+00:00",
+    "discovered_at": "2026-12-22T18:02:19.934191+00:00",
+    "apply_url": "https://astrotalk.com/kundali-se-naukari"
+  },
+  {
+    "id": "rss_d7671c153b905df8",
+    "title": "Trainee System Engineer",
+    "company": "fronius.wd3.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T17:02:53.769473+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDlDdXloMkVfN1BaWGsxSXZLM2NkeGlqVHdnRm01VGFwdVRsYk93NkFGVmNfSVo2akVlU1BfOUxiR05TZUhUV28zQ0dwMi1OUFF1WjI5dmY3MlpvUlBoNjJER2RjdW5oZUZDcUZSVjJpaGhfbXlIOXZGSVBKb0IybWlWLWx0cFVjU0MtcVRINnBMb19DUjRlUEE3eUx6bUk?oc=5"
+  },
+  {
+    "id": "rss_1557d0a4cc2376dc",
+    "title": "Associate QA Analyst",
+    "company": "ptc.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T17:02:52.688730+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHlHeHA4cXRFN1ZCSjFGTnV4X2pTM2VvXzBJUlV1WVdTcEVVRERiZS0tMENkRzlrQjF1ek1ueDV4bFF6UmdScWkzNEFRVkVRNnNBWVBGNnV2OU9FTDU4M0N2ZFVhSTh1RjJjb2RFblNhUC0wOVJYU0RORFVUSEtIeFptZXlaR0taMnc?oc=5"
+  },
+  {
+    "id": "js_indeed_df8b5013aa18ebc0",
+    "title": "AVP, AI",
+    "company": "Ensemble Health Partners",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 45,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T17:02:51.680799+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=41d504c0efb22dd8"
+  },
+  {
+    "id": "js_indeed_a497ea7ffcb73b0a",
+    "title": "Engineer - Wireless Networking",
+    "company": "HCLTech",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 40,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T17:02:50.670971+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3d5590a8931ff0e7"
+  },
+  {
+    "id": "js_indeed_66b37b524ba02b94",
+    "title": "AWS Cloud Engineer – Development, Automation & AI",
+    "company": "Barclays",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T17:02:49.682455+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=4c48205fe134732f"
+  },
+  {
+    "id": "arbeitnow_remote-customer-operations-executive-3-month-ftc-352771",
+    "title": "Customer Operations Executive (3-month FTC)",
+    "company": "Moneybox",
+    "location": "Remote",
+    "source": "Arbeitnow",
+    "match_score": 40,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T17:02:48.632656+00:00",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/moneybox/remote-customer-operations-executive-3-month-ftc-352771"
+  },
+  {
     "id": "tg_e4662e027065700c",
     "title": "HCLTech Virtual Drive 2026: Customer Service",
     "company": "Off-Campus / Telegram",
