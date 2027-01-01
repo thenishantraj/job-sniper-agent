@@ -1,5 +1,41 @@
 [
   {
+    "id": "rss_e782341ee7467b43",
+    "title": "Facebook API: Get all profile pictures",
+    "company": "Stack Overflow",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2027-01-01T22:02:19.003809+00:00",
+    "apply_url": "https://stackoverflow.com/questions/5058144/facebook-api-get-all-profile-pictures",
+    "description": "To get all profile pictures, firstly you need to get list of all albums, but if count of albums more than 24 you will not get the rest and you probably will not get profile photos album. For this you need to pass limit=0 to get albums URL. Here is example code:"
+  },
+  {
+    "id": "rss_ff530eab9b6155c7",
+    "title": "Mini PIP Fidget",
+    "company": "Tinkercad",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2027-01-01T22:02:18.035874+00:00",
+    "apply_url": "https://www.tinkercad.com/things/lMdvmZbHDzg-mini-pip-fidget",
+    "description": "3D design Mini PIP Fidget created by HLModtech with Tinkercad"
+  },
+  {
+    "id": "rss_6b5b45d8b96d6758",
+    "title": ". Data Science Intern | Python | Machine Learning | Data Analytics",
+    "company": "LinkedIn India",
+    "location": "India",
+    "source": "LinkedIn (Public)",
+    "match_score": 45,
+    "posted_at": "",
+    "discovered_at": "2027-01-01T22:02:17.053548+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU0FZbUFDM09fN2VpX0I3X0ZYU05JYzI0R1dDd0pIelZ6MnNzbHZFN0NLcXIzandGZXpUMnQ1R3FvcmJVMnEzWEttdUdFaVg4dGxMSmQ2N3BaM0hQOUNLMEVHdUpHZnBIRHlSbm40eVJYZEhmNnNnU3BfaU9BMW1IUkVHazlfZ0Jha2ZuUFAwNlZRVEtMd05sODA5aWF3bktyQVpxQ0JXc3RrLXItdl84REpscThkOUJuNDFPcWh3?oc=5",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNU0FZbUFDM09fN2VpX0I3X0ZYU05JYzI0R1dDd0pIelZ6MnNzbHZFN0NLcXIzandGZXpUMnQ1R3FvcmJVMnEzWEttdUdFaVg4dGxMSmQ2N3BaM0hQOUNLMEVHdUpHZnBIRHlSbm40eVJYZEhmNnNnU3BfaU9BMW1IUkVHazlfZ0Jha2ZuUFAwNlZRVEtMd05sODA5aWF3bktyQVpxQ0JXc3RrLXItdl84REpscThkOUJuNDFPcWh3?oc=5\" target=\"_blank\">. Data Science Intern | Python | Machine Learning | Data Analytics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn India</font>"
+  },
+  {
     "id": "rss_bd77983ba658839b",
     "title": "Software Engineer (AI)",
     "company": "barclays.wd3.myworkdayjobs.com",
@@ -15454,17 +15490,5 @@
     "discovered_at": "2026-12-22T22:02:36.818067+00:00",
     "apply_url": "https://in.indeed.com/viewjob?jk=7bf9ff2640afcc5a",
     "description": "**The Company**\n\nPayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.\n\nWe operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.\n\nWe offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.\n\nOur beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.\n\n**Job Summary:**\n\nThis job implements tasks within the Software Development Lifecycle (SDLC), follows internal conventions and procedures, makes technical decisions, collaborates with peers and project leads, and contributes to code and design reviews.\n\n**Job Description:**\n\n**Essential Responsibilities:**\n\n  \n* Implements tasks within the Software Development Lifecycle (SDLC), receiving structure and oversight from more experienced staff\n  \n  \n* Follows well-established internal conventions and standard procedures\n  \n  \n* Understands internal standards & processes an applies them to make technical decisions\n  \n  \n* Collaborates with peers, manager, and project lead to gain understanding of tasks and review solutions\n  \n  \n* May contribute to code & design reviews\n  \n "
-  },
-  {
-    "id": "rss_559ffa7067bb14f6",
-    "title": "Navigation Data Analyst- Enroute",
-    "company": "ag.wd3.myworkdayjobs.com",
-    "location": "India",
-    "source": "Workday",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-22T21:02:29.443520+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3JlM09OWmEwOGtLQS02YWctaURRTzgyRmhLSkNmWTJXOENPVDQtdENud3lDQm9QeTJ5eHVMVlVRZkZaZjg5Mk5HN1VDZ1p6MHd5RHVYOUNOZlViRXBZZllMUWczRER4Qmk2TjQ2RUlNZkZ3OWFoeF9zOU1neEJQdWVJQklJQ3U1TGF6bVhLR1A2VlctLXo1Z1pkYw?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3JlM09OWmEwOGtLQS02YWctaURRTzgyRmhLSkNmWTJXOENPVDQtdENud3lDQm9QeTJ5eHVMVlVRZkZaZjg5Mk5HN1VDZ1p6MHd5RHVYOUNOZlViRXBZZllMUWczRER4Qmk2TjQ2RUlNZkZ3OWFoeF9zOU1neEJQdWVJQklJQ3U1TGF6bVhLR1A2VlctLXo1Z1pkYw?oc=5\" target=\"_blank\">Navigation Data Analyst- Enroute</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ag.wd3.myworkdayjobs.com</font>"
   }
 ]
