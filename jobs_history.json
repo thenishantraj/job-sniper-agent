@@ -1,5 +1,82 @@
 [
   {
+    "id": "js_indeed_60a0d53ed1af765b",
+    "title": "ML System Software Engineer",
+    "company": "Apple",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 77,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T23:02:32.465883+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=9690d3150f3ad9a5"
+  },
+  {
+    "id": "js_indeed_9b8a795cf4917f86",
+    "title": "Cybersecurity Engineering-AI/ML Assessment",
+    "company": "5100 Kyndryl Solutions Private Limited",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 46,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T23:02:31.379838+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=36f7a993bb211a9a"
+  },
+  {
+    "id": "js_indeed_a4442a18aacfecf4",
+    "title": "Software Engineer III",
+    "company": "Pearson",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 94,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T23:02:30.317710+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=c151212a2f736d59"
+  },
+  {
+    "id": "js_indeed_d7c2df7d609d1336",
+    "title": "Trainee - Full Stack .Net Developer",
+    "company": "SECTONA Technologies",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T23:02:29.249978+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=c6e075482d903d3d"
+  },
+  {
+    "id": "js_indeed_cb828bb51d487757",
+    "title": "Software Engineering Specialist - JAVA",
+    "company": "Dassault Systèmes",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 73,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T23:02:28.193236+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=6318a88f1b88add6"
+  },
+  {
+    "id": "js_indeed_bb06e6764a3fa036",
+    "title": "Software Engineer Application Developer",
+    "company": "5100 Kyndryl Solutions Private Limited",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T23:02:27.123378+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=a0974a95a5a89f1b"
+  },
+  {
+    "id": "js_indeed_0ea95519bb6a46a7",
+    "title": "FS Backend Java Software Engineer",
+    "company": "5100 Kyndryl Solutions Private Limited",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T23:02:26.047070+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=4888f054a55cb4ed"
+  },
+  {
     "id": "rss_79f980e4b0a7a23a",
     "title": "Software Engineer II (IND)",
     "company": "elevancehealth.wd1.myworkdayjobs.com",
