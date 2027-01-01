@@ -1,5 +1,29 @@
 [
   {
+    "id": "js_indeed_bee49e845703b2eb",
+    "title": "Research Engineer - Computer Vision",
+    "company": "TITAN COMPANY",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 76,
+    "posted_at": "",
+    "discovered_at": "2027-01-01T05:02:22.281395+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=5ba55bd4e1b95fcf",
+    "description": "**Job Requirements**  \n\n**Background to the Position**\n\n(1) To contribute towards development of intelligent vision-based solutions by integrating industrial camera and lens setups,\n\n(2) To identify latest state of the art image processing algorithms, and relevant AI/ML models for solving real-world industrial challenges,\n\n(3) To get involved in developing PoCs/ user interface etc. for automated inspection, object recognition, size measurement, classification and process monitoring.\n\n**Purpose of the Role**\n\nTo work closely with multidisciplinary teams of researchers, physicists, designers, automation engineers to transform research concepts and prototypes into reliable, scalable and production-ready solutions.\n\n**Key Responsibilities & Accountabilities**\n\n* **Computer Vision Algorithm Development**: Research, design and develop computer vision algorithms for image processing, object detection, classification, segmentation, feature extraction, pattern recognition and visual inspection applications.\n\n* **Deep Learning & AI/ML Model Development:** Develop, train, evaluate and optimize deep learning models using architectures such as CNNs, YOLO, Vision Transformers, Vison Language Models, and other relevant AI/ML techniques for industrial vision applications.\n\n* **Vision System Integration**: Work with industrial cameras, lenses, lighting systems, sensors and image acquisition hardware. Develop software interfaces for integrating vision algorithms with industrial equipment and automation and robotic systems.\n\n* **Software Development & Implementation:** Develop modular, maintainable and reusable software using Python and relevant computer vision/AI frameworks. Participate in debugging, testing, documentation and deployment activities.\n\n* **Research & Experimental Validation**: Explore emerging computer vision techniques, evaluate research papers, conduct proof-of-concept experiments, benchmark algorithms and identify suitable approaches for solving complex engineering problems.\n\n* **Cross-functional Collaboration**: Collaborate with scientists, mechanical engineers, instrumentation engineers, automation teams and manufacturing stakeholders to understand application requirements and deliver effective technology solutions.\n\n  \n  \n  \n**Work Experience**  \n\n**Qualifications & Experience**\n\n**Education:** Master’s in Electrical/Electronics/Instrumentation/Computer Science/AI ML/Mechatronics/ Relate field of Engineering from premier institutions\n\n**Total Experience:** 0–3 years. Fresh M.Tech graduates with relevant academic projects, thesis work, research publications, internships or hands-on implementation experience are encouraged to apply.\n\n**Domain Expertise:**\n\n* Strong fundamentals in Digital Image Processing, Computer Vision, Machine Learning and Deep Learning.\n* Hands-on programming experience in Python, and LabVIEW\n* Experience with deep learning frameworks such as PyTorch or TensorFlow.\n* Understanding of CNN architectures and practical knowledg"
+  },
+  {
+    "id": "js_indeed_3b14c8d57652f240",
+    "title": "AWS BACKEND ENGINEER",
+    "company": "TITAN COMPANY",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2027-01-01T05:02:21.390725+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3b77dbdc4293ae3c",
+    "description": "**Job Requirements**  \n\nRole Overview\n\n* Build and operate scalable backend services powering mobile applications.\n\n  \n  \n\n* Design cloud-native, event-driven systems on AWS with high availability and security.\n\n  \n  \n\nMust-Have Technical Skills\n\n* AWS: Lambda, API Gateway, DynamoDB, DynamoDB Streams, SQS, SNS, EventBridge, CloudWatch, X-Ray, Aurora PostgreSQL, RDS Proxy, S3, EC2.\n\n  \n  \n\n* Node.js, NestJS, Express.js and/or Spring Boot.\n\n  \n  \n\n* REST APIs, Microservices, Serverless Framework, Event-Driven Architecture.\n\n  \n  \n\n* DynamoDB, PostgreSQL, MySQL.\n\n  \n  \n\n* Docker, Kubernetes, Terraform, GitHub Actions, CI/CD.\n\n  \n  \n\nKey Responsibilities\n\n* Design and develop scalable APIs and backend services on AWS.\n\n  \n  \n\n* Build serverless applications using Lambda and API Gateway.\n\n  \n  \n\n* Implement asynchronous workflows using SQS, SNS and DynamoDB Streams.\n\n  \n  \n\n* Ensure observability using CloudWatch, structured logging and monitoring tools.\n\n  \n  \n\n* Create Infrastructure as Code and automate deployments.\n\n  \n  \n\n* Collaborate with Product, Mobile, QA and Architecture teams.\n\n  \n  \n\n* Participate in code reviews, production support and performance optimization.\n\n  \n  \n\nPreferred Qualifications(Good To have)\n\n* AWS Developer Associate or Solutions Architect certification.\n\n  \n  \n\n* Experience supporting platforms with millions of monthly users.\n\n  \n  \n\n* Experience with GCP and containerized environments.\n\n  \n  \n\nSuccess Measures\n\n* High system availability and reliability.\n\n  \n  \n\n* Fast API response times and scalable architecture.\n\n  \n  \n\n* Secure coding practices and cloud governance compliance.\n\n  \n  \n\n* Timely delivery of features and production incident resolution."
+  },
+  {
     "id": "rss_6ce164da3903b552",
     "title": "FTC - Associate Distributions",
     "company": "fil.wd3.myworkdayjobs.com",
@@ -16344,30 +16368,6 @@
     "description": "Microsoft Software Engineer Recruitment 2026 – Apply Now\nLocation: Hyderabad\nQualification: B.E / B.Tech\nWork Experience: Experienced\nApply -\nhttps://www.jobscoupe.com/microsoft-software-engineer-recruitment-2026-freshers-india/\nJoin our WhatsApp Channel -\nhttps://tinyurl.com/3vpp9syr"
   },
   {
-    "id": "tg_2d105c0929b95f45",
-    "title": "Visa Recruitment 2026: Data Engineer",
-    "company": "Off-Campus / Telegram",
-    "location": "India",
-    "source": "Telegram (@jobscoupe)",
-    "match_score": 56,
-    "posted_at": "2026-12-22T04:29:18+00:00",
-    "discovered_at": "2026-12-22T06:03:14.722751+00:00",
-    "apply_url": "https://www.jobscoupe.com/visa-recruitment-2026-data-engineer/",
-    "description": "Visa Recruitment 2026: Data Engineer\nLocation: Bangalore\nQualification: B.E / B.Tech\nWork Experience: 6 Months – 1 Year\nApply -\nhttps://www.jobscoupe.com/visa-recruitment-2026-data-engineer/\nJoin our WhatsApp Channel -\nhttps://tinyurl.com/3vpp9syr"
-  },
-  {
-    "id": "tg_c136d129abe236de",
-    "title": "Associate, Project Management Associate (Quality)",
-    "company": "Bosch Global Software Technologies",
-    "location": "India",
-    "source": "Telegram (@job4fresherss)",
-    "match_score": 55,
-    "posted_at": "2026-12-22T04:50:05+00:00",
-    "discovered_at": "2026-12-22T06:03:11.384682+00:00",
-    "apply_url": "https://job4freshers.co.in/bosch-careers-project-management-associate/?tg=c5",
-    "description": "🏢\nCompany: Bosch Global Software Technologies (BGSW)\n👤\nRole: Associate, Project Management Associate (Quality)\n📍\nLocation: Coimbatore, Tamil Nadu\n💰\nCTC: ₹3.5 to 5 LPA (Expected)\n🔗\nApply:\nhttps://job4freshers.co.in/bosch-careers-project-management-associate/?tg=c5\n📘\n30+ companies placement kits (aptitude, coding & interview questions)\n👇\nhttps://topmate.io/asr/1164730\nShare This opportunity with your Friends\n❤️"
-  },
-  {
     "id": "tg_7ca621a588334d2d",
     "title": "Associate AI Engineer",
     "company": "Off-Campus / Telegram",
@@ -16512,30 +16512,6 @@
     "description": "**Qualifications & Skills**\n\n· **Education:** Diploma/BE - Mechanical, Electrical, Electronics, Chemical, Civil, or Mechatronics.\n\n· **Experience:** 0–1 year\n\nPay: Up to ₹30,000.00 per month\n\nWork Location: In person"
   },
   {
-    "id": "tg_66ffdd192cf908a4",
-    "title": "Visa Recruitment 2026: Data Engineer",
-    "company": "Off-Campus / Telegram",
-    "location": "India",
-    "source": "Telegram (@jobscoupe)",
-    "match_score": 65,
-    "posted_at": "2026-12-22T04:29:18+00:00",
-    "discovered_at": "2026-12-22T05:02:28.076975+00:00",
-    "apply_url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W?utm_source=jobscoupe.com",
-    "description": "Experienced Jobs Visa Recruitment 2026: Data Engineer December 22, 2026 admin Visa Recruitment 2026: Explore Visa Recruitment 2026 for Data Engineer jobs. Check eligibility, qualifications, technical skills, job responsibilities, and application details. 🔍 About Visa: Visa Inc. (NYSE: V) is the world’s leader in digital payments. Our mission is to connect the world through the most innovative, reliable and secure payment network – enabling individuals, businesses and economies to thrive. Our advanced global processing network, VisaNet, provides secure and reliable payments around the world and is capable of handling more than 65,000 transaction messages a second. The company’s relentless focus on innovation is a catalyst for the rapid growth of connected commerce on any device, and a driving force behind the dream of a cashless future for everyone, everywhere. As the world moves from analogue to digital, Visa is applying our brand, products, people, network and scale to reshape the future of commerce. 💼 Job Role: Data Engineer Location: Bangalore Freshers Jobs by City Bangalore Jobs Chennai Jobs Delhi NCR Jobs Hyderabad Jobs Mumbai Jobs Pune Jobs 📝 Job Description: Data Engineers in this role support the design, implementation, and maintenance of data pipelines and processing jobs to enable secure, scalable, and high-quality technology solutions. They work hands-on with code, data, and modern tools, collaborating with cross-functional teams to translate business requirements into robust technical solutions. Responsibilities include adhering to best practices, security standards, and regulatory requirements, and contributing to the innovation process by applying knowledge of market trends and industry dynamics. All roles require digital fluency, including the ability to work with emerging technologies such as Generative AI tools (e.g. ChatGPT, Microsoft Copilot) to support everyday work. Responsibilities: Attend meetings with stakeholders to learn about requirements and understand data ecosystem, security, privacy, and retention needs. Interpret technical requirements and execute component designs provided by senior engineers. Create and implement code across assigned components, applying coding patterns, guidelines, and best practices. Participate in code review processes, gather feedback, and apply changes to owned aspects of code or design. Conduct unit testing and support testing code for one component in a common testing environment. Contribute to the development of tools and automation processes for transforming, managing, accessing, deploying, and monitoring data processes. Collaborate with team members to create queries, extract and compile raw data, and apply basic modification techniques to transform data. Review and escalate alerts to maint"
-  },
-  {
-    "id": "tg_abce96bd83005c21",
-    "title": "Company HCLTech",
-    "company": "Off-Campus / Telegram",
-    "location": "India",
-    "source": "Telegram (@seekeras)",
-    "match_score": 40,
-    "posted_at": "2026-12-22T04:09:22+00:00",
-    "discovered_at": "2026-12-22T05:02:27.026064+00:00",
-    "apply_url": "https://foundthejob.com/hcltech-hiring-freshers-for-analyst/#google_vignette",
-    "description": "Company HCLTech\nRoles Analyst & other roles\nQualification Any Graduate\nLocation Bengaluru, Noida, Chennai, Coimbatore, Hyderabad, Madurai, Pune\nWork Experience Freshers & Experience\nLink-\nhttps://foundthejob.com/hcltech-hiring-freshers-for-analyst/#google_vignette"
-  },
-  {
     "id": "js_indeed_40dce35f6e5dbb4f",
     "title": "Business Analyst",
     "company": "Define Labs",
@@ -16570,89 +16546,5 @@
     "discovered_at": "2026-12-22T05:02:23.846970+00:00",
     "apply_url": "https://in.indeed.com/viewjob?jk=702cd2f2d2416f0a",
     "description": "**Job Title: Node.js Developer (Fresher)**\n\n**About the Role**\n\nWe are looking for an enthusiastic Node.js Developer (Fresher) who is eager to learn and build backend applications. The ideal candidate should have basic knowledge of JavaScript, Node.js, APIs, and databases, along with a passion for problem-solving and backend development.\n\n**Responsibilities**\n\n* Develop and maintain backend applications using Node.js.\n* Build and integrate RESTful APIs.\n* Work with databases like MongoDB, MySQL, or PostgreSQL.\n* Write clean, reusable, and efficient code.\n* Debug and fix basic application issues.\n* Collaborate with frontend developers for API integration.\n* Use Git and GitHub for version control.\n\n**Requirements**\n\n* Bachelor's degree or pursuing a degree in Computer Science, IT, or a related field.\n* Basic knowledge of JavaScript (ES6+).\n* Understanding of Node.js and Express.js.\n* Basic knowledge of REST APIs and database management.\n* Familiarity with Git and GitHub is a plus.\n* Good problem-solving and communication skills.\n* Willingness to learn new technologies and work in a team.\n\nPay: ₹15,000.00 - ₹20,000.00 per month\n\nBenefits:\n\n* Health insurance\n* Provident Fund\n\nWork Location: In person"
-  },
-  {
-    "id": "js_indeed_49155a07914688e6",
-    "title": "Python Developer",
-    "company": "Avature",
-    "location": "UP, India",
-    "source": "Indeed",
-    "match_score": 100,
-    "posted_at": "",
-    "discovered_at": "2026-12-22T05:02:22.824725+00:00",
-    "apply_url": "https://in.indeed.com/viewjob?jk=711bb70bc55d3981",
-    "description": "**Role Overview**\n\nWe are looking for a strong **Python & API Developer** with hands-on experience in building scalable, secure, and production-grade backend services and REST APIs. The candidate should have solid software engineering fundamentals and experience integrating APIs with databases, cloud services, and enterprise applications.\n\n**Key Responsibilities**\n\n* Design, develop, and maintain **RESTful APIs and backend services using Python**.\n* Build scalable APIs using **FastAPI**, Flask, or similar Python frameworks.\n* Develop request/response models and validation using **Pydantic**.\n* Design and maintain API specifications using **OpenAPI / Swagger**.\n* Implement **authentication and authorization** using OAuth 2.0, JWT, and related security mechanisms.\n* Integrate APIs with databases, downstream applications, and external services.\n* Implement robust **error handling, logging, monitoring, and exception management**.\n* Develop asynchronous and high-performance Python services where required.\n* Write **unit and integration tests using pytest**.\n* Perform code reviews and follow software engineering best practices.\n* Support CI/CD, application deployments, troubleshooting, and production support.\n* Good understanding of backend service architecture, authentication, and API security.\n* Experience with SQL, databases, debugging, and performance optimization.\n* Familiarity with Git, unit testing, and CI/CD practices.\n\n**Required Skills**\n\n**Must Have:** Python, FastAPI, REST APIs, Pydantic, SQL, pytest, Git, API authentication/authorization, asynchronous programming.\n\n**Good to Have:** Azure, Docker, Kubernetes/AKS, Azure DevOps, CI/CD, SQLAlchemy, PostgreSQL, Kafka/Event Hubs, OpenTelemetry, Azure API Management.\n\n**Engineering Practices**\n\nGood understanding of **OOP, SOLID principles, design patterns, microservices, clean architecture, secure coding, API design, and code-quality practices**.\n\n**Experience**\n\n* **4–8 years** of software/backend development experience.\n* Strong hands-on experience with **Python and API development**.\n\nProven experience developing and supporting **production-grade REST APIs and backend applications**\n\n  \nHard-Coded text"
-  },
-  {
-    "id": "js_indeed_aca7c8641e242d2f",
-    "title": "Odoo Developer",
-    "company": "CODELAYER TECHNOLOGIES PVT LTD",
-    "location": "KL, India",
-    "source": "Indeed",
-    "match_score": 54,
-    "posted_at": "",
-    "discovered_at": "2026-12-22T05:02:21.765159+00:00",
-    "apply_url": "https://in.indeed.com/viewjob?jk=6845cef087caf8a1",
-    "description": "We are seeking a skilled Odoo Developer with hands-on experience in the implementation, customization, and maintenance of various Odoo modules. The ideal candidate will have a strong understanding of the Odoo framework and the ability to configure and optimize modules to support critical business functions.\n\n***Responsibilities:***\n\nDesign, develop, and implement Odoo solutions across key modules. Customize Odoo modules to meet unique client needs while ensuring seamless integration and operational efficiency.·\n\nWork with internal teams and clients to gather requirements, provide technical support, and develop effective implementation strategies.· Perform debugging and resolve technical issues within the Odoo ecosystem to maintain system performance and reliability.·\n\nProvide complete & professional documentation for tasks needing development. Analyse customers’ needs and business processes in order to map them properly with Odoo\n\n***Required Skill:·***\n\n* Strong proficiency in Python, JavaScript, XML, and SQL.·\n* Hands-on experience with Odoo's core framework.·\n* Excellent problem-solving skills and a customer-focused approach.·\n* Strong ability to communicate effectively with team members and clients·\n* Required Experience- 1-3 years\n\nPay: ₹30,000.00 - ₹35,000.00 per month\n\nWork Location: In person"
-  },
-  {
-    "id": "js_indeed_ff6c922de87c36fd",
-    "title": "PHP Web Developer",
-    "company": "Endue Technologies India Pvt Ltd",
-    "location": "WB, India",
-    "source": "Indeed",
-    "match_score": 62,
-    "posted_at": "",
-    "discovered_at": "2026-12-22T05:02:20.698440+00:00",
-    "apply_url": "https://in.indeed.com/viewjob?jk=0d9ef96a86d06c27",
-    "description": "We are looking for a skilled and motivated PHP Web Developer to join our development team. The ideal candidate should have good knowledge of PHP, MySQL, HTML, CSS, JavaScript, and modern web development practices. You will be responsible for developing, maintaining, and improving dynamic websites and web applications.\n\nKey Responsibilities\n\n* Develop, test, and maintain dynamic websites and web applications using PHP.\n* Write clean, efficient, and reusable code.\n* Work with MySQL databases, including database design and query optimization.\n* Develop responsive and user-friendly web interfaces using HTML, CSS, JavaScript, and Bootstrap.\n* Integrate third-party APIs and payment gateways.\n* Identify and fix bugs and troubleshoot technical issues.\n* Maintain website performance, security, and functionality.\n* Collaborate with designers and other developers to deliver projects on time.\n* Update and maintain existing websites and applications.\n\nRequired Skills\n\n* Strong knowledge of Core PHP.\n* Good understanding of MySQL and database management.\n* Knowledge of HTML5, CSS3, JavaScript, and jQuery.\n* Experience with Bootstrap and responsive web design.\n* Understanding of PHP frameworks such as Laravel or CodeIgniter is an advantage.\n* Knowledge of REST APIs and third-party integrations.\n* Familiarity with Git and version control.\n* Good problem-solving and debugging skills.\n\nPay: ₹207,000.00 - ₹1,205,000.00 per year\n\nWork Location: In person"
-  },
-  {
-    "id": "js_indeed_d319dd6d7c9839d9",
-    "title": "GET- Mechanical",
-    "company": "Star Paper Mills Ltd",
-    "location": "UP, India",
-    "source": "Indeed",
-    "match_score": 70,
-    "posted_at": "",
-    "discovered_at": "2026-12-22T05:02:19.588570+00:00",
-    "apply_url": "https://in.indeed.com/viewjob?jk=94affaf3dc76d86b",
-    "description": "Job Description\n\n**Position:** Graduate Engineer Trainee (GET) – Mechanical  \n**Department:** Mechanical Maintenance  \n**Industry:** Paper & Pulp Industry  \n**Qualification:** B.Tech / B.E. – Mechanical Engineering  \n**Experience:** Fresher (0–1 Year)  \n**Location:** Star Paper Mill, Saharanpur, Uttar Pradesh\n\nJob Responsibilities\n\n* Assist in preventive, predictive and breakdown maintenance of mechanical equipment.\n* Monitor the functioning of pumps, motors, gearboxes, bearings, compressors and other rotating equipment.\n* Support maintenance activities of Paper Machine, Pulp Mill and Stock Preparation sections.\n* Understand mechanical drawings, equipment layouts and technical specifications.\n* Assist in troubleshooting mechanical failures and identifying root causes.\n* Coordinate with production and maintenance teams to ensure smooth plant operations.\n* Maintain equipment maintenance records, checklists and daily reports.\n* Ensure proper implementation of safety procedures and maintenance standards.\n* Participate in shutdown maintenance, equipment inspection and improvement projects.\n* Develop technical knowledge of paper manufacturing processes and mechanical systems.\n\nRequired Skills\n\n* Basic knowledge of mechanical engineering fundamentals.\n* Understanding of pumps, valves, bearings, gearboxes and hydraulic/pneumatic systems.\n* Knowledge of preventive and breakdown maintenance.\n* Basic knowledge of AutoCAD and engineering drawings will be an added advantage.\n* Good analytical, problem-solving and communication skills.\n* Willingness to work in shifts and learn industrial maintenance practices.\n\nCandidate Profile\n\n* B.Tech / B.E. in Mechanical Engineering from a recognised university.\n* Freshers with good technical fundamentals are encouraged to apply.\n* Candidates with internship or industrial training experience will be preferred.\n* Positive attitude, discipline and willingness to learn.\n\nPay: ₹15,000.00 - ₹20,000.00 per month\n\nWork Location: In person"
-  },
-  {
-    "id": "rss_f902eade3d00a7a9",
-    "title": "Software Engineer II B - GBS IND",
-    "company": "ghr.wd1.myworkdayjobs.com",
-    "location": "India",
-    "source": "Workday",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-22T04:02:20.966721+00:00",
-    "apply_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSGw4YXptZWpDdjVBUzlyY0ZlZ0xmZjZuZzYwQkQ4TVRERUI3NG5COU1OMXVsVkRfSTFZUzQ3a3p0UFVONHpRRmpuejIwamVWaUlpSzVSai13SjA3VlZTaFI0cGxrLWlOei1nZkh3ZnVibFNlTG5LYmhISk1OXzFwbDlYVlZxcjhOT21UelA3a1ZHal92UzZ4emtfS1JVODNrLTdCdEVYam9CR2xV?oc=5",
-    "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPSGw4YXptZWpDdjVBUzlyY0ZlZ0xmZjZuZzYwQkQ4TVRERUI3NG5COU1OMXVsVkRfSTFZUzQ3a3p0UFVONHpRRmpuejIwamVWaUlpSzVSai13SjA3VlZTaFI0cGxrLWlOei1nZkh3ZnVibFNlTG5LYmhISk1OXzFwbDlYVlZxcjhOT21UelA3a1ZHal92UzZ4emtfS1JVODNrLTdCdEVYam9CR2xV?oc=5\" target=\"_blank\">Software Engineer II B - GBS IND</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ghr.wd1.myworkdayjobs.com</font>"
-  },
-  {
-    "id": "sr_BoschGroup_744000168425883",
-    "title": "eAxle System engineer_Thermal system",
-    "company": "Bosch",
-    "location": "Bengaluru, in, India",
-    "source": "SmartRecruiters",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-22T04:02:19.055186+00:00",
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168425883",
-    "description": "eAxle System engineer_Thermal system  Bengaluru, in, India"
-  },
-  {
-    "id": "sr_BoschGroup_744000168448311",
-    "title": "eAxle System engineer_Performance ",
-    "company": "Bosch",
-    "location": "Bengaluru, in, India",
-    "source": "SmartRecruiters",
-    "match_score": 48,
-    "posted_at": "",
-    "discovered_at": "2026-12-22T04:02:18.114458+00:00",
-    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168448311",
-    "description": "eAxle System engineer_Performance   Bengaluru, in, India"
   }
 ]

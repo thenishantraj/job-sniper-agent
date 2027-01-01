@@ -1,5 +1,126 @@
 [
   {
+    "id": "tg_2d105c0929b95f45",
+    "title": "Visa Recruitment 2026: Data Engineer",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@jobscoupe)",
+    "match_score": 56,
+    "posted_at": "2026-12-22T04:29:18+00:00",
+    "discovered_at": "2026-12-22T06:03:14.722751+00:00",
+    "apply_url": "https://www.jobscoupe.com/visa-recruitment-2026-data-engineer/"
+  },
+  {
+    "id": "tg_c136d129abe236de",
+    "title": "Associate, Project Management Associate (Quality)",
+    "company": "Bosch Global Software Technologies",
+    "location": "India",
+    "source": "Telegram (@job4fresherss)",
+    "match_score": 55,
+    "posted_at": "2026-12-22T04:50:05+00:00",
+    "discovered_at": "2026-12-22T06:03:11.384682+00:00",
+    "apply_url": "https://job4freshers.co.in/bosch-careers-project-management-associate/?tg=c5"
+  },
+  {
+    "id": "tg_66ffdd192cf908a4",
+    "title": "Visa Recruitment 2026: Data Engineer",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@jobscoupe)",
+    "match_score": 65,
+    "posted_at": "2026-12-22T04:29:18+00:00",
+    "discovered_at": "2026-12-22T05:02:28.076975+00:00",
+    "apply_url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W?utm_source=jobscoupe.com"
+  },
+  {
+    "id": "tg_abce96bd83005c21",
+    "title": "Company HCLTech",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@seekeras)",
+    "match_score": 40,
+    "posted_at": "2026-12-22T04:09:22+00:00",
+    "discovered_at": "2026-12-22T05:02:27.026064+00:00",
+    "apply_url": "https://foundthejob.com/hcltech-hiring-freshers-for-analyst/#google_vignette"
+  },
+  {
+    "id": "js_indeed_49155a07914688e6",
+    "title": "Python Developer",
+    "company": "Avature",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T05:02:22.824725+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=711bb70bc55d3981"
+  },
+  {
+    "id": "js_indeed_aca7c8641e242d2f",
+    "title": "Odoo Developer",
+    "company": "CODELAYER TECHNOLOGIES PVT LTD",
+    "location": "KL, India",
+    "source": "Indeed",
+    "match_score": 54,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T05:02:21.765159+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=6845cef087caf8a1"
+  },
+  {
+    "id": "js_indeed_ff6c922de87c36fd",
+    "title": "PHP Web Developer",
+    "company": "Endue Technologies India Pvt Ltd",
+    "location": "WB, India",
+    "source": "Indeed",
+    "match_score": 62,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T05:02:20.698440+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=0d9ef96a86d06c27"
+  },
+  {
+    "id": "js_indeed_d319dd6d7c9839d9",
+    "title": "GET- Mechanical",
+    "company": "Star Paper Mills Ltd",
+    "location": "UP, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T05:02:19.588570+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=94affaf3dc76d86b"
+  },
+  {
+    "id": "rss_f902eade3d00a7a9",
+    "title": "Software Engineer II B - GBS IND",
+    "company": "ghr.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T04:02:20.966721+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSGw4YXptZWpDdjVBUzlyY0ZlZ0xmZjZuZzYwQkQ4TVRERUI3NG5COU1OMXVsVkRfSTFZUzQ3a3p0UFVONHpRRmpuejIwamVWaUlpSzVSai13SjA3VlZTaFI0cGxrLWlOei1nZkh3ZnVibFNlTG5LYmhISk1OXzFwbDlYVlZxcjhOT21UelA3a1ZHal92UzZ4emtfS1JVODNrLTdCdEVYam9CR2xV?oc=5"
+  },
+  {
+    "id": "sr_BoschGroup_744000168425883",
+    "title": "eAxle System engineer_Thermal system",
+    "company": "Bosch",
+    "location": "Bengaluru, in, India",
+    "source": "SmartRecruiters",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T04:02:19.055186+00:00",
+    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168425883"
+  },
+  {
+    "id": "sr_BoschGroup_744000168448311",
+    "title": "eAxle System engineer_Performance ",
+    "company": "Bosch",
+    "location": "Bengaluru, in, India",
+    "source": "SmartRecruiters",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T04:02:18.114458+00:00",
+    "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168448311"
+  },
+  {
     "id": "tg_df6d4796bd52299f",
     "title": "Java Full Stack Developer",
     "company": "Citi Hiring Freshers for Java Full Stack Developer | Spring ",
