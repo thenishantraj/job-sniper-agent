@@ -1,5 +1,93 @@
 [
   {
+    "id": "tg_8f310b323eadc4a0",
+    "title": "💼",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@fresheroffcampus)",
+    "match_score": 40,
+    "posted_at": "2026-12-22T15:34:53+00:00",
+    "discovered_at": "2026-12-22T16:02:30.916635+00:00",
+    "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557139128"
+  },
+  {
+    "id": "tg_dbb780af2f40ae9a",
+    "title": "Genpact Walk-In Drive 2026: Customer Service",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@jobscoupe)",
+    "match_score": 51,
+    "posted_at": "2026-12-22T15:59:30+00:00",
+    "discovered_at": "2026-12-22T16:02:29.918151+00:00",
+    "apply_url": "https://www.naukri.com/job-listings-hafeezpet-walk-in-for-voice-role-on-23rd-december-wednesday-genpact-khammam-guntur-hyderabad-0-to-3-years-211226010146?utm_source=jobscoupe.com"
+  },
+  {
+    "id": "tg_9ff5b9e29fecaa26",
+    "title": "Non-Voice Insurance Process",
+    "company": "Cognizant Walk-in Drive 2026",
+    "location": "India",
+    "source": "Telegram (@freshersvoice)",
+    "match_score": 40,
+    "posted_at": "2026-12-22T15:32:33+00:00",
+    "discovered_at": "2026-12-22T16:02:28.948558+00:00",
+    "apply_url": "https://www.naukri.com/job-listings-freshers-non-voice-insurance-process-chennai-23rd-dec-cognizant-chennai-0-to-1-years-161226015815?src=cluster&sid=17979200194798496_9&xp=7&px=1"
+  },
+  {
+    "id": "tg_25af8447dc7bf450",
+    "title": "🚨",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@kickcharm)",
+    "match_score": 40,
+    "posted_at": "2026-12-22T15:25:04+00:00",
+    "discovered_at": "2026-12-22T16:02:27.963844+00:00",
+    "apply_url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Tech-Associate--Service-Desk-5A_JR10041844"
+  },
+  {
+    "id": "js_indeed_735e504d58eb996a",
+    "title": "Developer II (Full Stack Java)",
+    "company": "United Airlines",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 76,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T16:02:22.741093+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=7abbe9bc8ae21b06"
+  },
+  {
+    "id": "gh_mongodb_8327106",
+    "title": "Business Systems Analyst 3",
+    "company": "MongoDB",
+    "location": "Bengaluru; Gurugram",
+    "source": "Greenhouse",
+    "match_score": 54,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T15:02:24.651540+00:00",
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8327106"
+  },
+  {
+    "id": "gh_mongodb_7217699",
+    "title": "Associate Recruiter",
+    "company": "MongoDB",
+    "location": "Gurugram",
+    "source": "Greenhouse",
+    "match_score": 94,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T15:02:23.593817+00:00",
+    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7217699"
+  },
+  {
+    "id": "js_indeed_01b89bd01f052768",
+    "title": "Software Engineer, Back End",
+    "company": "PayPal",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 58,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T15:02:22.652680+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3b9b2ac9333b8cc5"
+  },
+  {
     "id": "tg_731ea169aed72b45",
     "title": "Associate (Software Testing Engineer)",
     "company": "Virtusa",
