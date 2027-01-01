@@ -1,5 +1,71 @@
 [
   {
+    "id": "tg_df6d4796bd52299f",
+    "title": "Java Full Stack Developer",
+    "company": "Citi Hiring Freshers for Java Full Stack Developer | Spring ",
+    "location": "India",
+    "source": "Telegram (@way2freshers)",
+    "match_score": 44,
+    "posted_at": "2026-12-22T03:26:00+00:00",
+    "discovered_at": "2026-12-22T06:03:17.158093+00:00",
+    "apply_url": "https://www.way2fresher.com/jobs/citi-fresher-java-full-stack-software-developer-recruitment/"
+  },
+  {
+    "id": "tg_693214a0b84fb1cf",
+    "title": "Java Full Stack Developer",
+    "company": "Citi Hiring Freshers for Java Full Stack Developer | Spring ",
+    "location": "India",
+    "source": "Telegram (@way2freshers)",
+    "match_score": 51,
+    "posted_at": "2026-12-22T03:26:00+00:00",
+    "discovered_at": "2026-12-22T04:02:20.000447+00:00",
+    "apply_url": "https://jobs.citi.com/job/-/-/287/104755437920?utm_source=way2fresher.com"
+  },
+  {
+    "id": "js_indeed_744849789b796f13",
+    "title": "Full Stack Developer",
+    "company": "SEEK INDIAZONE NET PRIVATE LIMITED",
+    "location": "KL, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T04:02:17.166417+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=4f0b0eb9aa7455c9"
+  },
+  {
+    "id": "js_indeed_584d73e4ede45ed3",
+    "title": "PHP Web Developer",
+    "company": "Deorwine Infotech",
+    "location": "RJ, India",
+    "source": "Indeed",
+    "match_score": 69,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T04:02:16.190342+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3340492c9c840fae"
+  },
+  {
+    "id": "rss_19ec2d939676040f",
+    "title": "Digital Forensics & Insider Risk Analyst",
+    "company": "shell.wd3.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T03:02:26.363317+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHYzN3FZZ0V4emw5NGpyVTJab0NwNDVSdk1FQ09LSDFCaVRQaldxSVhqZlkyQ1JTYWZqQWI1LXlSUHdzT0FzOGxjRlF2UlZER3M0MV9aQ1gxRnZUcmUybkRyal8yVVY5ejN6eTBFazFIRkNWS05RTzVYcUUwbm5IUmpueDlFNFhaeGRDZU9BMU5SVmtJb0w3SVE5RnJJcHVtdTRUbG1RQWFYZE0?oc=5"
+  },
+  {
+    "id": "js_indeed_ee0aeee96844f7ff",
+    "title": "FBS - Data Engineer - SQL and Snowflake",
+    "company": "Capgemini",
+    "location": "India",
+    "source": "Indeed",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T03:02:25.490127+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=5fd7fcf4686c14e2"
+  },
+  {
     "id": "tg_ff612ce4cd9de8cc",
     "title": "Services Support Associate I, People HRIS Data Governance",
     "company": "Deloitte",
