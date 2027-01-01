@@ -1,5 +1,82 @@
 [
   {
+    "id": "tg_d55ccede67ba4d3b",
+    "title": "Process Associate",
+    "company": "HCLTech",
+    "location": "India",
+    "source": "Telegram (@freshershunt)",
+    "match_score": 80,
+    "posted_at": "2026-12-22T01:34:59+00:00",
+    "discovered_at": "2026-12-22T06:03:13.624742+00:00",
+    "apply_url": "https://www.linkedin.com/jobs/view/4504027198/"
+  },
+  {
+    "id": "tg_8d05e1d645ab9df0",
+    "title": "Software Engineer - IT Enterprise Applications",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@merademy)",
+    "match_score": 55,
+    "posted_at": "2026-12-22T01:32:52+00:00",
+    "discovered_at": "2026-12-22T02:02:24.489049+00:00",
+    "apply_url": "https://merademyjobs.com/index.php/2026/12/21/micron-technology-is-hiring-for-software-engineer-apply-now-2/"
+  },
+  {
+    "id": "tg_0a18eae3fbac7731",
+    "title": "🚀",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@placementdriveofficial)",
+    "match_score": 40,
+    "posted_at": "2026-12-22T01:40:05+00:00",
+    "discovered_at": "2026-12-22T02:02:23.022439+00:00",
+    "apply_url": "https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fplacementdrive.in%2Fjob%2Fdeloitte-recruitment-program-dec-2026-3&title=Deloitte%20Recruitment%20Program%202026%20%7C%C2%A0Operations"
+  },
+  {
+    "id": "rss_b4647e3084b5814b",
+    "title": "AIM Data Analyst - NOTAM",
+    "company": "ag.wd3.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T01:02:28.951711+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMTV4QVRzR0lTNW5QXzM1LVhNZUJoNmwyc241R3UxRThiUFVvcHZBenNQcWVnZHk2MUgwaHdUOGY2U0Zpd25CdkVYbV9BXzhuYWYwS2o2OVVWYVB3Rm5CbVk2Zl9PUmQyUWxqTkZaUTBFT0RGTzRMNXZrOFRkeThWNGFNSFlVZy05eGc?oc=5"
+  },
+  {
+    "id": "rss_2fdd2aeb844b64aa",
+    "title": "Navigation Data Analyst - Airspace & Procedures",
+    "company": "ag.wd3.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T01:02:27.957443+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVNfX05BQnM0TFNOUWl6dmhSV0RBMnNPU0hDRWVnSnd1S3NtYjVMSEpVVkZ3UU5DalN5OVl2b0xTMWlCZTgzRHV4cXZEVkVNb2pzRU1OMGNTdXpidkhMM3M2VHNrLXpBZklQMm42N0ptd0VNaEtMcVJBWkN0QlRuZDdQYkhoeW5vY0w4c09rOUlMVjdQQkxpVEFBTGp5eUc3ZWtpOF9SajVVbVQw?oc=5"
+  },
+  {
+    "id": "rss_bd4a623cdb187e27",
+    "title": "Associate Product Analyst",
+    "company": "ptc.wd1.myworkdayjobs.com",
+    "location": "India",
+    "source": "Workday",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T01:02:26.970690+00:00",
+    "apply_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXFpX3pmRWlMYllRcXBEaHM3VnJZQ1VGbDJ2WWNJQ1lsQ204dzI4aVA5Tk9XZi1mMmFjSkVzNjdhR0pkRTRsZC1HTWJnRWVFNjQ2Vjg3anRnWkN0VjViUUs0TGRGdTYzN1EtZFpnSEc3cWJSTGNiRm1nbmhQemFMNzBISkFrNEFuVnc?oc=5"
+  },
+  {
+    "id": "js_indeed_2a8bc7f30f8b6fc7",
+    "title": "Data Engineering Consultant",
+    "company": "Optum",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-22T01:02:25.976106+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=6f101886f9ebed6e"
+  },
+  {
     "id": "rss_060da71fd3d979ba",
     "title": "Supply Chain Operations Associate",
     "company": "accenture.wd103.myworkdayjobs.com",
