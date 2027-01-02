@@ -1,5 +1,49 @@
 [
   {
+    "id": "js_indeed_5019c5ebe8e1a355",
+    "title": "AI ENGINEER L1",
+    "company": "Wipro",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T02:02:28.897231+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=629330104de8d0dc"
+  },
+  {
+    "id": "js_indeed_1bb8623862126875",
+    "title": "Trainee Mechanical Product Design Engineers Hyderabad",
+    "company": "MYTECHLEARN",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 45,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T02:02:27.844310+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=5f465b69173d81f3"
+  },
+  {
+    "id": "arbeitnow_remote-technical-support-engineer-apac-79152",
+    "title": "Technical Support Engineer (APAC)",
+    "company": "Lovable",
+    "location": "Remote",
+    "source": "Arbeitnow",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T02:02:26.189817+00:00",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152"
+  },
+  {
+    "id": "js_indeed_8992f7e081846728",
+    "title": "AI ENGINEER L1",
+    "company": "Wipro",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T01:02:18.297366+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=b2582282ee78666a"
+  },
+  {
     "id": "js_indeed_957d89043557f5b0",
     "title": "Python Developer",
     "company": "5100 Kyndryl Solutions Private Limited",
