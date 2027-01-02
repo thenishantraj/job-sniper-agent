@@ -1,5 +1,148 @@
 [
   {
+    "id": "tg_8bf9e74ecbfc6ddd",
+    "title": "What would an Indian software engineer name their daughter?",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@mycareernet)",
+    "match_score": 48,
+    "posted_at": "2026-12-23T07:17:36+00:00",
+    "discovered_at": "2026-12-23T08:02:37.214083+00:00",
+    "apply_url": "https://mycareernet.co/mycareernet/challenges/mycareernet-Techkriti-27-by-Indian-Institute-336?cHash=15489479"
+  },
+  {
+    "id": "js_indeed_6e5ac75598e59503",
+    "title": "Middle Frontend Engineer (React, TypeScript)",
+    "company": "N-iX",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 47,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T08:02:33.442299+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=13e2466827bcd8a9"
+  },
+  {
+    "id": "js_indeed_93bea4e85deb46ae",
+    "title": "Applied AI Engineer",
+    "company": "WebScale",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 94,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T08:02:32.478024+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=a46a47f1cefa8d84"
+  },
+  {
+    "id": "js_indeed_4d963a11bbc7b5f3",
+    "title": "Kafka Engineer",
+    "company": "Jefferies LLC",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 69,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T08:02:31.539857+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=9f5b35aab27d19e8"
+  },
+  {
+    "id": "js_indeed_cdd4f5adb4f3aa1d",
+    "title": "Python Developer Intern- ECG WFDB",
+    "company": "Worthington Enterprises",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T08:02:30.604019+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=5e32e3f04ad9b5b7"
+  },
+  {
+    "id": "js_indeed_f32d9069f15ad46f",
+    "title": "Software Development Engineer I (SDE 1)",
+    "company": "Avefold",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T08:02:29.669090+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=a3fcc901927655b4"
+  },
+  {
+    "id": "js_indeed_4b7ff5d069f467c7",
+    "title": "Full Stack Developer Internship",
+    "company": "IAT technologies",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 75,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T08:02:28.729481+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=c14b2c89e65632a0"
+  },
+  {
+    "id": "js_indeed_9109f9864749cc46",
+    "title": "Data Science Developer Intern",
+    "company": "Sysbreeze Technologies",
+    "location": "KL, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T08:02:27.807321+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=7267f2338c82e47c"
+  },
+  {
+    "id": "js_indeed_6a19753e7e534752",
+    "title": "Software Development Engineer - Freshers",
+    "company": "Byteridge",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T08:02:26.834046+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=4d901290384c0956"
+  },
+  {
+    "id": "js_indeed_648272a0e6a66d43",
+    "title": "Mainframe OTX Developer",
+    "company": "Wipro",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 48,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T07:02:23.845961+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=c14c7feaeea96803"
+  },
+  {
+    "id": "js_indeed_ce09a4e81376ae2a",
+    "title": "Web Developer",
+    "company": "TalentEdge Consultancy",
+    "location": "WB, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T07:02:22.981776+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=ce8e9b2d62aaf26a"
+  },
+  {
+    "id": "js_indeed_375063a800984000",
+    "title": "Python Full Stack Developer",
+    "company": "Gotoz Techno Solution",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 65,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T07:02:21.977985+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=2054988413b66f9e"
+  },
+  {
+    "id": "js_indeed_7c4188c80c5d0870",
+    "title": "Desktop Support Engineer L1",
+    "company": "COREXPERT IT SOLUTION PVT. LTD.",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 55,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T07:02:21.055866+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=93e6fcfa5bfe164f"
+  },
+  {
     "id": "tg_dc6e6186792e5e17",
     "title": "PayPal Freshers Recruitment | Cyber Security Engineer Intern @ Bangalore",
     "company": "Off-Campus / Telegram",
