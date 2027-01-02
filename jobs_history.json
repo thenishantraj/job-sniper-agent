@@ -1,5 +1,60 @@
 [
   {
+    "id": "gh_gitlab_8924952002",
+    "title": "Associate Data Engineer",
+    "company": "GitLab",
+    "location": "Bangalore, India",
+    "source": "Greenhouse",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T11:02:52.117800+00:00",
+    "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8924952002"
+  },
+  {
+    "id": "js_indeed_09b573eba6c8a37b",
+    "title": "Junior Developer - Integration Engineer",
+    "company": "RedPlanet Spatial Solutions (India) Pvt Ltd",
+    "location": "TN, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T11:02:47.168086+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=67c1d8b075050726"
+  },
+  {
+    "id": "js_indeed_a605983071ba59ad",
+    "title": "Graduate Engineer Marketing Trainee",
+    "company": "Gandhi automation pvt ltd",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 60,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T11:02:46.194418+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=733d3edab41686e5"
+  },
+  {
+    "id": "js_indeed_53bd117cf0d5a4b9",
+    "title": "Systems Engineer- GNSS High Precision Solution (RTK/PPP)",
+    "company": "Accord Software & Systems Pvt. Ltd",
+    "location": "KA, India",
+    "source": "Indeed",
+    "match_score": 69,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T11:02:45.231880+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=0ef89ccc5c575e6d"
+  },
+  {
+    "id": "arbeitnow_remote-associate-counsel-295071",
+    "title": "Associate Counsel",
+    "company": "Fieldguide",
+    "location": "Remote",
+    "source": "Arbeitnow",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T11:02:44.199658+00:00",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/fieldguide/remote-associate-counsel-295071"
+  },
+  {
     "id": "tg_9bc7ed9740b123db",
     "title": "Harman Freshers Recruitment | Embedded Software Intern @ Bangalore",
     "company": "Off-Campus / Telegram",
