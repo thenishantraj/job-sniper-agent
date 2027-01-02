@@ -1,5 +1,126 @@
 [
   {
+    "id": "tg_22358d05a52860f7",
+    "title": "Software Engineer, Back End",
+    "company": "Off-Campus / Telegram",
+    "location": "India",
+    "source": "Telegram (@merademy)",
+    "match_score": 48,
+    "posted_at": "2026-12-23T09:45:09+00:00",
+    "discovered_at": "2026-12-23T10:02:28.009897+00:00",
+    "apply_url": "https://merademyjobs.com/index.php/2026/12/23/paypal-is-hiring-for-software-engineer-back-end-apply-now/"
+  },
+  {
+    "id": "tg_ef4d4db7f82fee8e",
+    "title": "Graduate Engineer Trainee",
+    "company": "Wabtec",
+    "location": "India",
+    "source": "Telegram (@job4fresherss)",
+    "match_score": 80,
+    "posted_at": "2026-12-23T09:15:07+00:00",
+    "discovered_at": "2026-12-23T10:02:26.949411+00:00",
+    "apply_url": "https://jobs.smartrecruiters.com/Wabtec/3743990017527036-graduate-engineer-trainee"
+  },
+  {
+    "id": "tg_57feed1795261f77",
+    "title": "Cisco is hiring Cloud Engineer",
+    "company": "Cisco",
+    "location": "India",
+    "source": "Telegram (@work4freshers)",
+    "match_score": 51,
+    "posted_at": "2026-12-23T09:07:01+00:00",
+    "discovered_at": "2026-12-23T10:02:25.924748+00:00",
+    "apply_url": "https://careers.cisco.com/global/en/job/2032930"
+  },
+  {
+    "id": "js_indeed_ac3c7bd90a241b5f",
+    "title": "Associate, Full-Stack Engineer",
+    "company": "BNY",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 84,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T10:02:24.846298+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=9f7a576bc9809c46"
+  },
+  {
+    "id": "js_indeed_42c659bc2b6632f5",
+    "title": "Associate Software Engineer",
+    "company": "Flextrade",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 100,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T10:02:23.852640+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=3548bd53b65d1784"
+  },
+  {
+    "id": "js_indeed_0e1552d964b15c15",
+    "title": "ASP.NET Developer",
+    "company": "Aviyana Ventures Pvt. Ltd.",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 54,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T10:02:22.783548+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=81038b8e5e062e75"
+  },
+  {
+    "id": "js_indeed_a33a9de4fbe205e0",
+    "title": "Software Engineer",
+    "company": "Avefold",
+    "location": "Remote, India",
+    "source": "Indeed",
+    "match_score": 93,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T10:02:21.788514+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=85f1cef1f60ccc69"
+  },
+  {
+    "id": "js_indeed_6e5c94f59e8136cb",
+    "title": "GET (Graduate Engineer Trainee)",
+    "company": "Achievers Enterprise",
+    "location": "GJ, India",
+    "source": "Indeed",
+    "match_score": 70,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T10:02:20.750482+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=fbf8a8468504fbfc"
+  },
+  {
+    "id": "js_indeed_a48e0dcc3f64b0f4",
+    "title": "Graduate Trainee Engineer(Solar)",
+    "company": "TechB Energy",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T10:02:19.647045+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=e4c42c263eab92da"
+  },
+  {
+    "id": "js_indeed_d4636a73db65f8be",
+    "title": "Graduate Engineering Trainee",
+    "company": "Switchgear",
+    "location": "TS, India",
+    "source": "Indeed",
+    "match_score": 40,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T10:02:18.635090+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=fd473a1a446ce3dd"
+  },
+  {
+    "id": "js_indeed_5027b7234d8544b6",
+    "title": "IT Support Engineer",
+    "company": "Retail Scan Management Services Pvt. Ltd",
+    "location": "MH, India",
+    "source": "Indeed",
+    "match_score": 80,
+    "posted_at": "",
+    "discovered_at": "2026-12-23T10:02:17.625048+00:00",
+    "apply_url": "https://in.indeed.com/viewjob?jk=38d4c4364a0b7c07"
+  },
+  {
     "id": "tg_8984f53f85bc84c4",
     "title": "Mouser Electronics Recruitment 2026: Junior Technical Data Engineer",
     "company": "Off-Campus / Telegram",
